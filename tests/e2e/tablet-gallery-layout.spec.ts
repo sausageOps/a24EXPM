@@ -1,0 +1,169 @@
+/** Tablet-only desktop-composition regression checks for both infinite galleries. */
+import { test, expect, gotoRoute, activeGalleryIndex, waitForAppReady, waitForLeadTitle } from './support/fixtures';
+
+const VIEWPORTS = [
+  { width: 820, height: 1180, kind: 'tablet-portrait' },
+  { width: 1024, height: 768, kind: 'tablet-landscape' },
+  { width: 768, height: 1024, kind: 'small-tablet-portrait' },
+  { width: 1440, height: 900, kind: 'desktop' },
+  { width: 390, height: 844, kind: 'mobile' },
+] as const;
+
+const CATEGORY_ROUTES = [
+  { route: '/', name: 'Films', catalogKey: 'films' as const },
+  { route: '/television', name: 'Television', catalogKey: 'television' as const },
+];
+
+test.describe('tablet gallery uses desktop web composition', () => {
+  // Keep a fine pointer so this tablet-width pass can exercise hover/rotation too.
+  test.use({ viewport: { width: 820, height: 1180 } });
+
+  for (const category of CATEGORY_ROUTES) {
+    test(`${category.name}: layout, Index and selection stay correct at target and regression sizes`, async ({
+      page,
+      catalog,
+      runtimeErrors,
+    }) => {
+      await gotoRoute(page, category.route);
+      const gallery = page.locator('[data-disc-gallery]');
+      const records = catalog[category.catalogKey];
+      await expect(gallery).toHaveAttribute('data-disc-infinite', 'true');
+      await expect(page.locator('[data-film-item]')).toHaveCount(12);
+      await waitForLeadTitle(page, records[0].title);
+
+      // The tablet Index retains its category-specific unique 12-record roster.
+      const indexToggle = page.locator('[data-dropdown-toggle]');
+      await indexToggle.click();
+      await expect(indexToggle).toHaveAttribute('aria-expanded', 'true');
+      const indexTitles = await page.locator('.nav-dropdown__link').evaluateAll((links) =>
+        links.map((link) => link.getAttribute('data-film-scroll'))
+      );
+      expect(indexTitles).toEqual(records.map((record) => record.title));
+      await indexToggle.click();
+      await expect(indexToggle).toHaveAttribute('aria-expanded', 'false');
+
+      for (const viewport of VIEWPORTS) {
+        await page.setViewportSize({ width: viewport.width, height: viewport.height });
+        await page.keyboard.press('Escape');
+        await indexToggle.evaluate((element) => (element as HTMLElement).blur());
+        await page.mouse.move(viewport.width / 2, viewport.height - 12);
+        await expect(indexToggle).toHaveAttribute('aria-expanded', 'false');
+        await expect.poll(() => page.evaluate(() => document.documentElement.clientWidth)).toBe(viewport.width);
+        await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(viewport.width);
+
+        const geometry = await page.evaluate(() => {
+          const rect = (selector: string) => {
+            const element = document.querySelector(selector);
+            if (!element) return null;
+            const box = element.getBoundingClientRect();
+            return { left: box.left, top: box.top, right: box.right, bottom: box.bottom, width: box.width, height: box.height };
+          };
+          const gallery = document.querySelector('[data-disc-gallery]') as HTMLElement & {
+            discGalleryDebug: { state: () => { logicalSlots: number[]; visibleDiscs: number; poolSize: number } };
+          };
+          const state = gallery.discGalleryDebug.state();
+          return {
+            viewport: { width: innerWidth, height: innerHeight },
+            documentHeight: document.documentElement.scrollHeight,
+            nav: rect('.nav'),
+            info: rect('.experience_info'),
+            title: rect('[data-film-target="title"]'),
+            reviews: rect('.testimonial_wrap'),
+            canvas: rect('[data-disc-canvas] canvas'),
+            slots: state.logicalSlots,
+            visible: state.visibleDiscs,
+            pool: state.poolSize,
+          };
+        });
+
+        expect(geometry.documentHeight, `${category.name} ${viewport.kind} should not add vertical page scrolling`).toBeLessThanOrEqual(viewport.height);
+        expect(geometry.nav).not.toBeNull();
+        expect(geometry.info).not.toBeNull();
+        expect(geometry.title).not.toBeNull();
+        expect(geometry.canvas).not.toBeNull();
+        expect(geometry.canvas!.left).toBeGreaterThanOrEqual(-1);
+        expect(geometry.canvas!.right).toBeLessThanOrEqual(viewport.width + 1);
+        expect(geometry.canvas!.width).toBeGreaterThan(viewport.width * 0.9);
+        expect(geometry.slots).toContain(-1);
+        expect(geometry.slots).toContain(1);
+        expect(geometry.visible).toBeLessThanOrEqual(geometry.pool);
+        expect(geometry.visible).toBeGreaterThanOrEqual(geometry.pool - 1);
+
+        if (viewport.width >= 768) {
+          expect(geometry.nav!.top).toBeLessThanOrEqual(1);
+          expect(geometry.info!.left).toBeLessThan(viewport.width * 0.02);
+          expect(geometry.info!.width).toBeLessThanOrEqual(viewport.width * 0.24);
+          expect(geometry.reviews).not.toBeNull();
+          expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
+          expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
+        } else {
+          // Mobile remains on its existing bottom-docked navigation and review-free composition.
+          expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
+          await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
+        }
+
+        if (viewport.width === 820 || viewport.width === 1024) {
+          await page.screenshot({
+            path: `test-results/tablet-preview-${category.catalogKey}-${viewport.width}x${viewport.height}.png`,
+            fullPage: false,
+            timeout: 120_000,
+          });
+        }
+
+        if (viewport.width === 768 || viewport.width === 820 || viewport.width === 1024) {
+          const beforeWheel = await activeGalleryIndex(page);
+          const canvasBox = await page.locator('[data-disc-canvas] canvas').boundingBox();
+          expect(canvasBox).not.toBeNull();
+          if (canvasBox && beforeWheel !== null) {
+            await page.mouse.move(canvasBox.x + canvasBox.width / 2, canvasBox.y + canvasBox.height / 2);
+            await page.mouse.wheel(0, 900);
+            await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).not.toBe(beforeWheel);
+            const selectedIndex = (await activeGalleryIndex(page)) ?? 0;
+            await waitForLeadTitle(page, records[selectedIndex].title);
+            await gallery.evaluate((element) => (element as HTMLElement & { discGalleryNav: { goTo: (index: number) => void } }).discGalleryNav.goTo(0));
+            await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(0);
+            await waitForLeadTitle(page, records[0].title);
+          }
+        }
+      }
+
+      // Keyboard selection still updates the unique production record and the rail remains circular.
+      await page.setViewportSize({ width: 820, height: 1180 });
+      await waitForAppReady(page);
+      await gallery.focus();
+      await page.keyboard.press('ArrowRight');
+      await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(1);
+      await waitForLeadTitle(page, records[1].title);
+      await page.keyboard.press('End');
+      await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(11);
+      await page.keyboard.press('ArrowRight');
+      await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(0);
+      await waitForLeadTitle(page, records[0].title);
+
+      const activeDiscPoint = { x: 820 * 0.6, y: 1180 * 0.47 };
+      await page.mouse.move(activeDiscPoint.x, activeDiscPoint.y, { steps: 2 });
+      await expect.poll(() => gallery.evaluate((element) => (element as HTMLElement).style.cursor)).toBe('pointer');
+      await page.mouse.down();
+      await page.mouse.move(activeDiscPoint.x - 120, activeDiscPoint.y - 20, { steps: 5 });
+      await expect(gallery).toHaveAttribute('data-disc-dragging', 'true');
+      await page.mouse.up();
+      await expect(gallery).not.toHaveAttribute('data-disc-dragging', 'true');
+      expect(await activeGalleryIndex(page)).toBe(0);
+
+      await page.mouse.move(410, 900, { steps: 2 });
+      await expect.poll(() => gallery.evaluate((element) => (element as HTMLElement).style.cursor)).toBe('grab');
+      await page.mouse.down();
+      await page.mouse.move(170, 900, { steps: 8 });
+      await page.mouse.up();
+      await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBeGreaterThan(0);
+      const draggedIndex = (await activeGalleryIndex(page)) ?? 0;
+      await waitForLeadTitle(page, records[draggedIndex].title);
+      await gallery.evaluate((element) => (element as HTMLElement & { discGalleryNav: { goTo: (index: number) => void } }).discGalleryNav.goTo(0));
+      await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(0);
+      await waitForLeadTitle(page, records[0].title);
+
+      expect(runtimeErrors.pageErrors).toEqual([]);
+      expect(runtimeErrors.consoleErrors).toEqual([]);
+    });
+  }
+});

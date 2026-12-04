@@ -1,0 +1,57 @@
+/* Tablet gallery only: keep the desktop composition without touching mobile or desktop. */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .page-wrapper:has(main[data-barba-namespace="films"]) .experience_info,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .experience_info {
+    max-width: 20.8333%;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .testimonial_wrap,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .testimonial_wrap {
+    padding-bottom: 2.5em;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav {
+    --nav-dock-height: 2.5em;
+    top: 0;
+    right: 0;
+    bottom: auto;
+    left: 0;
+    padding: 0;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav-container,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav-container {
+    padding-right: 3em;
+    padding-left: 3em;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav-bg,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav-bg {
+    top: 0;
+    right: auto;
+    bottom: auto;
+    left: 50%;
+    width: var(--nav-dock-width, 28em);
+    max-width: calc(100vw - 2em);
+    border-radius: 0 0 .75em .75em;
+    transform: translateX(-50%);
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav-center__list,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav-center__list {
+    width: min(calc(var(--nav-dock-width, 28em) - 1em), 100%);
+    max-width: 100%;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav-link,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav-link {
+    padding-right: 1em;
+    padding-left: 1em;
+  }
+
+  .page-wrapper:has(main[data-barba-namespace="films"]) .nav[data-nav-dropdown="open"] .nav-bg,
+  .page-wrapper:has(main[data-barba-namespace="television"]) .nav[data-nav-dropdown="open"] .nav-bg {
+    width: min(var(--nav-dock-open-width, 28em), calc(100vw - 2em));
+  }
+}
