@@ -14,6 +14,29 @@ const CATEGORY_ROUTES = [
   { route: '/television', name: 'Television', catalogKey: 'television' as const },
 ];
 
+async function waitForNavigationStable(page: import('@playwright/test').Page): Promise<void> {
+  await page.waitForFunction(() => {
+    const nav = document.querySelector('.nav');
+    return (
+      nav?.getAttribute('data-navigation-init') === 'true' &&
+      !nav.hasAttribute('data-nav-revealing') &&
+      document.querySelectorAll('.nav-center__list > li[aria-hidden="false"]').length === 0
+    );
+  });
+  let previous = '';
+  let unchanged = 0;
+  await expect.poll(async () => {
+    const state = await page.evaluate(() => ['.nav', '.nav-bg', '.nav-logo', '[data-dropdown-toggle]'].map((selector) => {
+      const box = document.querySelector(selector)!.getBoundingClientRect();
+      return [box.left, box.top, box.width, box.height].map((value) => Math.round(value * 10) / 10);
+    }));
+    const current = JSON.stringify(state);
+    unchanged = current === previous ? unchanged + 1 : 0;
+    previous = current;
+    return unchanged;
+  }, { intervals: [200], timeout: 45_000 }).toBeGreaterThanOrEqual(4);
+}
+
 test.describe('tablet gallery uses desktop web composition', () => {
   // Keep a fine pointer so this tablet-width pass can exercise hover/rotation too.
   test.use({ viewport: { width: 820, height: 1180 } });
@@ -41,6 +64,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
       expect(indexTitles).toEqual(records.map((record) => record.title));
       await indexToggle.click();
       await expect(indexToggle).toHaveAttribute('aria-expanded', 'false');
+      await waitForNavigationStable(page);
 
       for (const viewport of VIEWPORTS) {
         await page.setViewportSize({ width: viewport.width, height: viewport.height });
@@ -48,6 +72,15 @@ test.describe('tablet gallery uses desktop web composition', () => {
         await indexToggle.evaluate((element) => (element as HTMLElement).blur());
         await page.mouse.move(viewport.width / 2, viewport.height - 12);
         await expect(indexToggle).toHaveAttribute('aria-expanded', 'false');
+        await waitForNavigationStable(page);
+        if (viewport.width === 1024) {
+          await indexToggle.click();
+          await expect(indexToggle).toHaveAttribute('aria-expanded', 'true');
+          await expect(page.locator('.nav-dropdown')).toHaveAttribute('aria-hidden', 'false');
+          await indexToggle.click();
+          await expect(indexToggle).toHaveAttribute('aria-expanded', 'false');
+          await waitForNavigationStable(page);
+        }
         await expect.poll(() => page.evaluate(() => document.documentElement.clientWidth)).toBe(viewport.width);
         await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth)).toBe(viewport.width);
 
@@ -66,9 +99,34 @@ test.describe('tablet gallery uses desktop web composition', () => {
             viewport: { width: innerWidth, height: innerHeight },
             documentHeight: document.documentElement.scrollHeight,
             nav: rect('.nav'),
+            navBg: rect('.nav-bg'),
+            navLogo: rect('.nav-logo'),
+            navStyles: (() => {
+              const nav = document.querySelector('.nav')!;
+              const style = getComputedStyle(nav);
+              const dock = getComputedStyle(document.querySelector('.nav-bg')!);
+              return {
+                position: style.position,
+                top: style.top,
+                bottom: style.bottom,
+                dockHeight: style.getPropertyValue('--nav-dock-height').trim(),
+                dockInset: style.getPropertyValue('--nav-dock-inset').trim(),
+                dockTop: dock.top,
+                dockBottom: dock.bottom,
+                dockRadius: dock.borderRadius,
+              };
+            })(),
+            filmNav: rect('.nav .nav-link[href="/"]'),
+            televisionNav: rect('.nav a[href="/television"]'),
+            indexToggle: rect('[data-dropdown-toggle]'),
             info: rect('.experience_info'),
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
+            reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
+              const box = element.getBoundingClientRect();
+              return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
+            }),
+            reviewPaddingBottom: getComputedStyle(document.querySelector('.testimonial_wrap')!).paddingBottom,
             canvas: rect('[data-disc-canvas] canvas'),
             slots: state.logicalSlots,
             visible: state.visibleDiscs,
@@ -89,7 +147,39 @@ test.describe('tablet gallery uses desktop web composition', () => {
         expect(geometry.visible).toBeLessThanOrEqual(geometry.pool);
         expect(geometry.visible).toBeGreaterThanOrEqual(geometry.pool - 1);
 
-        if (viewport.width >= 768) {
+        if (viewport.width >= 768 && viewport.width <= 1024) {
+          // Exact tablet dock values are inherited from the pre-adaptation CSS in site.css.
+          expect(geometry.navStyles).toMatchObject({
+            position: 'fixed',
+            bottom: '0px',
+            dockHeight: '3.5em',
+            dockInset: '1em',
+            dockRadius: '0px',
+          });
+          expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
+          expect(geometry.nav!.bottom).toBeLessThanOrEqual(viewport.height + 1);
+          expect(geometry.navBg!.height).toBeGreaterThan(0);
+          expect(geometry.navBg!.width).toBeLessThan(viewport.width * 0.65);
+          expect(Math.abs((geometry.navBg!.left + geometry.navBg!.right) / 2 - viewport.width / 2)).toBeLessThanOrEqual(1);
+          const logoCenterY = (geometry.navLogo!.top + geometry.navLogo!.bottom) / 2;
+          for (const item of [geometry.filmNav!, geometry.televisionNav!, geometry.indexToggle!]) {
+            expect(Math.abs((item.top + item.bottom) / 2 - logoCenterY)).toBeLessThanOrEqual(4);
+          }
+          expect(geometry.navLogo!.height).toBeGreaterThan(10);
+          expect(geometry.navLogo!.height).toBeLessThan(30);
+          expect(geometry.filmNav!.top).toBeGreaterThanOrEqual(geometry.nav!.top);
+          expect(geometry.televisionNav!.top).toBeGreaterThanOrEqual(geometry.nav!.top);
+          expect(geometry.indexToggle!.top).toBeGreaterThanOrEqual(geometry.nav!.top);
+          expect(geometry.indexToggle!.bottom).toBeLessThanOrEqual(viewport.height + 1);
+          expect(geometry.info!.left).toBeLessThan(viewport.width * 0.02);
+          expect(geometry.info!.width).toBeLessThanOrEqual(viewport.width * 0.24);
+          expect(geometry.reviews).not.toBeNull();
+          expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
+          expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
+          expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(48);
+          expect(geometry.reviewContent.every((content) => content.bottom <= geometry.nav!.top - 1)).toBe(true);
+        } else if (viewport.width >= 1025) {
+          // Desktop retains its original top navigation and desktop gallery composition.
           expect(geometry.nav!.top).toBeLessThanOrEqual(1);
           expect(geometry.info!.left).toBeLessThan(viewport.width * 0.02);
           expect(geometry.info!.width).toBeLessThanOrEqual(viewport.width * 0.24);
@@ -166,4 +256,42 @@ test.describe('tablet gallery uses desktop web composition', () => {
       expect(runtimeErrors.consoleErrors).toEqual([]);
     });
   }
+});
+
+test.describe('original tablet navigation touch behavior', () => {
+  test.use({ viewport: { width: 820, height: 1180 }, isMobile: true, hasTouch: true });
+
+  test('Index, category links, and gallery touch input remain reachable', async ({ page, catalog }) => {
+    await gotoRoute(page, '/');
+    const nav = page.locator('.nav');
+    const toggle = page.locator('[data-dropdown-toggle]');
+    await expect(nav).toHaveAttribute('data-navigation-init', 'true');
+    await expect(nav).toHaveAttribute('data-nav-dropdown', 'closed');
+
+    await toggle.tap();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+    await expect(page.locator('.nav-dropdown')).toHaveAttribute('aria-hidden', 'false');
+    await toggle.tap();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+
+    await page.locator('.nav a[href="/television"]').tap();
+    await expect(page).toHaveURL(/\/television\/?$/);
+    await waitForLeadTitle(page, catalog.television[0].title);
+    await expect.poll(() => page.locator('.nav a[href="/television"]').getAttribute('aria-current')).toBe('page');
+    await page.locator('.nav .nav-link[href="/"]').tap();
+    await expect(page).toHaveURL(/\/$/);
+    await waitForLeadTitle(page, catalog.films[0].title);
+
+    const gallery = page.locator('[data-disc-gallery]');
+    const before = await activeGalleryIndex(page);
+    await gallery.evaluate((element) => {
+      const base = { pointerId: 73, pointerType: 'touch', isPrimary: true, button: 0, clientX: 560, clientY: 500, bubbles: true, cancelable: true };
+      element.dispatchEvent(new PointerEvent('pointerdown', base));
+      for (let step = 1; step <= 10; step += 1) {
+        window.dispatchEvent(new PointerEvent('pointermove', { ...base, clientX: 560 - step * 80 }));
+      }
+      window.dispatchEvent(new PointerEvent('pointerup', { ...base, clientX: 560 - 10 * 80 }));
+    });
+    await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).not.toBe(before);
+  });
 });
