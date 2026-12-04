@@ -187,10 +187,10 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
         } else {
-          // Mobile uses the original bottom dock with a single readable review kept clear above it.
+          // Mobile keeps the original bottom dock and hides reviews; the review layout occupies no space.
           expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
-          await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'flex');
-          expect(geometry.reviewContent.every((content) => content.bottom <= geometry.nav!.top - 1)).toBe(true);
+          await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
+          expect(geometry.reviewContent.every((content) => content.top === 0 && content.bottom === 0 && content.left === 0 && content.right === 0)).toBe(true);
         }
 
         if (viewport.width === 820 || viewport.width === 1024) {

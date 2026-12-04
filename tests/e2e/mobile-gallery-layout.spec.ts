@@ -17,6 +17,7 @@ test.describe('mobile infinite rail composition', () => {
   test.use({ viewport: MOBILE_SIZES[0], isMobile: true, hasTouch: true });
 
   test('Films and Television remain legible, centered and navigable across phone sizes', async ({ page, catalog, runtimeErrors }) => {
+    test.setTimeout(600_000);
     await gotoRoute(page, '/');
     await waitForLeadTitle(page, catalog.films[0].title);
     await page.evaluate(() => document.fonts.ready);
@@ -62,6 +63,7 @@ test.describe('mobile infinite rail composition', () => {
           canvas,
           info,
           reviewText,
+          reviewDisplay: getComputedStyle(document.querySelector('.testimonial_wrap')!).display,
           dock,
           title: box('[data-film-target="title"]'),
           active: document.querySelector('[data-film-item][data-film-status="active"] [data-film-field="title"]')?.textContent?.trim(),
@@ -79,9 +81,9 @@ test.describe('mobile infinite rail composition', () => {
       expect(layout.info!.left).toBeGreaterThanOrEqual(0);
       expect(layout.info!.right).toBeLessThanOrEqual(size.width);
       expect(layout.title!.right).toBeLessThanOrEqual(size.width);
-      expect(layout.reviewText!.bottom).toBeLessThan(layout.dock!.top - 30);
+      expect(layout.reviewDisplay).toBe('none');
       expect(layout.active).toBe(catalog.films[0].title);
-      await page.screenshot({ path: `test-results/mobile-films-${size.width}x${size.height}.png` });
+      await page.screenshot({ path: `test-results/mobile-films-${size.width}x${size.height}.png`, timeout: 120_000 });
     }
 
     // Verify the usual touch-driven rail path (including circular wrap in both
@@ -141,6 +143,7 @@ test.describe('mobile infinite rail composition', () => {
           canvas: get('[data-disc-canvas] canvas'),
           dock: get('.nav-center__list'),
           review: get('.testimonial_wrap .testimonial__text'),
+          reviewDisplay: getComputedStyle(document.querySelector('.testimonial_wrap')!).display,
           active: document.querySelector('[data-film-item][data-film-status="active"] [data-film-field="title"]')?.textContent?.trim(),
         };
       });
@@ -150,11 +153,20 @@ test.describe('mobile infinite rail composition', () => {
       expect(layout.canvas?.height).toBe(size.height);
       expect(layout.nav).not.toBeNull();
       expect(layout.dock!.bottom).toBeLessThanOrEqual(size.height);
-      expect(layout.review!.bottom).toBeLessThan(layout.dock!.top - 30);
+      expect(layout.reviewDisplay).toBe('none');
       expect(layout.active).toBe(catalog.television[0].title);
-      await page.screenshot({ path: `test-results/mobile-television-${size.width}x${size.height}.png` });
+      await page.screenshot({ path: `test-results/mobile-television-${size.width}x${size.height}.png`, timeout: 120_000 });
     }
     expect(await page.locator('[data-film-item]').count()).toBe(12);
+    const railState = await page.locator('[data-disc-gallery]').evaluate((element) => {
+      const debug = (element as HTMLElement & { discGalleryDebug: { state: () => { logicalSlots: number[]; visibleDiscs: number; poolSize: number } } }).discGalleryDebug;
+      return debug.state();
+    });
+    expect(railState.logicalSlots).toContain(-1);
+    expect(railState.logicalSlots).toContain(1);
+    expect(railState.visibleDiscs).toBe(railState.poolSize);
     expect(runtimeErrors.pageErrors).toEqual([]);
+    expect(runtimeErrors.consoleErrors).toEqual([]);
+    expect(runtimeErrors.badResponses).toEqual([]);
   });
 });

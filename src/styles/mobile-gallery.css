@@ -12,28 +12,7 @@
   }
 
   .testimonial_wrap {
-    display: flex;
-    width: 100%;
-    padding-bottom: 8em;
-  }
-
-  /* Keep one legible review in the narrow layout; both records remain available to the gallery runtime. */
-  .testimonial_wrap .testimonial:not(:first-child) {
     display: none;
-  }
-
-  .testimonial_wrap .testimonial {
-    width: 100%;
-    min-width: 0;
-  }
-
-  .testimonial_wrap .testimonial__text,
-  .testimonial_wrap .testimonial__text p {
-    min-width: 0;
-    max-width: 100%;
-  }
-
-  .testimonial_wrap .testimonial__text p {
-    overflow-wrap: anywhere;
+    padding: 0;
   }
 }
