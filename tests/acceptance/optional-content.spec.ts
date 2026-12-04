@@ -1,0 +1,50 @@
+import { test, expect } from '@playwright/test';
+
+for (const viewport of [{ width: 1440, height: 900 }, { width: 820, height: 1180 }, { width: 390, height: 844 }]) {
+  test(`optional content works at ${viewport.width}px`, async ({ page, request }) => {
+    await page.setViewportSize(viewport);
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/shorts');
+    const gallery = page.locator('[data-disc-gallery]');
+    await expect(gallery).toHaveAttribute('data-disc-ready', 'true', { timeout: 60000 });
+    await expect(gallery).toHaveAttribute('aria-roledescription', 'project carousel');
+    await expect(page.locator('nav')).toHaveAttribute('aria-label', 'Site navigation');
+    await expect(page.locator('[data-film-target="title"]')).toHaveText('Bare Project');
+    await expect(page.locator('[data-optional-gallery-field]')).toHaveCount(2);
+    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeHidden();
+    await expect(page.locator('[data-optional-gallery-field="starring"]')).toBeHidden();
+    await expect(page.locator('[data-review-target-item][data-review-status="empty"]')).toHaveCount(2);
+    await gallery.focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(gallery).toHaveAttribute('data-active-film-index', '1');
+    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeVisible();
+    await expect(page.locator('[data-optional-gallery-field="starring"]')).toBeVisible();
+    await expect(page.locator('[data-review-target-item][data-review-status="active"]')).toHaveCount(2);
+    await expect(page.locator('[data-review-target-item] [data-film-target="review-stars"]').first()).toHaveAttribute('aria-label', /rating: .* of 5/);
+    await page.keyboard.press('ArrowLeft');
+    await expect(gallery).toHaveAttribute('data-active-film-index', '0');
+    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeHidden();
+    await expect(page.locator('[data-review-target-item][data-review-status="empty"]')).toHaveCount(2);
+    await page.goto('/production/bare-project');
+    await expect(page.locator('main h1')).toHaveText('Bare Project');
+    await expect(page.locator('.production__credits')).toBeHidden();
+    await expect(page.locator('.production__cta')).toBeHidden();
+    await expect(page.locator('.description__awards-wrap')).toBeHidden();
+    await expect(page.locator('section.trailer')).toHaveCount(0);
+    await expect(page.locator('.description__vector')).toHaveCount(0);
+    await expect(page.locator('.production-metadata__item')).toHaveCount(1);
+    const raw = await (await request.get('/production/bare-project')).text();
+    expect(raw).toContain('Bare fixture synopsis.');
+    expect(raw).toContain('content="/media/films/backrooms/disc.webp" property="og:image"');
+    await page.route(/https?:\/\/(?:[a-z0-9-]+\.)*(?:youtube\.com|youtube-nocookie\.com|ytimg\.com|googlevideo\.com|gstatic\.com|google\.com|doubleclick\.net)\/.*/i, (route) => route.abort('internetdisconnected'));
+    await page.goto('/production/posterless');
+    await expect(page.locator('section.trailer img')).toHaveCount(0);
+    const trigger = page.locator('[data-trailer-src]');
+    await expect(trigger).toHaveAttribute('data-trailer-src', /.+/);
+    await trigger.scrollIntoViewIfNeeded();
+    await trigger.click();
+    await expect(page.locator('[data-trailer-lightbox]')).toHaveAttribute('data-trailer-status', 'open');
+    await expect(page.locator('.trailer-lightbox__offline-notice')).toBeVisible();
+    await expect(page.locator('.trailer-lightbox__offline-notice img')).toHaveCount(0);
+  });
+}

@@ -1,0 +1,3803 @@
+{
+ "generatedAt": "2026-12-02T15:21:51.109Z",
+ "viewports": {
+  "desktop-1440x900": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/backrooms": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-invite": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/marty-supreme": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-smashing-machine": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-brutalist": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-zone-of-interest": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/everything-everywhere-all-at-once": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/uncut-gems": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hereditary": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/lady-bird": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ex-machina": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-sympathizer": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/sunny": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/beef": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-curse": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/such-brave-girls": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/irma-vep": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/mo": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/dreaming-whilst-black": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/euphoria": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ramy": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/random-acts-of-flyness": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "desktop-1280x900": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "desktop-1600x900": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "desktop-1920x1080": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "mobile-320x720": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "mobile-390x844": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/backrooms": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-invite": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/marty-supreme": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-smashing-machine": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-brutalist": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-zone-of-interest": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/everything-everywhere-all-at-once": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/uncut-gems": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hereditary": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/lady-bird": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ex-machina": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-sympathizer": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/sunny": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/beef": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-curse": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/such-brave-girls": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/irma-vep": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/mo": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/dreaming-whilst-black": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/euphoria": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ramy": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/random-acts-of-flyness": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "mobile-430x932": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "tablet-650x900": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "tablet-768x1024": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/backrooms": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-invite": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/marty-supreme": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-smashing-machine": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-brutalist": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-zone-of-interest": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/everything-everywhere-all-at-once": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/uncut-gems": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hereditary": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/lady-bird": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ex-machina": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-sympathizer": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/sunny": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/beef": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/the-curse": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/such-brave-girls": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/irma-vep": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/mo": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/dreaming-whilst-black": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/euphoria": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/ramy": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/random-acts-of-flyness": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "tablet-820x1180": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  },
+  "tablet-1024x768": {
+   "/": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/television": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 3,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/tony": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   },
+   "/production/hazbin-hotel": {
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "clippedText": 2,
+    "brokenImages": 0,
+    "status": 200
+   }
+  }
+ },
+ "problems": [
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 5,
+     "right": 6,
+     "width": 1643
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 88
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 549
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 5,
+     "right": 6,
+     "width": 1865
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 94
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 549
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/backrooms",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-invite",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/marty-supreme",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-smashing-machine",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-brutalist",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-zone-of-interest",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/everything-everywhere-all-at-once",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/uncut-gems",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/hereditary",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/lady-bird",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/ex-machina",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 482,
+     "right": 713,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 725,
+     "right": 958,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-sympathizer",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/sunny",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/beef",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/the-curse",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/such-brave-girls",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/irma-vep",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/mo",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/dreaming-whilst-black",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/euphoria",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/ramy",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1440x900",
+   "route": "/production/random-acts-of-flyness",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 605,
+     "right": 835,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 597,
+     "right": 843,
+     "width": 6
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1280x900",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 4,
+     "right": 5,
+     "width": 1460
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 78
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 487
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1280x900",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 4,
+     "right": 5,
+     "width": 1657
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 83
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 487
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1280x900",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 537,
+     "right": 743,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 531,
+     "right": 749,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1280x900",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 537,
+     "right": 743,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 531,
+     "right": 749,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1600x900",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 1826
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 98
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 609
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1600x900",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 2072
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 104
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 609
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1600x900",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 672,
+     "right": 928,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 663,
+     "right": 937,
+     "width": 7
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1600x900",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 672,
+     "right": 928,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 663,
+     "right": 937,
+     "width": 7
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1920x1080",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 7,
+     "right": 8,
+     "width": 2191
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 118
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 732
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1920x1080",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 7,
+     "right": 8,
+     "width": 2487
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 126
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 732
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1920x1080",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 806,
+     "right": 1114,
+     "width": 8
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 796,
+     "right": 1124,
+     "width": 8
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "desktop-1920x1080",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 806,
+     "right": 1114,
+     "width": 8
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 796,
+     "right": 1124,
+     "width": 8
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-320x720",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 4,
+     "right": 5,
+     "width": 585
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 78
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 488
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-320x720",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 4,
+     "right": 5,
+     "width": 664
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 83
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 488
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-320x720",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 94,
+     "right": 226,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 5,
+     "right": 129,
+     "width": 3
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-320x720",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 94,
+     "right": 226,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 5,
+     "right": 129,
+     "width": 3
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 713
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 96
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 595
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 809
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 102
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 595
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/backrooms",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-invite",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/marty-supreme",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-smashing-machine",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-brutalist",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-zone-of-interest",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/everything-everywhere-all-at-once",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/uncut-gems",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/hereditary",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/lady-bird",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/ex-machina",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-sympathizer",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/sunny",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/beef",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/the-curse",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/such-brave-girls",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/irma-vep",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/mo",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/dreaming-whilst-black",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/euphoria",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/ramy",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-390x844",
+   "route": "/production/random-acts-of-flyness",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-430x932",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 786
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 106
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 657
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-430x932",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 892
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 113
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 657
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-430x932",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 127,
+     "right": 303,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 173,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "mobile-430x932",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 127,
+     "right": 303,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 173,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-650x900",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 928
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 100
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 619
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-650x900",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 1053
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 106
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 619
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-650x900",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 228,
+     "right": 422,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 189,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-650x900",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 228,
+     "right": 422,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 189,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 5,
+     "right": 6,
+     "width": 1103
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 91
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 566
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 5,
+     "right": 6,
+     "width": 1252
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 97
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 566
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/backrooms",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-invite",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/marty-supreme",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-smashing-machine",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-brutalist",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-zone-of-interest",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/everything-everywhere-all-at-once",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/uncut-gems",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/hereditary",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/lady-bird",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/ex-machina",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 216,
+     "right": 407,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-sympathizer",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/sunny",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/beef",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/the-curse",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/such-brave-girls",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/irma-vep",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/mo",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/dreaming-whilst-black",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/euphoria",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/ramy",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-768x1024",
+   "route": "/production/random-acts-of-flyness",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 282,
+     "right": 486,
+     "width": 5
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 6,
+     "right": 197,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-820x1180",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 1178
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 97
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 604
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-820x1180",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 1337
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 104
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 604
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-820x1180",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 301,
+     "right": 519,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 210,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-820x1180",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 301,
+     "right": 519,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 210,
+     "width": 5
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-1024x768",
+   "route": "/",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 3,
+     "right": 4,
+     "width": 1168
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 62
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 389
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-1024x768",
+   "route": "/television",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 3,
+     "right": 4,
+     "width": 1326
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 66
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 389
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-1024x768",
+   "route": "/production/tony",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 430,
+     "right": 594,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 425,
+     "right": 599,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  },
+  {
+   "viewport": "tablet-1024x768",
+   "route": "/production/hazbin-hotel",
+   "horizontalScroll": 0,
+   "escapees": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 430,
+     "right": 594,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 425,
+     "right": 599,
+     "width": 4
+    }
+   ],
+   "brokenImages": [],
+   "status": 200
+  }
+ ]
+}

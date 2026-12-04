@@ -1,0 +1,2238 @@
+{
+ "generatedAt": "2026-12-02T15:21:51.109Z",
+ "viewport": "mobile-390x844",
+ "routes": {
+  "/": {
+   "url": "/",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "52.1086px",
+    "h1LineHeight": "52.1086px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-2.08434px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Discover the A24 library of Films"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 844
+    },
+    "discCanvas": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 844
+    },
+    "h1": {
+     "left": 6,
+     "top": 6,
+     "width": 1,
+     "height": 1
+    },
+    "productionHero": null,
+    "trailerSection": null,
+    "productionDesc": null,
+    "scrollNext": null
+   },
+   "galleryState": {
+    "activeFilmIndex": "0",
+    "ready": "true",
+    "preloading": false,
+    "flight": false
+   },
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 713
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 96
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 595
+    }
+   ]
+  },
+  "/television": {
+   "url": "/television",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "52.1086px",
+    "h1LineHeight": "52.1086px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-2.08434px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Discover the A24 library of Television"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 844
+    },
+    "discCanvas": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 844
+    },
+    "h1": {
+     "left": 6,
+     "top": 6,
+     "width": 1,
+     "height": 1
+    },
+    "productionHero": null,
+    "trailerSection": null,
+    "productionDesc": null,
+    "scrollNext": null
+   },
+   "galleryState": {
+    "activeFilmIndex": "0",
+    "ready": "true",
+    "preloading": false,
+    "flight": false
+   },
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 809
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 102
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 595
+    }
+   ]
+  },
+  "/production/tony": {
+   "url": "/production/tony",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Tony"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 143,
+     "top": 46,
+     "width": 104,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 488
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1855,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/hazbin-hotel": {
+   "url": "/production/hazbin-hotel",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Hazbin Hotel"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 127,
+     "top": 46,
+     "width": 136,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 497
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1864,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/backrooms": {
+   "url": "/production/backrooms",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Backrooms"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 81,
+     "top": 46,
+     "width": 228,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 347
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1714,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-invite": {
+   "url": "/production/the-invite",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Invite"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 135,
+     "top": 46,
+     "width": 121,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 516
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1884,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/marty-supreme": {
+   "url": "/production/marty-supreme",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Marty Supreme"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 110,
+     "top": 46,
+     "width": 170,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 606
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1973,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-smashing-machine": {
+   "url": "/production/the-smashing-machine",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Smashing Machine"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 60,
+     "top": 46,
+     "width": 271,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 435
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1802,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-brutalist": {
+   "url": "/production/the-brutalist",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Brutalist"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 98,
+     "top": 46,
+     "width": 195,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 685
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2052,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-zone-of-interest": {
+   "url": "/production/the-zone-of-interest",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Zone of Interest"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 79,
+     "top": 46,
+     "width": 232,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 521
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1888,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/everything-everywhere-all-at-once": {
+   "url": "/production/everything-everywhere-all-at-once",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Everything Everywhere All at Once"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 7,
+     "top": 46,
+     "width": 377,
+     "height": 107
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 651
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2019,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/uncut-gems": {
+   "url": "/production/uncut-gems",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Uncut Gems"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 132,
+     "top": 46,
+     "width": 127,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 698
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2065,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/hereditary": {
+   "url": "/production/hereditary",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Hereditary"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 83,
+     "top": 46,
+     "width": 225,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 637
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2004,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/lady-bird": {
+   "url": "/production/lady-bird",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Lady Bird"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 146,
+     "top": 46,
+     "width": 98,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 698
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2066,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/ex-machina": {
+   "url": "/production/ex-machina",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Ex Machina"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 108,
+     "top": 46,
+     "width": 174,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 623
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1990,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "GET IN BLU-RAY",
+     "left": 176,
+     "right": 328,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-sympathizer": {
+   "url": "/production/the-sympathizer",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Sympathizer"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 72,
+     "top": 46,
+     "width": 246,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 613
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1981,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/sunny": {
+   "url": "/production/sunny",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Sunny"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 133,
+     "top": 46,
+     "width": 124,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 565
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1932,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/beef": {
+   "url": "/production/beef",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Beef"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 150,
+     "top": 46,
+     "width": 91,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 764
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2131,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/the-curse": {
+   "url": "/production/the-curse",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "The Curse"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 137,
+     "top": 46,
+     "width": 115,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 570
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1937,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/such-brave-girls": {
+   "url": "/production/such-brave-girls",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Such Brave Girls"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 85,
+     "top": 46,
+     "width": 219,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 516
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1883,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/irma-vep": {
+   "url": "/production/irma-vep",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Irma Vep"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 147,
+     "top": 46,
+     "width": 95,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 556
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1923,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/mo": {
+   "url": "/production/mo",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Mo"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 165,
+     "top": 46,
+     "width": 61,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 600
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1967,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/dreaming-whilst-black": {
+   "url": "/production/dreaming-whilst-black",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Dreaming Whilst Black"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 60,
+     "top": 46,
+     "width": 269,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 536
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1903,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/euphoria": {
+   "url": "/production/euphoria",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Euphoria"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 102,
+     "top": 46,
+     "width": 185,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 576
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1943,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/ramy": {
+   "url": "/production/ramy",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Ramy"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 140,
+     "top": 46,
+     "width": 110,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 643
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2011,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  },
+  "/production/random-acts-of-flyness": {
+   "url": "/production/random-acts-of-flyness",
+   "overflow": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "bodyScrollWidth": 390,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.0271px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "35.8246px",
+    "h1LineHeight": "35.8246px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-1.43299px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Random Acts of Flyness"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 785,
+     "width": 390,
+     "height": 59
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 61,
+     "top": 46,
+     "width": 268,
+     "height": 72
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 390,
+     "height": 557
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 557,
+     "width": 390,
+     "height": 810
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1367,
+     "width": 390,
+     "height": 586
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 1953,
+     "width": 390,
+     "height": 717
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 115,
+     "right": 275,
+     "width": 4
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 157,
+     "width": 4
+    }
+   ]
+  }
+ }
+}

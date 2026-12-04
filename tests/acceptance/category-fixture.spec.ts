@@ -1,0 +1,67 @@
+import { test, expect } from '@playwright/test';
+test('third category routing and index in browser', async ({ page, request }) => {
+  const root = await (await request.get('/')).text();
+  expect(root).toContain('<title>A24 — Films</title>');
+  const home = await (await request.get('/shorts')).text();
+  expect(home).toContain('<title>Shorts preview</title>');
+  await page.goto('/shorts');
+  await expect(page).toHaveTitle('Shorts preview');
+  await expect(page.locator('main h1')).toHaveText('Discover Shorts');
+  await expect(page.locator('nav a[data-barba-update][href="/shorts"]')).toHaveAttribute('aria-current', 'page');
+  await expect(page.getByRole('link', { name: 'Test Studio home' })).toHaveAttribute('href', '/shorts');
+  await expect(page.locator('nav a[data-barba-update]')).toHaveText(['Films', 'Shorts', 'Television']);
+  await expect(page.locator('[data-film-item]')).toHaveCount(1);
+  await expect(page.locator('[data-film-scroll="Fixture Short"]')).toHaveCount(1);
+  await page.goto('/production/fixture-short');
+  await expect(page).toHaveTitle('Test Studio — Fixture Short');
+  await expect(page.locator('main h1')).toHaveText('Fixture Short');
+  await expect(page.locator('.nav-dropdown__link')).toHaveCount(1);
+  await expect(page.locator('.nav-dropdown__link')).toHaveAttribute('data-film-scroll', 'Fixture Short');
+  await expect(page.locator('[data-scroll-next]')).toHaveAttribute('data-scroll-next-ready', 'true', { timeout: 60000 });
+  await expect(page.locator('[data-scroll-next-link]')).toHaveAttribute('href', '/shorts');
+  await expect(page.locator('[data-scroll-next-title]')).toHaveAttribute('aria-label', 'All Shorts');
+  await expect(page.locator('[data-scroll-next-kicker]')).toHaveText('Return to');
+  await page.getByRole('link', { name: 'Test Studio home' }).click();
+  await expect(page).toHaveURL(/\/shorts$/);
+  await expect(page.locator('[data-barba="container"]')).toHaveCount(1);
+  await expect(page.locator('main h1')).toHaveText('Discover Shorts');
+  await page.goto('/not-a-page');
+  await expect(page.locator('[data-scroll-next-source]')).toHaveAttribute('data-scroll-next-source', '/,/television,/shorts');
+  await expect(page.getByRole('link', { name: 'Test Studio home' })).toHaveAttribute('href', '/shorts');
+});
+test('navigate from home to third category and use its Index', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('[data-disc-gallery]')).toHaveAttribute('data-disc-ready', 'true', { timeout: 60000 });
+  await page.locator('nav a[data-barba-update][href="/shorts"]').click();
+  await expect(page).toHaveURL(/\/shorts$/, { timeout: 60000 });
+  await expect(page.locator('[data-barba="container"]')).toHaveCount(1, { timeout: 60000 });
+  await expect(page.locator('[data-disc-gallery]')).toHaveAttribute('data-disc-ready', 'true', { timeout: 60000 });
+  await expect(page.locator('.nav-dropdown__link')).toHaveCount(1, { timeout: 30000 });
+  await expect(page.locator('.nav-dropdown__link')).toHaveAttribute('data-film-scroll', 'Fixture Short');
+  await expect(page.locator('[data-dropdown-toggle]')).toContainText('Browse');
+  await page.locator('[data-dropdown-toggle]').click();
+  await expect(page.locator('[data-dropdown-toggle]')).toHaveAttribute('aria-expanded', 'true');
+});
+test('brand and page caption reach runtime preloader', async ({ page }) => {
+  await page.goto('/shorts', { waitUntil: 'domcontentloaded' });
+  await expect(page.locator('[data-preloader] .preloader__side--left')).toContainText('Welcome Test Studio — Shorts', { timeout: 30000 });
+  await expect(page.locator('[data-preloader]')).toHaveAttribute('data-preloader-start', '37');
+  await expect(page.locator('[data-disc-gallery]')).toHaveAttribute('aria-label', 'Film disc gallery', { timeout: 60000 });
+  await expect(page.locator('[data-disc-gallery] [aria-live=polite]')).toHaveText('Fixture Short — 1 / 1', { timeout: 60000 });
+  await expect(page.locator('[data-disc-gallery-help]')).toHaveCount(0);
+  const id = await page.locator('[data-disc-gallery]').getAttribute('aria-describedby');
+  expect(id).toBeTruthy();
+  await expect(page.locator(`[id="${id}"]`)).toHaveText('Use arrow keys to browse projects.');
+});
+
+test('custom runtime offline labels are shown in lightbox', async ({ page }) => {
+  await page.route(/https?:\/\/(?:[a-z0-9-]+\.)*(?:youtube\.com|youtube-nocookie\.com|ytimg\.com|googlevideo\.com|gstatic\.com|google\.com|doubleclick\.net)\/.*/i, (route) => route.abort('internetdisconnected'));
+  await page.goto('/production/fixture-short');
+  const trigger = page.locator('[data-trailer-src]');
+  await trigger.scrollIntoViewIfNeeded();
+  await trigger.click();
+  await expect(page.locator('[data-trailer-lightbox]')).toHaveAttribute('data-trailer-status', 'open', { timeout: 60000 });
+  await expect(page.locator('[data-trailer-lightbox]')).toHaveAttribute('aria-label', 'Preview player');
+  await expect(page.locator('[data-trailer-control="playpause"]')).toHaveText('NOT AVAILABLE');
+  await expect(page.locator('.trailer-lightbox__offline-notice')).toContainText('STREAM IS UNAVAILABLE');
+});

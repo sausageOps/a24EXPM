@@ -1,0 +1,342 @@
+{
+ "generatedAt": "2026-12-02T15:21:51.109Z",
+ "viewport": "tablet-820x1180",
+ "routes": {
+  "/": {
+   "url": "/",
+   "overflow": {
+    "viewportWidth": 820,
+    "documentScrollWidth": 820,
+    "bodyScrollWidth": 820,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.2392px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "86.0545px",
+    "h1LineHeight": "86.0545px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-3.44218px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Discover the A24 library of Films"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 1120,
+     "width": 820,
+     "height": 60
+    },
+    "discGallery": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 1180
+    },
+    "discCanvas": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 1180
+    },
+    "h1": {
+     "left": 6,
+     "top": 6,
+     "width": 1,
+     "height": 1
+    },
+    "productionHero": null,
+    "trailerSection": null,
+    "productionDesc": null,
+    "scrollNext": null
+   },
+   "galleryState": {
+    "activeFilmIndex": "0",
+    "ready": "true",
+    "preloading": false,
+    "flight": false
+   },
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Films",
+     "left": 6,
+     "right": 7,
+     "width": 1178
+    },
+    {
+     "selector": "p.",
+     "text": "Backrooms, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 97
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 604
+    }
+   ]
+  },
+  "/television": {
+   "url": "/television",
+   "overflow": {
+    "viewportWidth": 820,
+    "documentScrollWidth": 820,
+    "bodyScrollWidth": 820,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.2392px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "86.0545px",
+    "h1LineHeight": "86.0545px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-3.44218px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Discover the A24 library of Television"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 1120,
+     "width": 820,
+     "height": 60
+    },
+    "discGallery": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 1180
+    },
+    "discCanvas": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 1180
+    },
+    "h1": {
+     "left": 6,
+     "top": 6,
+     "width": 1,
+     "height": 1
+    },
+    "productionHero": null,
+    "trailerSection": null,
+    "productionDesc": null,
+    "scrollNext": null
+   },
+   "galleryState": {
+    "activeFilmIndex": "0",
+    "ready": "true",
+    "preloading": false,
+    "flight": false
+   },
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "h1.sr-only",
+     "text": "Discover the A24 library of Television",
+     "left": 6,
+     "right": 7,
+     "width": 1337
+    },
+    {
+     "selector": "p.",
+     "text": "Hazbin Hotel, 1 of 12",
+     "left": -1,
+     "right": 0,
+     "width": 104
+    },
+    {
+     "selector": "p.",
+     "text": "Use the left and right arrow keys to browse films. Press Ent",
+     "left": -1,
+     "right": 0,
+     "width": 604
+    }
+   ]
+  },
+  "/production/tony": {
+   "url": "/production/tony",
+   "overflow": {
+    "viewportWidth": 820,
+    "documentScrollWidth": 820,
+    "bodyScrollWidth": 820,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.2392px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "59.5762px",
+    "h1LineHeight": "59.5762px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-2.38305px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Tony"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 1120,
+     "width": 820,
+     "height": 60
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 324,
+     "top": 46,
+     "width": 173,
+     "height": 119
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 779
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 779,
+     "width": 820,
+     "height": 1133
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1912,
+     "width": 820,
+     "height": 469
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2380,
+     "width": 820,
+     "height": 1003
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 301,
+     "right": 519,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 210,
+     "width": 5
+    }
+   ]
+  },
+  "/production/hazbin-hotel": {
+   "url": "/production/hazbin-hotel",
+   "overflow": {
+    "viewportWidth": 820,
+    "documentScrollWidth": 820,
+    "bodyScrollWidth": 820,
+    "horizontalScroll": 0
+   },
+   "brokenImages": [],
+   "typography": {
+    "bodyFontFamily": "Ppneuemontreal, Arial, sans-serif",
+    "bodyFontSize": "13.2392px",
+    "bodyColor": "rgb(0, 0, 0)",
+    "bodyBackground": "rgb(242, 242, 242)",
+    "h1FontFamily": "Ppeiko, Arial, sans-serif",
+    "h1FontSize": "59.5762px",
+    "h1LineHeight": "59.5762px",
+    "h1FontWeight": "400",
+    "h1LetterSpacing": "-2.38305px",
+    "h1Color": "rgb(0, 0, 0)",
+    "h1Text": "Hazbin Hotel"
+   },
+   "boxes": {
+    "nav": {
+     "left": 0,
+     "top": 1120,
+     "width": 820,
+     "height": 60
+    },
+    "discGallery": null,
+    "discCanvas": null,
+    "h1": {
+     "left": 297,
+     "top": 46,
+     "width": 226,
+     "height": 119
+    },
+    "productionHero": {
+     "left": 0,
+     "top": 0,
+     "width": 820,
+     "height": 779
+    },
+    "trailerSection": {
+     "left": 0,
+     "top": 779,
+     "width": 820,
+     "height": 1133
+    },
+    "productionDesc": {
+     "left": 0,
+     "top": 1912,
+     "width": 820,
+     "height": 478
+    },
+    "scrollNext": {
+     "left": 0,
+     "top": 2389,
+     "width": 820,
+     "height": 1003
+    }
+   },
+   "galleryState": null,
+   "menuStatus": "closed",
+   "status": 200,
+   "escapes": [],
+   "clippedText": [
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH TRAILER",
+     "left": 301,
+     "right": 519,
+     "width": 6
+    },
+    {
+     "selector": "span.btn__p-mask",
+     "text": "WATCH ONLINE",
+     "left": 7,
+     "right": 210,
+     "width": 5
+    }
+   ]
+  }
+ }
+}

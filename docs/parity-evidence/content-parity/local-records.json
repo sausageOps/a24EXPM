@@ -1,0 +1,390 @@
+{
+ "generatedAt": "2026-12-02T15:21:51.109Z",
+ "server": "http://127.0.0.1:4175",
+ "records": [
+  {
+   "route": "/",
+   "leadTitle": "Backrooms",
+   "heroHeading": "Discover the A24 library of Films",
+   "filmItems": [
+    {
+     "title": "Backrooms",
+     "year": "2026",
+     "primaryCredit": "",
+     "starring": "Chiwetel Ejiofor"
+    },
+    {
+     "title": "The Invite",
+     "year": "2026",
+     "primaryCredit": "",
+     "starring": "Seth Rogen"
+    },
+    {
+     "title": "Tony",
+     "year": "2026",
+     "primaryCredit": "",
+     "starring": "Dominic Sessa"
+    },
+    {
+     "title": "Marty Supreme",
+     "year": "2025",
+     "primaryCredit": "",
+     "starring": "Timothée Chalamet"
+    },
+    {
+     "title": "The Smashing Machine",
+     "year": "2025",
+     "primaryCredit": "",
+     "starring": "Dwayne Johnson"
+    },
+    {
+     "title": "The Brutalist",
+     "year": "2024",
+     "primaryCredit": "",
+     "starring": "Adrien Brody"
+    },
+    {
+     "title": "The Zone of Interest",
+     "year": "2023",
+     "primaryCredit": "",
+     "starring": "Sandra Hüller"
+    },
+    {
+     "title": "Everything Everywhere All at Once",
+     "year": "2022",
+     "primaryCredit": "",
+     "starring": "Michelle Yeoh"
+    },
+    {
+     "title": "Uncut Gems",
+     "year": "2019",
+     "primaryCredit": "",
+     "starring": "Adam Sandler"
+    },
+    {
+     "title": "Hereditary",
+     "year": "2018",
+     "primaryCredit": "",
+     "starring": "Toni Collette"
+    },
+    {
+     "title": "Lady Bird",
+     "year": "2017",
+     "primaryCredit": "",
+     "starring": "Saoirse Ronan"
+    },
+    {
+     "title": "Ex Machina",
+     "year": "2015",
+     "primaryCredit": "",
+     "starring": "Oscar Isaac"
+    }
+   ],
+   "navLabels": [
+    "Films",
+    "Television",
+    "Index12"
+   ]
+  },
+  {
+   "route": "/television",
+   "leadTitle": "Hazbin Hotel",
+   "heroHeading": "Discover the A24 library of Television",
+   "filmItems": [
+    {
+     "title": "Hazbin Hotel",
+     "year": "2024–",
+     "primaryCredit": "",
+     "starring": "Erika Henningsen"
+    },
+    {
+     "title": "The Sympathizer",
+     "year": "2024",
+     "primaryCredit": "",
+     "starring": "Hoa Xuande"
+    },
+    {
+     "title": "Sunny",
+     "year": "2024",
+     "primaryCredit": "",
+     "starring": "Rashida Jones"
+    },
+    {
+     "title": "Beef",
+     "year": "2023–",
+     "primaryCredit": "",
+     "starring": "Steven Yeun"
+    },
+    {
+     "title": "The Curse",
+     "year": "2023–2024",
+     "primaryCredit": "",
+     "starring": "Emma Stone"
+    },
+    {
+     "title": "Such Brave Girls",
+     "year": "2023–",
+     "primaryCredit": "",
+     "starring": "Kat Sadler"
+    },
+    {
+     "title": "Irma Vep",
+     "year": "2022",
+     "primaryCredit": "",
+     "starring": "Alicia Vikander"
+    },
+    {
+     "title": "Mo",
+     "year": "2022–2025",
+     "primaryCredit": "",
+     "starring": "Mohammed Amer"
+    },
+    {
+     "title": "Dreaming Whilst Black",
+     "year": "2023–",
+     "primaryCredit": "",
+     "starring": "Adjani Salmon"
+    },
+    {
+     "title": "Euphoria",
+     "year": "2019–2026",
+     "primaryCredit": "",
+     "starring": "Zendaya"
+    },
+    {
+     "title": "Ramy",
+     "year": "2019–2022",
+     "primaryCredit": "",
+     "starring": "Ramy Youssef"
+    },
+    {
+     "title": "Random Acts of Flyness",
+     "year": "2018–2022",
+     "primaryCredit": "",
+     "starring": "Terence Nance"
+    }
+   ],
+   "navLabels": [
+    "Films",
+    "Television",
+    "Index12"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "title": "Backrooms",
+   "trailerQuote": "Ilikeit inhere",
+   "heroText": "BACKROOMS DIRECTED BY Kane Parsons WRITTEN BY Will Soodik STARRING Chiwetel Ejiofor, Renate Reinsve YEAR 2026 GENRE Science Fiction, Psychological Horror LANGUAGES English RUNTIME 1:50:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "A strange doorway appears in the basement of a furniture showroom.",
+   "upNextTitle": "TheInvite",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-invite",
+   "title": "The Invite",
+   "trailerQuote": "It'scalledaconversation!",
+   "heroText": "THE INVITE DIRECTED BY Olivia Wilde WRITTEN BY Will McCormack, Rashida Jones, Cesc Gay STARRING Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton YEAR 2026 GENRE Comedy, Drama LANGUAGES English RUNTIME 1:47:00 WATCH ONLINE",
+   "descText": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+   "upNextTitle": "Tony",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/tony",
+   "title": "Tony",
+   "trailerQuote": "Onlymy mothercalls meAnthony",
+   "heroText": "TONY DIRECTED BY Matt Johnson WRITTEN BY Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe STARRING Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias YEAR 2026 GENRE Biographical, Comedy, Drama LANGUAGES English RUNTIME 1:46:00 WATCH ONLINE",
+   "descText": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+   "upNextTitle": "MartySupreme",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/marty-supreme",
+   "title": "Marty Supreme",
+   "trailerQuote": "Ihaveapurpose",
+   "heroText": "MARTY SUPREME DIRECTED BY Josh Safdie WRITTEN BY Josh Safdie, Ronald Bronstein STARRING Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma YEAR 2025 GENRE Comedy, Drama, Sport LANGUAGES English, Japanese, French, Bosnian RUNTIME 2:29:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness. BEST ACTOR GOLDEN GLOBES BEST ACTOR CRITICS CHOICE AWARDS BEST ACTOR AACTA INTERNATIONAL AWARDS BEST PICTURE · BEST ACTOR SATELLITE AWARDS BEST SCREENPLAY NEW YORK FILM CRITICS CIRCLE BEST EDITING LOS ANGELES FILM CRITICS ASSOCIATION +39 MORE",
+   "upNextTitle": "The SmashingMachine",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "title": "The Smashing Machine",
+   "trailerQuote": "I'veneverlosta fight",
+   "heroText": "THE SMASHING MACHINE DIRECTED BY Benny Safdie WRITTEN BY Benny Safdie STARRING Dwayne Johnson, Emily Blunt YEAR 2025 GENRE Biographical, Sport, Drama LANGUAGES English RUNTIME 2:03:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "The story of legendary mixed martial arts & UFC fighter Mark Kerr. SILVER LION VENICE FILM FESTIVAL MAVERICK DIRECTOR SAVANNAH FILM FESTIVAL CREATIVE IMPACT IN ACTING PALM SPRINGS FILM FESTIVAL",
+   "upNextTitle": "TheBrutalist",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-brutalist",
+   "title": "The Brutalist",
+   "trailerQuote": "They donotwant ushere",
+   "heroText": "THE BRUTALIST DIRECTED BY Brady Corbet WRITTEN BY Brady Corbet, Mona Fastvold STARRING Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola YEAR 2024 GENRE Drama, Epic, Period LANGUAGES English RUNTIME 3:35:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "Escaping post-war Europe, visionary architect László Tóth arrives in America to rebuild his life, his work, and his marriage to his wife Erzsébet after being forced apart during wartime by shifting borders and regimes. BEST ACTOR · SCORE · CINEMATOGRAPHY ACADEMY AWARDS BEST DIRECTOR · ACTOR · CINEMATOGRAPHY BAFTA AWARDS BEST DRAMA · DIRECTOR · ACTOR GOLDEN GLOBES BEST ACTOR CRITICS CHOICE AWARDS SILVER LION VENICE FILM FESTIVAL BEST FILM · BEST ACTOR NEW YORK FILM CRITICS CIRCLE +51 MORE",
+   "upNextTitle": "The Zone ofInterest",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "title": "The Zone of Interest",
+   "trailerQuote": "This isourlivingspace",
+   "heroText": "THE ZONE OF INTEREST DIRECTED BY Jonathan Glazer WRITTEN BY Jonathan Glazer STARRING Sandra Hüller, Christian Friedel YEAR 2023 GENRE Drama, Historical LANGUAGES German, Polish, Yiddish RUNTIME 1:45:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp. BEST INTERNATIONAL FILM · SOUND ACADEMY AWARDS FILM NOT IN ENGLISH · BRITISH FILM BAFTA AWARDS GRAND PRIX · FIPRESCI PRIZE CANNES FILM FESTIVAL",
+   "upNextTitle": "Everything EverywhereAll at Once",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "title": "Everything Everywhere All at Once",
+   "trailerQuote": "Please,be kind",
+   "heroText": "EVERYTHING EVERYWHERE ALL AT ONCE DIRECTED BY Daniel Kwan, Daniel Scheinert WRITTEN BY Daniel Kwan, Daniel Scheinert STARRING Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis YEAR 2022 GENRE Comedy, Drama, Science Fiction LANGUAGES English, Mandarin, Cantonese RUNTIME 2:19:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "A hilarious and big-hearted sci-fi action adventure about an exhausted Chinese American woman who can't seem to finish her taxes. BEST PICTURE · DIRECTOR · ACTRESS ACADEMY AWARDS BEST EDITING BAFTA AWARDS BEST ACTRESS · SUPPORTING ACTOR GOLDEN GLOBES BEST CAST · ACTRESS · SUPPORTING ACTOR SCREEN ACTORS GUILD AWARDS BEST PICTURE · DIRECTOR · SCREENPLAY CRITICS CHOICE AWARDS BEST FEATURE · DIRECTOR · LEAD PERFORMANCE INDEPENDENT SPIRIT AWARDS +328 MORE",
+   "upNextTitle": "UncutGems",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/uncut-gems",
+   "title": "Uncut Gems",
+   "trailerQuote": "Thisishow Iwin",
+   "heroText": "UNCUT GEMS DIRECTED BY Josh Safdie, Benny Safdie WRITTEN BY Ronald Bronstein, Josh Safdie, Benny Safdie STARRING Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch YEAR 2019 GENRE Crime, Thriller LANGUAGES English RUNTIME 2:15:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "An electrifying crime thriller about Howard Ratner, a charismatic New York City jeweler always on the lookout for the next big score, who must balance business, family and encroaching adversaries in his relentless pursuit of the ultimate win. BEST DIRECTOR NEW YORK FILM CRITICS CIRCLE BEST DIRECTOR · MALE LEAD · EDITING INDEPENDENT SPIRIT AWARDS BEST ACTOR · SCREENPLAY NATIONAL BOARD OF REVIEW BEST SCREENPLAY · SCORE FLORIDA FILM CRITICS CIRCLE BEST DIRECTOR · EDITING SAN DIEGO FILM CRITICS SOCIETY BEST EDITING · SCORE SEATTLE FILM CRITICS SOCIETY +2 MORE",
+   "upNextTitle": "Hereditary",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/hereditary",
+   "title": "Hereditary",
+   "trailerQuote": "Iamyourmother!",
+   "heroText": "HEREDITARY DIRECTED BY Ari Aster WRITTEN BY Ari Aster STARRING Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne YEAR 2018 GENRE Supernatural Horror, Psychological Horror LANGUAGES English RUNTIME 2:07:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "When Ellen, the matriarch of the Graham family, passes away, her daughter's family begins to unravel cryptic and increasingly terrifying secrets about their ancestry. BEST ACTRESS GOTHAM AWARDS BEST ACTRESS · PROMISING FILMMAKER CHICAGO FILM CRITICS ASSOCIATION BEST ACTRESS DETROIT FILM CRITICS SOCIETY BEST ACTRESS ST. LOUIS FILM CRITICS BEST WIDE RELEASE · DIRECTOR · ACTRESS FANGORIA CHAINSAW AWARDS SUPPORTING ACTOR · SCREENPLAY · BEST KILL FANGORIA CHAINSAW AWARDS",
+   "upNextTitle": "LadyBird",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/lady-bird",
+   "title": "Lady Bird",
+   "trailerQuote": "Butdo youlikeme?",
+   "heroText": "LADY BIRD DIRECTED BY Greta Gerwig WRITTEN BY Greta Gerwig STARRING Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith YEAR 2017 GENRE Coming-Of-Age, Comedy, Drama LANGUAGES English RUNTIME 1:34:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "Set in Sacramento in 2002, Christine \"Lady Bird\" McPherson fights against but is exactly like her wildly loving, deeply opinionated and strong-willed mother, in an affecting look at the relationships that shape us and the unmatched beauty of a place called home. BEST COMEDY · BEST ACTRESS GOLDEN GLOBES BEST FILM NEW YORK FILM CRITICS CIRCLE BEST FILM · DIRECTOR · SUPPORTING ACTRESS NATIONAL SOCIETY OF FILM CRITICS BEST SCREENPLAY INDEPENDENT SPIRIT AWARDS BEST DIRECTOR · SUPPORTING ACTRESS NATIONAL BOARD OF REVIEW",
+   "upNextTitle": "ExMachina",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/ex-machina",
+   "title": "Ex Machina",
+   "trailerQuote": "Creatingsomethingthat hatesyou",
+   "heroText": "EX MACHINA DIRECTED BY Alex Garland WRITTEN BY Alex Garland STARRING Oscar Isaac, Domhnall Gleeson, Alicia Vikander YEAR 2015 GENRE Science Fiction, Thriller LANGUAGES English RUNTIME 1:48:00 WATCH ONLINE GET IN BLU-RAY",
+   "descText": "A young programmer wins a competition to spend a week at the private mountain estate of his company's brilliant, reclusive CEO, where he is charged with evaluating the consciousness of Ava, an artificial intelligence more sophisticated and more deceptive than either man imagined. BEST VISUAL EFFECTS ACADEMY AWARDS BEST SCI-FI/HORROR MOVIE CRITICS CHOICE AWARDS",
+   "upNextTitle": "Backrooms",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "title": "Hazbin Hotel",
+   "trailerQuote": "I wasanOverlordonce",
+   "heroText": "HAZBIN HOTEL DIRECTED BY Vivienne Medrano WRITTEN BY Vivienne Medrano STARRING Erika Henningsen, Stephanie Beatriz, Blake Roman YEAR 2024– GENRE Musical, Black Comedy, Adult Animation LANGUAGES English EPISODES 16 WATCH ONLINE",
+   "descText": "Charlie, the princess of Hell, pursues her seemingly impossible goal of rehabilitating demons, opening a hotel in the hope that its patrons can prove their souls are redeemable. BEST ANIMATED SERIES · VOICE-OVER ASTRA TV AWARDS",
+   "upNextTitle": "TheSympathizer",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "title": "The Sympathizer",
+   "trailerQuote": "Feeling isbelieving",
+   "heroText": "THE SYMPATHIZER DIRECTED BY Park Chan-wook WRITTEN BY Park Chan-wook, Don McKellar STARRING Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr. YEAR 2024 GENRE Black Comedy, Historical Drama, Spy Thriller LANGUAGES English, Vietnamese EPISODES 7 WATCH ONLINE",
+   "descText": "Based on Viet Thanh Nguyen's Pulitzer Prize-winning novel, an espionage thriller and cross-culture satire about a half-French, half-Vietnamese communist spy during the final days of the Vietnam War and his new life as a refugee in Los Angeles, where he learns his spying days aren't over. BEST SUPPORTING ACTOR SATELLITE AWARDS GOLDEN BIRD PRIZE SEOUL DRAMA AWARDS",
+   "upNextTitle": "Sunny",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/sunny",
+   "title": "Sunny",
+   "trailerQuote": "Idon'twant arobot",
+   "heroText": "SUNNY DIRECTED BY Katie Robbins, Lucy Tcherniak WRITTEN BY Katie Robbins STARRING Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura YEAR 2024 GENRE Black Comedy, Mystery Thriller, Science Fiction LANGUAGES English, Japanese EPISODES 10 WATCH ONLINE",
+   "descText": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash. As consolation, she's given Sunny, one of a new class of domestic robots made by her husband's electronics company.",
+   "upNextTitle": "Beef",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/beef",
+   "title": "Beef",
+   "trailerQuote": "I'msosick ofsmiling",
+   "heroText": "BEEF DIRECTED BY Lee Sung Jin WRITTEN BY Lee Sung Jin STARRING Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake YEAR 2023– GENRE Black Comedy, Comedy Drama, Psychological Thriller LANGUAGES English, Korean EPISODES 18 WATCH ONLINE",
+   "descText": "A road rage incident between two strangers — Danny Cho, a failing contractor with a chip on his shoulder, and Amy Lau, a self-made entrepreneur with a picturesque life — escalates into a feud that unravels their lives and relationships. BEST LIMITED SERIES · ACTOR · ACTRESS PRIMETIME EMMY AWARDS BEST LIMITED SERIES · ACTOR · ACTRESS GOLDEN GLOBES BEST ACTOR · BEST ACTRESS SCREEN ACTORS GUILD AWARDS BEST LIMITED SERIES · ACTOR · ACTRESS CRITICS CHOICE AWARDS BEST NEW SERIES · LEAD PERFORMANCE INDEPENDENT SPIRIT AWARDS BREAKTHROUGH SERIES · PERFORMANCE GOTHAM AWARDS",
+   "upNextTitle": "TheCurse",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/the-curse",
+   "title": "The Curse",
+   "trailerQuote": "I curseyou",
+   "heroText": "THE CURSE DIRECTED BY Nathan Fielder, Benny Safdie WRITTEN BY Nathan Fielder, Benny Safdie, Carrie Kemper STARRING Emma Stone, Nathan Fielder, Benny Safdie YEAR 2023–2024 GENRE Black Comedy, Psychological Thriller, Satire LANGUAGES English EPISODES 10 WATCH ONLINE",
+   "descText": "Whitney and Asher Siegel, a newlywed couple, struggle to bring their vision for eco-conscious housing to the small community of Española, New Mexico — until an eccentrically flawed reality TV producer sees opportunity in their story. BEST ACTRESS · COMEDY SERIES SATELLITE AWARDS",
+   "upNextTitle": "Such BraveGirls",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "title": "Such Brave Girls",
+   "trailerQuote": "Trauma'sallwe'vegot",
+   "heroText": "SUCH BRAVE GIRLS DIRECTED BY Kat Sadler WRITTEN BY Kat Sadler STARRING Kat Sadler, Lizzie Davidson, Louise Brealey YEAR 2023– GENRE Sitcom, Comedy LANGUAGES English EPISODES 12 WATCH ONLINE",
+   "descText": "Josie, her sister Billie and their mother Deb risk everything they have for a single scrap of love and adoration, still desperately trying to escape the reality of their cramped, crumbling, debt-ridden home. BEST SCRIPTED COMEDY BAFTA TV AWARDS WRITER – COMEDY ROYAL TELEVISION SOCIETY",
+   "upNextTitle": "IrmaVep",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/irma-vep",
+   "title": "Irma Vep",
+   "trailerQuote": "Thereisnoplan",
+   "heroText": "IRMA VEP DIRECTED BY Olivier Assayas WRITTEN BY Olivier Assayas STARRING Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael YEAR 2022 GENRE Comedy, Drama LANGUAGES English, French EPISODES 8 WATCH ONLINE",
+   "descText": "Mira, an American movie star disillusioned by her career and a recent breakup, comes to France to star as Irma Vep in a remake of the silent film classic Les Vampires. As she struggles, the distinctions between herself and the character she plays begin to blur and merge.",
+   "upNextTitle": "Mo",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/mo",
+   "title": "Mo",
+   "trailerQuote": "We carryon!",
+   "heroText": "MO DIRECTED BY Mohammed Amer, Ramy Youssef WRITTEN BY Mohammed Amer, Ramy Youssef STARRING Mohammed Amer, Teresa Ruiz, Omar Elba YEAR 2022–2025 GENRE Comedy Drama LANGUAGES English, Arabic, Spanish EPISODES 16 WATCH ONLINE",
+   "descText": "Mohammed \"Mo\" Najjar, a Palestinian refugee living in Houston, Texas, seeks asylum and US citizenship while supporting his family and straddling the cultures, languages and religions of his adopted home. ENTERTAINMENT PEABODY AWARDS BREAKTHROUGH SERIES GOTHAM AWARDS",
+   "upNextTitle": "DreamingWhilst Black",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "title": "Dreaming Whilst Black",
+   "trailerQuote": "I've beenGooglingBlackOscar films",
+   "heroText": "DREAMING WHILST BLACK DIRECTED BY Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas WRITTEN BY Adjani Salmon, Ali Hughes STARRING Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa YEAR 2023– GENRE Comedy LANGUAGES English EPISODES 12 WATCH ONLINE",
+   "descText": "Kwabena, a Black Londoner stuck in a recruitment job, tries to break into filmmaking with his producer friend Amy while navigating the gig economy, workplace discrimination and a budding relationship. EMERGING TALENT BAFTA CRAFT AWARDS BREAKTHROUGH AWARD ROYAL TELEVISION SOCIETY INTERNATIONAL PROGRAMME BROADCAST AWARDS",
+   "upNextTitle": "Euphoria",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/euphoria",
+   "title": "Euphoria",
+   "trailerQuote": "I havenever, everbeenhappier!",
+   "heroText": "EUPHORIA DIRECTED BY Sam Levinson WRITTEN BY Sam Levinson STARRING Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow YEAR 2019–2026 GENRE Teen Drama, Psychological Drama LANGUAGES English EPISODES 26 WATCH ONLINE",
+   "descText": "Euphoria follows a group of high school students as they navigate love and friendships in a world of drugs, sex, trauma, and social media. OUTSTANDING LEAD ACTRESS PRIMETIME EMMY AWARDS OUTSTANDING GUEST ACTOR PRIMETIME EMMY AWARDS ORIGINAL MUSIC AND LYRICS CREATIVE ARTS EMMY AWARDS CINEMATOGRAPHY · PICTURE EDITING CREATIVE ARTS EMMY AWARDS MAKEUP · CHOREOGRAPHY CREATIVE ARTS EMMY AWARDS +1 MORE",
+   "upNextTitle": "Ramy",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/ramy",
+   "title": "Ramy",
+   "trailerQuote": "Godknows me",
+   "heroText": "RAMY DIRECTED BY Ramy Youssef WRITTEN BY Ramy Youssef STARRING Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass YEAR 2019–2022 GENRE Comedy Drama LANGUAGES English, Arabic EPISODES 30 WATCH ONLINE",
+   "descText": "First-generation Egyptian-American Ramy Hassan and his family navigate spirituality in their politically divided New Jersey neighborhood, caught between a religious community that believes life is a moral test and a millennial generation that doubts an afterlife exists. BEST ACTOR · COMEDY SERIES GOLDEN GLOBES ENTERTAINMENT PEABODY AWARDS EPISODIC AUDIENCE AWARD SXSW FILM FESTIVAL",
+   "upNextTitle": "Random Actsof Flyness",
+   "filmFieldValues": []
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "title": "Random Acts of Flyness",
+   "trailerQuote": "Do yousuffer fromwhitethoughts?",
+   "heroText": "RANDOM ACTS OF FLYNESS DIRECTED BY Terence Nance WRITTEN BY Terence Nance STARRING Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield YEAR 2018–2022 GENRE Surrealist, Anthology LANGUAGES English EPISODES 12 WATCH ONLINE",
+   "descText": "A late-night stream-of-consciousness response to the contemporary American mediascape, built from interconnected vignettes blending verité documentary, musical performance, surrealist melodrama and animation. ENTERTAINMENT PEABODY AWARDS",
+   "upNextTitle": "HazbinHotel",
+   "filmFieldValues": []
+  }
+ ]
+}

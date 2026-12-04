@@ -1,0 +1,1807 @@
+{
+ "capturedAt": "2026-12-02",
+ "method": "Arena fetch proxy (rendered DOM text). Direct sandbox egress to a24.raviklaassens.com and raviklaassens.b-cdn.net is blocked (TLS RST); see original-access/.",
+ "gallery": {
+  "/": {
+   "heroHeading": "Discover the A24 library of Films",
+   "indexHintFirst": "Backrooms, 1 of 12",
+   "footerLabel": "A24 Films",
+   "ariaHint": "Use the left and right arrow keys to browse films. Press Enter to open the film in front, or Space to flip the disc over.",
+   "cardOrder": [
+    "backrooms",
+    "the-invite",
+    "tony",
+    "marty-supreme",
+    "the-smashing-machine",
+    "the-brutalist",
+    "the-zone-of-interest",
+    "everything-everywhere-all-at-once",
+    "uncut-gems",
+    "hereditary",
+    "lady-bird",
+    "ex-machina"
+   ],
+   "cards": {
+    "backrooms": {
+     "title": "Backrooms",
+     "directedBy": [
+      "Kane Parsons"
+     ],
+     "year": "2026",
+     "starring": [
+      "Chiwetel Ejiofor",
+      "Renate Reinsve"
+     ],
+     "reviews": [
+      {
+       "pub": "The Playlist",
+       "quote": "Something Far More Haunting",
+       "stars": 5
+      },
+      {
+       "pub": "The Daily Beast",
+       "quote": "Casts A Surrealistic Spell",
+       "stars": 4.5
+      }
+     ],
+     "discUrlTail": "/films/backrooms/disc.webp?v=7"
+    },
+    "the-invite": {
+     "title": "The Invite",
+     "directedBy": [
+      "Olivia Wilde"
+     ],
+     "year": "2026",
+     "starring": [
+      "Seth Rogen",
+      "Olivia Wilde",
+      "Penélope Cruz",
+      "Edward Norton"
+     ],
+     "reviews": [
+      {
+       "pub": "The Times",
+       "quote": "Award-Worthy, Dazzling Sex Comedy",
+       "stars": 5
+      },
+      {
+       "pub": "Los Angeles Times",
+       "quote": "Wincing Laughs Of Recognition",
+       "stars": 4.5
+      }
+     ],
+     "discUrlTail": "/films/the-invite/disc.webp?v=7"
+    },
+    "tony": {
+     "title": "Tony",
+     "directedBy": [
+      "Matt Johnson"
+     ],
+     "year": "2026",
+     "starring": [
+      "Dominic Sessa",
+      "Emilia Jones",
+      "Leo Woodall",
+      "Antonio Banderas",
+      "Stavros Halkias"
+     ],
+     "reviews": [
+      {
+       "pub": "Consequence",
+       "quote": "Power Of The Unexpected",
+       "stars": 4.5
+      },
+      {
+       "pub": "The Globe and Mail",
+       "quote": "Rich One-Perfect-Summer Cinema",
+       "stars": 4.5
+      }
+     ],
+     "discUrlTail": "/films/tony/disc.webp?v=7"
+    },
+    "marty-supreme": {
+     "title": "Marty Supreme",
+     "directedBy": [
+      "Josh Safdie"
+     ],
+     "year": "2025",
+     "starring": [
+      "Timothée Chalamet",
+      "Gwyneth Paltrow",
+      "Kevin O'Leary",
+      "Odessa A’zion",
+      "Abel Ferrara"
+     ],
+     "reviews": [
+      {
+       "pub": "Variety",
+       "quote": "One Of Year’s Masterpieces",
+       "stars": 5
+      },
+      {
+       "pub": "Slashfilm",
+       "quote": "Chalamet’s Best Career Performance",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/marty-supreme/disc.webp?v=7"
+    },
+    "the-smashing-machine": {
+     "title": "The Smashing Machine",
+     "directedBy": [
+      "Benny Safdie"
+     ],
+     "year": "2025",
+     "starring": [
+      "Dwayne Johnson",
+      "Emily Blunt"
+     ],
+     "reviews": [
+      {
+       "pub": "Variety",
+       "quote": "Subtler And More Moving",
+       "stars": 4.5
+      },
+      {
+       "pub": "Austin Chronicle",
+       "quote": "A Surprisingly Gentle Giant",
+       "stars": 4.5
+      }
+     ],
+     "discUrlTail": "/films/the-smashing-machine/disc.webp?v=7"
+    },
+    "the-brutalist": {
+     "title": "The Brutalist",
+     "directedBy": [
+      "Brady Corbet"
+     ],
+     "year": "2024",
+     "starring": [
+      "Adrien Brody",
+      "Felicity Jones",
+      "Guy Pearce",
+      "Joe Alwyn",
+      "Raffey Cassidy"
+     ],
+     "reviews": [
+      {
+       "pub": "The Guardian",
+       "quote": "Thrilling Directness And Storytelling Force",
+       "stars": 5
+      },
+      {
+       "pub": "Rolling Stone",
+       "quote": "Storytelling Chops, Nerve And Verve",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/the-brutalist/disc.webp?v=7"
+    },
+    "the-zone-of-interest": {
+     "title": "The Zone of Interest",
+     "directedBy": [
+      "Jonathan Glazer"
+     ],
+     "year": "2023",
+     "starring": [
+      "Sandra Hüller",
+      "Christian Friedel"
+     ],
+     "reviews": [
+      {
+       "pub": "Variety",
+       "quote": "Chilling And Profound",
+       "stars": 5
+      },
+      {
+       "pub": "Time",
+       "quote": "Devastating In The Quietest Way",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/the-zone-of-interest/disc.webp?v=7"
+    },
+    "everything-everywhere-all-at-once": {
+     "title": "Everything Everywhere All at Once",
+     "directedBy": [
+      "Daniel Kwan",
+      "Daniel Scheinert"
+     ],
+     "year": "2022",
+     "starring": [
+      "Michelle Yeoh",
+      "Stephanie Hsu",
+      "Ke Huy Quan",
+      "Jenny Slate",
+      "Harry Shum Jr."
+     ],
+     "reviews": [
+      {
+       "pub": "The New York Times",
+       "quote": "Galaxy-Brain Head Trip",
+       "stars": 5
+      },
+      {
+       "pub": "IndieWire",
+       "quote": "An Orgiastic Work Of Slaphappy Genius",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/everything-everywhere-all-at-once/disc.webp?v=7"
+    },
+    "uncut-gems": {
+     "title": "Uncut Gems",
+     "directedBy": [
+      "Josh Safdie",
+      "Benny Safdie"
+     ],
+     "year": "2019",
+     "starring": [
+      "Adam Sandler",
+      "Lakeith Stanfield",
+      "Julia Fox",
+      "Kevin Garnett",
+      "Idina Menzel"
+     ],
+     "reviews": [
+      {
+       "pub": "Variety",
+       "quote": "Locked Inside The Pinwheeling Brain",
+       "stars": 5
+      },
+      {
+       "pub": "RogerEbert.com",
+       "quote": "Delusion Feeds Addiction",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/uncut-gems/disc.webp?v=7"
+    },
+    "hereditary": {
+     "title": "Hereditary",
+     "directedBy": [
+      "Ari Aster"
+     ],
+     "year": "2018",
+     "starring": [
+      "Toni Collette",
+      "Alex Wolff",
+      "Milly Shapiro",
+      "Ann Dowd",
+      "Gabriel Byrne"
+     ],
+     "reviews": [
+      {
+       "pub": "The Guardian",
+       "quote": "A Brilliant Machine For Scaring Us",
+       "stars": 5
+      },
+      {
+       "pub": "RogerEbert.com",
+       "quote": "Creepy Beyond Belief",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/hereditary/disc.webp?v=7"
+    },
+    "lady-bird": {
+     "title": "Lady Bird",
+     "directedBy": [
+      "Greta Gerwig"
+     ],
+     "year": "2017",
+     "starring": [
+      "Saoirse Ronan",
+      "Laurie Metcalf",
+      "Tracy Letts",
+      "Lucas Hedges",
+      "Timothée Chalamet"
+     ],
+     "reviews": [
+      {
+       "pub": "The New York Times",
+       "quote": "Never Quite Like This",
+       "stars": 5
+      },
+      {
+       "pub": "Los Angeles Times",
+       "quote": "As Warm As It Is Smart",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/lady-bird/disc.webp?v=7"
+    },
+    "ex-machina": {
+     "title": "Ex Machina",
+     "directedBy": [
+      "Alex Garland"
+     ],
+     "year": "2015",
+     "starring": [
+      "Oscar Isaac",
+      "Domhnall Gleeson",
+      "Alicia Vikander"
+     ],
+     "reviews": [
+      {
+       "pub": "RogerEbert.com",
+       "quote": "A Rare And Welcome Exception",
+       "stars": 5
+      },
+      {
+       "pub": "Los Angeles Times",
+       "quote": "Shrewdly Imagined And Persuasively Made",
+       "stars": 5
+      }
+     ],
+     "discUrlTail": "/films/ex-machina/disc.webp?v=7"
+    }
+   }
+  },
+  "/television": {
+   "heroHeading": "Discover the A24 library of Television",
+   "indexHintFirst": "Hazbin Hotel, 1 of 12",
+   "footerLabel": "A24 Television",
+   "cardOrder": [
+    "hazbin-hotel",
+    "the-sympathizer",
+    "sunny",
+    "beef",
+    "the-curse",
+    "such-brave-girls",
+    "irma-vep",
+    "mo",
+    "dreaming-whilst-black",
+    "euphoria",
+    "ramy",
+    "random-acts-of-flyness"
+   ],
+   "cards": {
+    "hazbin-hotel": {
+     "title": "Hazbin Hotel",
+     "directedBy": [
+      "Vivienne Medrano"
+     ],
+     "year": "2024–",
+     "starring": [
+      "Erika Henningsen",
+      "Stephanie Beatriz",
+      "Blake Roman"
+     ],
+     "reviews": [
+      {
+       "pub": "Collider",
+       "quote": "Outperformed Every Expectation I Had",
+       "stars": 4.5
+      },
+      {
+       "pub": "IGN",
+       "quote": "Lovably Layered Characters",
+       "stars": 4
+      }
+     ]
+    },
+    "the-sympathizer": {
+     "title": "The Sympathizer",
+     "directedBy": [
+      "Park Chan-wook"
+     ],
+     "year": "2024",
+     "starring": [
+      "Hoa Xuande",
+      "Fred Nguyen Khan",
+      "Toan Le",
+      "Vy Le",
+      "Alan Trong"
+     ],
+     "reviews": [
+      {
+       "pub": "Time",
+       "quote": "Vibrant, Faithful Yet Often Audacious",
+       "stars": 5
+      },
+      {
+       "pub": "Collider",
+       "quote": "A Future Television Classic",
+       "stars": 4.5
+      }
+     ]
+    },
+    "sunny": {
+     "title": "Sunny",
+     "directedBy": [
+      "Katie Robbins",
+      "Lucy Tcherniak"
+     ],
+     "year": "2024",
+     "starring": [
+      "Rashida Jones",
+      "Hidetoshi Nishijima",
+      "Joanna Sotomura",
+      "Judy Ongg",
+      "Jun Kunimura"
+     ],
+     "reviews": [
+      {
+       "pub": "The Observer",
+       "quote": "Original And Tonally Arresting",
+       "stars": 5
+      },
+      {
+       "pub": "RogerEbert.com",
+       "quote": "Not Only An Engaging Thriller",
+       "stars": 4.5
+      }
+     ]
+    },
+    "beef": {
+     "title": "Beef",
+     "directedBy": [
+      "Lee Sung Jin"
+     ],
+     "year": "2023–",
+     "starring": [
+      "Steven Yeun",
+      "Ali Wong",
+      "Joseph Lee",
+      "Young Mazino",
+      "Patti Yasutake"
+     ],
+     "reviews": [
+      {
+       "pub": "The Hollywood Reporter",
+       "quote": "Their Energy Crackles",
+       "stars": 5
+      },
+      {
+       "pub": "Time",
+       "quote": "A Smart, Sophisticated Comedy",
+       "stars": 5
+      }
+     ]
+    },
+    "the-curse": {
+     "title": "The Curse",
+     "directedBy": [
+      "Nathan Fielder",
+      "Benny Safdie"
+     ],
+     "year": "2023–2024",
+     "starring": [
+      "Emma Stone",
+      "Nathan Fielder",
+      "Benny Safdie"
+     ],
+     "reviews": [
+      {
+       "pub": "Consequence",
+       "quote": "Loaded, Unsettling, And Magnificent",
+       "stars": 5
+      },
+      {
+       "pub": "Time",
+       "quote": "Strange, Riveting, And Often Hilarious",
+       "stars": 4.5
+      }
+     ]
+    },
+    "such-brave-girls": {
+     "title": "Such Brave Girls",
+     "directedBy": [
+      "Kat Sadler"
+     ],
+     "year": "2023–",
+     "starring": [
+      "Kat Sadler",
+      "Lizzie Davidson",
+      "Louise Brealey"
+     ],
+     "reviews": [
+      {
+       "pub": "The Guardian",
+       "quote": "A Total Knockout",
+       "stars": 5
+      },
+      {
+       "pub": "The Hollywood Reporter",
+       "quote": "Lethally Droll And Riotously Depressing",
+       "stars": 4
+      }
+     ]
+    },
+    "irma-vep": {
+     "title": "Irma Vep",
+     "directedBy": [
+      "Olivier Assayas"
+     ],
+     "year": "2022",
+     "starring": [
+      "Alicia Vikander",
+      "Adria Arjona",
+      "Carrie Brownstein",
+      "Jerrod Carmichael"
+     ],
+     "reviews": [
+      {
+       "pub": "The A.V. Club",
+       "quote": "Wistful But Believable Dialogue",
+       "stars": 5
+      },
+      {
+       "pub": "The Atlantic",
+       "quote": "A Pleasurable Lightness",
+       "stars": 4.5
+      }
+     ]
+    },
+    "mo": {
+     "title": "Mo",
+     "directedBy": [
+      "Mohammed Amer",
+      "Ramy Youssef"
+     ],
+     "year": "2022–2025",
+     "starring": [
+      "Mohammed Amer",
+      "Teresa Ruiz",
+      "Omar Elba"
+     ],
+     "reviews": [
+      {
+       "pub": "The A.V. Club",
+       "quote": "Masterful Comic Relief",
+       "stars": 5
+      },
+      {
+       "pub": "Time",
+       "quote": "Self-Deprecating Humor And Slice-Of-Life Scope",
+       "stars": 4.5
+      }
+     ]
+    },
+    "dreaming-whilst-black": {
+     "title": "Dreaming Whilst Black",
+     "directedBy": [
+      "Adjani Salmon",
+      "Maximilian Evans",
+      "Natasha Jatania",
+      "Laura Seixas"
+     ],
+     "year": "2023–",
+     "starring": [
+      "Adjani Salmon",
+      "Dani Moseley",
+      "Rachel Adedeji",
+      "Babirye Bukilwa"
+     ],
+     "reviews": [
+      {
+       "pub": "The Guardian",
+       "quote": "Quietly Rips Up The Formula",
+       "stars": 5
+      },
+      {
+       "pub": "RogerEbert.com",
+       "quote": "Hilarious And Authentic Portrayal",
+       "stars": 4.5
+      }
+     ]
+    },
+    "euphoria": {
+     "title": "Euphoria",
+     "directedBy": [
+      "Sam Levinson"
+     ],
+     "year": "2019–2026",
+     "starring": [
+      "Zendaya",
+      "Hunter Schafer",
+      "Jacob Elordi",
+      "Sydney Sweeney",
+      "Alexa Demie"
+     ],
+     "reviews": [
+      {
+       "pub": "The Hollywood Reporter",
+       "quote": "An Absolute Revelation Here",
+       "stars": 5
+      },
+      {
+       "pub": "Consequence",
+       "quote": "A Remarkable Zendaya Anchors Euphoria",
+       "stars": 4.5
+      }
+     ]
+    },
+    "ramy": {
+     "title": "Ramy",
+     "directedBy": [
+      "Ramy Youssef"
+     ],
+     "year": "2019–2022",
+     "starring": [
+      "Ramy Youssef",
+      "Amr Waked",
+      "Mohammed Amer",
+      "Hiam Abbass"
+     ],
+     "reviews": [
+      {
+       "pub": "Entertainment Weekly",
+       "quote": "Ramy Is Essential Viewing",
+       "stars": 4.5
+      },
+      {
+       "pub": "The Hollywood Reporter",
+       "quote": "Depth And Diversity Of Perspectives",
+       "stars": 4.5
+      }
+     ]
+    },
+    "random-acts-of-flyness": {
+     "title": "Random Acts of Flyness",
+     "directedBy": [
+      "Terence Nance"
+     ],
+     "year": "2018–2022",
+     "starring": [
+      "Terence Nance",
+      "Jon Hamm",
+      "Whoopi Goldberg",
+      "Lakeith Stanfield"
+     ],
+     "reviews": [
+      {
+       "pub": "The New Yorker",
+       "quote": "A Work Of Meticulous Composition",
+       "stars": 5
+      },
+      {
+       "pub": "The New York Times",
+       "quote": "Like Almost Nothing You've Seen",
+       "stars": 4.5
+      }
+     ]
+    }
+   }
+  }
+ },
+ "catalogHiddenList": {
+  "note": "data-scroll-next list rendered on every production page: slug, year, genres, runtime/episodes for all 24",
+  "backrooms": {
+   "year": "2026",
+   "genres": "Science Fiction, Psychological Horror",
+   "runtime": "1:50:00",
+   "type": "Film"
+  },
+  "the-invite": {
+   "year": "2026",
+   "genres": "Comedy, Drama",
+   "runtime": "1:47:00",
+   "type": "Film"
+  },
+  "tony": {
+   "year": "2026",
+   "genres": "Biographical, Comedy, Drama",
+   "runtime": "1:46:00",
+   "type": "Film"
+  },
+  "marty-supreme": {
+   "year": "2025",
+   "genres": "Comedy, Drama, Sport",
+   "runtime": "2:29:00",
+   "type": "Film"
+  },
+  "the-smashing-machine": {
+   "year": "2025",
+   "genres": "Biographical, Sport, Drama",
+   "runtime": "2:03:00",
+   "type": "Film"
+  },
+  "the-brutalist": {
+   "year": "2024",
+   "genres": "Drama, Epic, Period",
+   "runtime": "3:35:00",
+   "type": "Film"
+  },
+  "the-zone-of-interest": {
+   "year": "2023",
+   "genres": "Drama, Historical",
+   "runtime": "1:45:00",
+   "type": "Film"
+  },
+  "everything-everywhere-all-at-once": {
+   "year": "2022",
+   "genres": "Comedy, Drama, Science Fiction",
+   "runtime": "2:19:00",
+   "type": "Film"
+  },
+  "uncut-gems": {
+   "year": "2019",
+   "genres": "Crime, Thriller",
+   "runtime": "2:15:00",
+   "type": "Film"
+  },
+  "hereditary": {
+   "year": "2018",
+   "genres": "Supernatural Horror, Psychological Horror",
+   "runtime": "2:07:00",
+   "type": "Film"
+  },
+  "lady-bird": {
+   "year": "2017",
+   "genres": "Coming-Of-Age, Comedy, Drama",
+   "runtime": "1:34:00",
+   "type": "Film"
+  },
+  "ex-machina": {
+   "year": "2015",
+   "genres": "Science Fiction, Thriller",
+   "runtime": "1:48:00",
+   "type": "Film"
+  },
+  "hazbin-hotel": {
+   "year": "2024–",
+   "genres": "Musical, Black Comedy, Adult Animation",
+   "episodes": "16",
+   "type": "Television"
+  },
+  "the-sympathizer": {
+   "year": "2024",
+   "genres": "Black Comedy, Historical Drama, Spy Thriller",
+   "episodes": "7",
+   "type": "Television"
+  },
+  "sunny": {
+   "year": "2024",
+   "genres": "Black Comedy, Mystery Thriller, Science Fiction",
+   "episodes": "10",
+   "type": "Television"
+  },
+  "beef": {
+   "year": "2023–",
+   "genres": "Black Comedy, Comedy Drama, Psychological Thriller",
+   "episodes": "18",
+   "type": "Television"
+  },
+  "the-curse": {
+   "year": "2023–2024",
+   "genres": "Black Comedy, Psychological Thriller, Satire",
+   "episodes": "10",
+   "type": "Television"
+  },
+  "such-brave-girls": {
+   "year": "2023–",
+   "genres": "Sitcom, Comedy",
+   "episodes": "12",
+   "type": "Television"
+  },
+  "irma-vep": {
+   "year": "2022",
+   "genres": "Comedy, Drama",
+   "episodes": "8",
+   "type": "Television"
+  },
+  "mo": {
+   "year": "2022–2025",
+   "genres": "Comedy Drama",
+   "episodes": "16",
+   "type": "Television"
+  },
+  "dreaming-whilst-black": {
+   "year": "2023–",
+   "genres": "Comedy",
+   "episodes": "12",
+   "type": "Television"
+  },
+  "euphoria": {
+   "year": "2019–2026",
+   "genres": "Teen Drama, Psychological Drama",
+   "episodes": "26",
+   "type": "Television"
+  },
+  "ramy": {
+   "year": "2019–2022",
+   "genres": "Comedy Drama",
+   "episodes": "30",
+   "type": "Television"
+  },
+  "random-acts-of-flyness": {
+   "year": "2018–2022",
+   "genres": "Surrealist, Anthology",
+   "episodes": "12",
+   "type": "Television"
+  }
+ },
+ "productions": {
+  "backrooms": {
+   "title": "Backrooms",
+   "h1Note": "wrap-flow spaced",
+   "directedBy": [
+    "Kane Parsons"
+   ],
+   "writtenBy": [
+    "Will Soodik"
+   ],
+   "starring": [
+    "Chiwetel Ejiofor",
+    "Renate Reinsve"
+   ],
+   "year": "2026",
+   "genre": "Science Fiction, Psychological Horror",
+   "languages": "English",
+   "runtime": "1:50:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/backrooms/umc.cmc.gceh2i2w95yi0dm29fusg3jw",
+    "GET IN BLU-RAY https://shop.a24films.com/products/backrooms-blu-ray"
+   ],
+   "trailerQuote": "I like it in here",
+   "synopsis": "A strange doorway appears in the basement of a furniture showroom.",
+   "awards": [],
+   "upNext": "The Invite"
+  },
+  "the-invite": {
+   "title": "The Invite",
+   "directedBy": [
+    "Olivia Wilde"
+   ],
+   "writtenBy": [
+    "Will McCormack",
+    "Rashida Jones",
+    "Cesc Gay"
+   ],
+   "starring": [
+    "Seth Rogen",
+    "Olivia Wilde",
+    "Penélope Cruz",
+    "Edward Norton"
+   ],
+   "year": "2026",
+   "genre": "Comedy, Drama",
+   "languages": "English",
+   "runtime": "1:47:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/the-invite/umc.cmc.3sbug5lvmkkj1z2j3myx2g7wd"
+   ],
+   "trailerQuote": "It's called a conversation!",
+   "synopsis": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+   "awards": [],
+   "upNext": "Tony"
+  },
+  "tony": {
+   "title": "Tony",
+   "directedBy": [
+    "Matt Johnson"
+   ],
+   "writtenBy": [
+    "Matt Johnson",
+    "Matthew Miller",
+    "Todd Bartels",
+    "Lou Howe"
+   ],
+   "starring": [
+    "Dominic Sessa",
+    "Emilia Jones",
+    "Leo Woodall",
+    "Antonio Banderas",
+    "Stavros Halkias"
+   ],
+   "year": "2026",
+   "genre": "Biographical, Comedy, Drama",
+   "languages": "English",
+   "runtime": "1:46:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/tony/umc.cmc.2dl1qpr9j3uexq1aaugqof40o?ctx_at=6"
+   ],
+   "trailerQuote": "Only my mother calls me Anthony",
+   "synopsis": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+   "awards": [],
+   "upNext": "Marty Supreme"
+  },
+  "marty-supreme": {
+   "title": "Marty Supreme",
+   "directedBy": [
+    "Josh Safdie"
+   ],
+   "writtenBy": [
+    "Josh Safdie",
+    "Ronald Bronstein"
+   ],
+   "starring": [
+    "Timothée Chalamet",
+    "Gwyneth Paltrow",
+    "Kevin O'Leary",
+    "Odessa A’zion",
+    "Abel Ferrara",
+    "Tyler Okonma"
+   ],
+   "year": "2025",
+   "genre": "Comedy, Drama, Sport",
+   "languages": "English, Japanese, French, Bosnian",
+   "runtime": "2:29:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/marty-supreme/umc.cmc.2dzsje8605ufrvacjnxcr0gak",
+    "GET IN BLU-RAY https://shop.a24films.com/products/marty-supreme-blu-ray"
+   ],
+   "trailerQuote": "I have a purpose",
+   "synopsis": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+   "awards": [
+    [
+     "BEST ACTOR",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "BEST ACTOR",
+     "CRITICS CHOICE AWARDS"
+    ],
+    [
+     "BEST ACTOR",
+     "AACTA INTERNATIONAL AWARDS"
+    ],
+    [
+     "BEST PICTURE · BEST ACTOR",
+     "SATELLITE AWARDS"
+    ],
+    [
+     "BEST SCREENPLAY",
+     "NEW YORK FILM CRITICS CIRCLE"
+    ],
+    [
+     "BEST EDITING",
+     "LOS ANGELES FILM CRITICS ASSOCIATION"
+    ],
+    [
+     "+39 more",
+     ""
+    ]
+   ],
+   "upNext": "The Smashing Machine"
+  },
+  "the-smashing-machine": {
+   "title": "The Smashing Machine",
+   "directedBy": [
+    "Benny Safdie"
+   ],
+   "writtenBy": [
+    "Benny Safdie"
+   ],
+   "starring": [
+    "Dwayne Johnson",
+    "Emily Blunt"
+   ],
+   "year": "2025",
+   "genre": "Biographical, Sport, Drama",
+   "languages": "English",
+   "runtime": "2:03:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/the-smashing-machine/umc.cmc.71wzerdj91fo8ep11rcbu3tei",
+    "GET IN BLU-RAY https://shop.a24films.com/products/smashing-machine-blu-ray"
+   ],
+   "trailerQuote": "I've never lost a fight",
+   "synopsis": "The story of legendary mixed martial arts & UFC fighter Mark Kerr.",
+   "awards": [
+    [
+     "SILVER LION",
+     "VENICE FILM FESTIVAL"
+    ],
+    [
+     "MAVERICK DIRECTOR",
+     "SAVANNAH FILM FESTIVAL"
+    ],
+    [
+     "CREATIVE IMPACT IN ACTING",
+     "PALM SPRINGS FILM FESTIVAL"
+    ]
+   ],
+   "upNext": "The Brutalist"
+  },
+  "the-brutalist": {
+   "title": "The Brutalist",
+   "directedBy": [
+    "Brady Corbet"
+   ],
+   "writtenBy": [
+    "Brady Corbet",
+    "Mona Fastvold"
+   ],
+   "starring": [
+    "Adrien Brody",
+    "Felicity Jones",
+    "Guy Pearce",
+    "Joe Alwyn",
+    "Raffey Cassidy",
+    "Stacy Martin",
+    "Emma Laird",
+    "Isaach De Bankolé",
+    "Alessandro Nivola"
+   ],
+   "year": "2024",
+   "genre": "Drama, Epic, Period",
+   "languages": "English",
+   "runtime": "3:35:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/the-brutalist/umc.cmc.2n2y70pww3ds8rcdeeu2h6u82",
+    "GET IN BLU-RAY https://shop.a24films.com/products/the-brutalist-blu-ray"
+   ],
+   "trailerQuote": "They do not want us here",
+   "synopsis": "Escaping post-war Europe, visionary architect László Tóth arrives in America to rebuild his life, his work, and his marriage to his wife Erzsébet after being forced apart during wartime by shifting borders and regimes.",
+   "awards": [
+    [
+     "BEST ACTOR · SCORE · CINEMATOGRAPHY",
+     "ACADEMY AWARDS"
+    ],
+    [
+     "BEST DIRECTOR · ACTOR · CINEMATOGRAPHY",
+     "BAFTA AWARDS"
+    ],
+    [
+     "BEST DRAMA · DIRECTOR · ACTOR",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "BEST ACTOR",
+     "CRITICS CHOICE AWARDS"
+    ],
+    [
+     "SILVER LION",
+     "VENICE FILM FESTIVAL"
+    ],
+    [
+     "BEST FILM · BEST ACTOR",
+     "NEW YORK FILM CRITICS CIRCLE"
+    ],
+    [
+     "+51 more",
+     ""
+    ]
+   ],
+   "upNext": "The Zone of Interest"
+  },
+  "the-zone-of-interest": {
+   "title": "The Zone of Interest",
+   "directedBy": [
+    "Jonathan Glazer"
+   ],
+   "writtenBy": [
+    "Jonathan Glazer"
+   ],
+   "starring": [
+    "Sandra Hüller",
+    "Christian Friedel"
+   ],
+   "year": "2023",
+   "genre": "Drama, Historical",
+   "languages": "German, Polish, Yiddish",
+   "runtime": "1:45:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/the-zone-of-interest/umc.cmc.7kkyptyet8f8uon4ijegjj1di",
+    "GET IN BLU-RAY https://shop.a24films.com/products/the-zone-of-interest-blu-ray"
+   ],
+   "trailerQuote": "This is our living space",
+   "synopsis": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+   "awards": [
+    [
+     "BEST INTERNATIONAL FILM · SOUND",
+     "ACADEMY AWARDS"
+    ],
+    [
+     "FILM NOT IN ENGLISH · BRITISH FILM",
+     "BAFTA AWARDS"
+    ],
+    [
+     "GRAND PRIX · FIPRESCI PRIZE",
+     "CANNES FILM FESTIVAL"
+    ]
+   ],
+   "upNext": "Everything Everywhere All at Once"
+  },
+  "everything-everywhere-all-at-once": {
+   "title": "Everything Everywhere All at Once",
+   "directedBy": [
+    "Daniel Kwan",
+    "Daniel Scheinert"
+   ],
+   "writtenBy": [
+    "Daniel Kwan",
+    "Daniel Scheinert"
+   ],
+   "starring": [
+    "Michelle Yeoh",
+    "Stephanie Hsu",
+    "Ke Huy Quan",
+    "Jenny Slate",
+    "Harry Shum Jr.",
+    "James Hong",
+    "Jamie Lee Curtis"
+   ],
+   "year": "2022",
+   "genre": "Comedy, Drama, Science Fiction",
+   "languages": "English, Mandarin, Cantonese",
+   "runtime": "2:19:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/everything-everywhere-all-at-once/umc.cmc.5cxq4yswbsp3apykshwrcb890",
+    "GET IN BLU-RAY https://shop.a24films.com/products/everything-everywhere-all-at-once-collectors-edition"
+   ],
+   "trailerQuote": "Please, be kind",
+   "synopsis": "A hilarious and big-hearted sci-fi action adventure about an exhausted Chinese American woman who can't seem to finish her taxes.",
+   "awards": [
+    [
+     "BEST PICTURE · DIRECTOR · ACTRESS",
+     "ACADEMY AWARDS"
+    ],
+    [
+     "BEST EDITING",
+     "BAFTA AWARDS"
+    ],
+    [
+     "BEST ACTRESS · SUPPORTING ACTOR",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "BEST CAST · ACTRESS · SUPPORTING ACTOR",
+     "SCREEN ACTORS GUILD AWARDS"
+    ],
+    [
+     "BEST PICTURE · DIRECTOR · SCREENPLAY",
+     "CRITICS CHOICE AWARDS"
+    ],
+    [
+     "BEST FEATURE · DIRECTOR · LEAD PERFORMANCE",
+     "INDEPENDENT SPIRIT AWARDS"
+    ],
+    [
+     "+328 more",
+     ""
+    ]
+   ],
+   "upNext": "Uncut Gems"
+  },
+  "uncut-gems": {
+   "title": "Uncut Gems",
+   "directedBy": [
+    "Josh Safdie",
+    "Benny Safdie"
+   ],
+   "writtenBy": [
+    "Ronald Bronstein",
+    "Josh Safdie",
+    "Benny Safdie"
+   ],
+   "starring": [
+    "Adam Sandler",
+    "Lakeith Stanfield",
+    "Julia Fox",
+    "Kevin Garnett",
+    "Idina Menzel",
+    "Eric Bogosian",
+    "Judd Hirsch"
+   ],
+   "year": "2019",
+   "genre": "Crime, Thriller",
+   "languages": "English",
+   "runtime": "2:15:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/uncut-gems/umc.cmc.6gvajoorjuatgnry10hca2rm2",
+    "GET IN BLU-RAY https://www.criterion.com/films/31917-uncut-gems"
+   ],
+   "trailerQuote": "This is how I win",
+   "synopsis": "An electrifying crime thriller about Howard Ratner, a charismatic New York City jeweler always on the lookout for the next big score, who must balance business, family and encroaching adversaries in his relentless pursuit of the ultimate win.",
+   "awards": [
+    [
+     "BEST DIRECTOR",
+     "NEW YORK FILM CRITICS CIRCLE"
+    ],
+    [
+     "BEST DIRECTOR · MALE LEAD · EDITING",
+     "INDEPENDENT SPIRIT AWARDS"
+    ],
+    [
+     "BEST ACTOR · SCREENPLAY",
+     "NATIONAL BOARD OF REVIEW"
+    ],
+    [
+     "BEST SCREENPLAY · SCORE",
+     "FLORIDA FILM CRITICS CIRCLE"
+    ],
+    [
+     "BEST DIRECTOR · EDITING",
+     "SAN DIEGO FILM CRITICS SOCIETY"
+    ],
+    [
+     "BEST EDITING · SCORE",
+     "SEATTLE FILM CRITICS SOCIETY"
+    ],
+    [
+     "+2 more",
+     ""
+    ]
+   ],
+   "upNext": "Hereditary"
+  },
+  "hereditary": {
+   "title": "Hereditary",
+   "directedBy": [
+    "Ari Aster"
+   ],
+   "writtenBy": [
+    "Ari Aster"
+   ],
+   "starring": [
+    "Toni Collette",
+    "Alex Wolff",
+    "Milly Shapiro",
+    "Ann Dowd",
+    "Gabriel Byrne"
+   ],
+   "year": "2018",
+   "genre": "Supernatural Horror, Psychological Horror",
+   "languages": "English",
+   "runtime": "2:07:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/hereditary/umc.cmc.1p8skf72cqba9t91v2rqjbeyv",
+    "GET IN BLU-RAY https://www.amazon.com/Hereditary-Gabriel-Byrne/dp/B07FLG9Z7N"
+   ],
+   "trailerQuote": "I am your mother!",
+   "synopsis": "When Ellen, the matriarch of the Graham family, passes away, her daughter's family begins to unravel cryptic and increasingly terrifying secrets about their ancestry.",
+   "awards": [
+    [
+     "BEST ACTRESS",
+     "GOTHAM AWARDS"
+    ],
+    [
+     "BEST ACTRESS · PROMISING FILMMAKER",
+     "CHICAGO FILM CRITICS ASSOCIATION"
+    ],
+    [
+     "BEST ACTRESS",
+     "DETROIT FILM CRITICS SOCIETY"
+    ],
+    [
+     "BEST ACTRESS",
+     "ST. LOUIS FILM CRITICS"
+    ],
+    [
+     "BEST WIDE RELEASE · DIRECTOR · ACTRESS",
+     "FANGORIA CHAINSAW AWARDS"
+    ],
+    [
+     "SUPPORTING ACTOR · SCREENPLAY · BEST KILL",
+     "FANGORIA CHAINSAW AWARDS"
+    ]
+   ],
+   "upNext": "Lady Bird"
+  },
+  "lady-bird": {
+   "title": "Lady Bird",
+   "directedBy": [
+    "Greta Gerwig"
+   ],
+   "writtenBy": [
+    "Greta Gerwig"
+   ],
+   "starring": [
+    "Saoirse Ronan",
+    "Laurie Metcalf",
+    "Tracy Letts",
+    "Lucas Hedges",
+    "Timothée Chalamet",
+    "Beanie Feldstein",
+    "Stephen McKinley Henderson",
+    "Lois Smith"
+   ],
+   "year": "2017",
+   "genre": "Coming-Of-Age, Comedy, Drama",
+   "languages": "English",
+   "runtime": "1:34:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/lady-bird/umc.cmc.f3kclpn70i0yz3sh6yw52lmw",
+    "GET IN BLU-RAY https://www.amazon.com/Lady-Bird-Blu-ray-Saoirse-Ronan/dp/B0788XVVWG"
+   ],
+   "trailerQuote": "But do you like me?",
+   "synopsis": "Set in Sacramento in 2002, Christine \"Lady Bird\" McPherson fights against but is exactly like her wildly loving, deeply opinionated and strong-willed mother, in an affecting look at the relationships that shape us and the unmatched beauty of a place called home.",
+   "awards": [
+    [
+     "BEST COMEDY · BEST ACTRESS",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "BEST FILM",
+     "NEW YORK FILM CRITICS CIRCLE"
+    ],
+    [
+     "BEST FILM · DIRECTOR · SUPPORTING ACTRESS",
+     "NATIONAL SOCIETY OF FILM CRITICS"
+    ],
+    [
+     "BEST SCREENPLAY",
+     "INDEPENDENT SPIRIT AWARDS"
+    ],
+    [
+     "BEST DIRECTOR · SUPPORTING ACTRESS",
+     "NATIONAL BOARD OF REVIEW"
+    ]
+   ],
+   "upNext": "Ex Machina"
+  },
+  "ex-machina": {
+   "title": "Ex Machina",
+   "directedBy": [
+    "Alex Garland"
+   ],
+   "writtenBy": [
+    "Alex Garland"
+   ],
+   "starring": [
+    "Oscar Isaac",
+    "Domhnall Gleeson",
+    "Alicia Vikander"
+   ],
+   "year": "2015",
+   "genre": "Science Fiction, Thriller",
+   "languages": "English",
+   "runtime": "1:48:00",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/movie/ex-machina/umc.cmc.3px5tjkllmjkrluv2ui9m6hbw",
+    "GET IN BLU-RAY https://www.amazon.com/Machina-DVD-Digital-Oscar-Isaac/dp/B00XI059W8"
+   ],
+   "trailerQuote": "Creating something that hates you",
+   "synopsis": "A young programmer wins a competition to spend a week at the private mountain estate of his company's brilliant, reclusive CEO, where he is charged with evaluating the consciousness of Ava, an artificial intelligence more sophisticated and more deceptive than either man imagined.",
+   "awards": [
+    [
+     "BEST VISUAL EFFECTS",
+     "ACADEMY AWARDS"
+    ],
+    [
+     "BEST SCI-FI/HORROR MOVIE",
+     "CRITICS CHOICE AWARDS"
+    ]
+   ],
+   "upNext": "Backrooms"
+  },
+  "hazbin-hotel": {
+   "title": "Hazbin Hotel",
+   "directedBy": [
+    "Vivienne Medrano"
+   ],
+   "writtenBy": [
+    "Vivienne Medrano"
+   ],
+   "starring": [
+    "Erika Henningsen",
+    "Stephanie Beatriz",
+    "Blake Roman"
+   ],
+   "year": "2024–",
+   "genre": "Musical, Black Comedy, Adult Animation",
+   "languages": "English",
+   "episodes": "16",
+   "links": [
+    "WATCH ONLINE https://www.primevideo.com/detail/0HZWTBZYQQXYW48YBANMDM2MZE"
+   ],
+   "trailerQuote": "I was an Overlord once",
+   "synopsis": "Charlie, the princess of Hell, pursues her seemingly impossible goal of rehabilitating demons, opening a hotel in the hope that its patrons can prove their souls are redeemable.",
+   "awards": [
+    [
+     "BEST ANIMATED SERIES · VOICE-OVER",
+     "ASTRA TV AWARDS"
+    ]
+   ],
+   "upNext": "The Sympathizer"
+  },
+  "the-sympathizer": {
+   "title": "The Sympathizer",
+   "directedBy": [
+    "Park Chan-wook"
+   ],
+   "writtenBy": [
+    "Park Chan-wook",
+    "Don McKellar"
+   ],
+   "starring": [
+    "Hoa Xuande",
+    "Fred Nguyen Khan",
+    "Toan Le",
+    "Vy Le",
+    "Alan Trong",
+    "Ky Duyen",
+    "Sandra Oh",
+    "Robert Downey Jr."
+   ],
+   "year": "2024",
+   "genre": "Black Comedy, Historical Drama, Spy Thriller",
+   "languages": "English, Vietnamese",
+   "episodes": "7",
+   "links": [
+    "WATCH ONLINE https://www.primevideo.com/detail/0MOJS45VB25VAVG2TMJ5PQIDVE"
+   ],
+   "trailerQuote": "Feeling is believing",
+   "synopsis": "Based on Viet Thanh Nguyen's Pulitzer Prize-winning novel, an espionage thriller and cross-culture satire about a half-French, half-Vietnamese communist spy during the final days of the Vietnam War and his new life as a refugee in Los Angeles, where he learns his spying days aren't over.",
+   "awards": [
+    [
+     "BEST SUPPORTING ACTOR",
+     "SATELLITE AWARDS"
+    ],
+    [
+     "GOLDEN BIRD PRIZE",
+     "SEOUL DRAMA AWARDS"
+    ]
+   ],
+   "upNext": "Sunny"
+  },
+  "sunny": {
+   "title": "Sunny",
+   "directedBy": [
+    "Katie Robbins",
+    "Lucy Tcherniak"
+   ],
+   "writtenBy": [
+    "Katie Robbins"
+   ],
+   "starring": [
+    "Rashida Jones",
+    "Hidetoshi Nishijima",
+    "Joanna Sotomura",
+    "Judy Ongg",
+    "Jun Kunimura"
+   ],
+   "year": "2024",
+   "genre": "Black Comedy, Mystery Thriller, Science Fiction",
+   "languages": "English, Japanese",
+   "episodes": "10",
+   "links": [
+    "WATCH ONLINE https://tv.apple.com/show/sunny/umc.cmc.7c5t9dde8dxoaxwyl5rkuw38p"
+   ],
+   "trailerQuote": "I don't want a robot",
+   "synopsis": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash. As consolation, she's given Sunny, one of a new class of domestic robots made by her husband's electronics company.",
+   "awards": [],
+   "upNext": "Beef"
+  },
+  "the-curse": {
+   "title": "The Curse",
+   "directedBy": [
+    "Nathan Fielder",
+    "Benny Safdie"
+   ],
+   "writtenBy": [
+    "Nathan Fielder",
+    "Benny Safdie",
+    "Carrie Kemper"
+   ],
+   "starring": [
+    "Emma Stone",
+    "Nathan Fielder",
+    "Benny Safdie"
+   ],
+   "year": "2023–2024",
+   "genre": "Black Comedy, Psychological Thriller, Satire",
+   "languages": "English",
+   "episodes": "10",
+   "links": [
+    "WATCH ONLINE https://www.skyshowtime.com/nl/stream/tv/the-curse/0c43b559-944f-3787-89b6-f13f220da68b/seasons/1"
+   ],
+   "trailerQuote": "I curse you",
+   "synopsis": "Whitney and Asher Siegel, a newlywed couple, struggle to bring their vision for eco-conscious housing to the small community of Española, New Mexico — until an eccentrically flawed reality TV producer sees opportunity in their story.",
+   "awards": [
+    [
+     "BEST ACTRESS · COMEDY SERIES",
+     "SATELLITE AWARDS"
+    ]
+   ],
+   "upNext": "Such Brave Girls"
+  },
+  "such-brave-girls": {
+   "title": "Such Brave Girls",
+   "directedBy": [
+    "Kat Sadler"
+   ],
+   "writtenBy": [
+    "Kat Sadler"
+   ],
+   "starring": [
+    "Kat Sadler",
+    "Lizzie Davidson",
+    "Louise Brealey"
+   ],
+   "year": "2023–",
+   "genre": "Sitcom, Comedy",
+   "languages": "English",
+   "episodes": "12",
+   "links": [
+    "WATCH ONLINE https://www.disneyplus.com/browse/entity-bd74b544-7840-4066-aef0-1385ceb8d6a5"
+   ],
+   "trailerQuote": "Trauma's all we've got",
+   "synopsis": "Josie, her sister Billie and their mother Deb risk everything they have for a single scrap of love and adoration, still desperately trying to escape the reality of their cramped, crumbling, debt-ridden home.",
+   "awards": [
+    [
+     "BEST SCRIPTED COMEDY",
+     "BAFTA TV AWARDS"
+    ],
+    [
+     "WRITER – COMEDY",
+     "ROYAL TELEVISION SOCIETY"
+    ]
+   ],
+   "upNext": "Irma Vep"
+  },
+  "beef": {
+   "title": "Beef",
+   "directedBy": [
+    "Lee Sung Jin"
+   ],
+   "writtenBy": [
+    "Lee Sung Jin"
+   ],
+   "starring": [
+    "Steven Yeun",
+    "Ali Wong",
+    "Joseph Lee",
+    "Young Mazino",
+    "Patti Yasutake"
+   ],
+   "year": "2023–",
+   "genre": "Black Comedy, Comedy Drama, Psychological Thriller",
+   "languages": "English, Korean",
+   "episodes": "18",
+   "links": [
+    "WATCH ONLINE https://www.netflix.com/title/81447461"
+   ],
+   "trailerQuote": "I'm so sick of smiling",
+   "synopsis": "A road rage incident between two strangers — Danny Cho, a failing contractor with a chip on his shoulder, and Amy Lau, a self-made entrepreneur with a picturesque life — escalates into a feud that unravels their lives and relationships.",
+   "awards": [
+    [
+     "BEST LIMITED SERIES · ACTOR · ACTRESS",
+     "PRIMETIME EMMY AWARDS"
+    ],
+    [
+     "BEST LIMITED SERIES · ACTOR · ACTRESS",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "BEST ACTOR · BEST ACTRESS",
+     "SCREEN ACTORS GUILD AWARDS"
+    ],
+    [
+     "BEST LIMITED SERIES · ACTOR · ACTRESS",
+     "CRITICS CHOICE AWARDS"
+    ],
+    [
+     "BEST NEW SERIES · LEAD PERFORMANCE",
+     "INDEPENDENT SPIRIT AWARDS"
+    ],
+    [
+     "BREAKTHROUGH SERIES · PERFORMANCE",
+     "GOTHAM AWARDS"
+    ]
+   ],
+   "upNext": "The Curse"
+  },
+  "irma-vep": {
+   "title": "Irma Vep",
+   "directedBy": [
+    "Olivier Assayas"
+   ],
+   "writtenBy": [
+    "Olivier Assayas"
+   ],
+   "starring": [
+    "Alicia Vikander",
+    "Adria Arjona",
+    "Carrie Brownstein",
+    "Jerrod Carmichael"
+   ],
+   "year": "2022",
+   "genre": "Comedy, Drama",
+   "languages": "English, French",
+   "episodes": "8",
+   "links": [
+    "WATCH ONLINE https://www.primevideo.com/detail/0KNJ5SWCK66XJVZVYHV5YH7YBD"
+   ],
+   "trailerQuote": "There is no plan",
+   "synopsis": "Mira, an American movie star disillusioned by her career and a recent breakup, comes to France to star as Irma Vep in a remake of the silent film classic Les Vampires. As she struggles, the distinctions between herself and the character she plays begin to blur and merge.",
+   "awards": [],
+   "upNext": "Mo"
+  },
+  "mo": {
+   "title": "Mo",
+   "directedBy": [
+    "Mohammed Amer",
+    "Ramy Youssef"
+   ],
+   "writtenBy": [
+    "Mohammed Amer",
+    "Ramy Youssef"
+   ],
+   "starring": [
+    "Mohammed Amer",
+    "Teresa Ruiz",
+    "Omar Elba"
+   ],
+   "year": "2022–2025",
+   "genre": "Comedy Drama",
+   "languages": "English, Arabic, Spanish",
+   "episodes": "16",
+   "links": [
+    "WATCH ONLINE https://www.netflix.com/title/81134264"
+   ],
+   "trailerQuote": "We carry on!",
+   "synopsis": "Mohammed \"Mo\" Najjar, a Palestinian refugee living in Houston, Texas, seeks asylum and US citizenship while supporting his family and straddling the cultures, languages and religions of his adopted home.",
+   "awards": [
+    [
+     "ENTERTAINMENT",
+     "PEABODY AWARDS"
+    ],
+    [
+     "BREAKTHROUGH SERIES",
+     "GOTHAM AWARDS"
+    ]
+   ],
+   "upNext": "Dreaming Whilst Black"
+  },
+  "dreaming-whilst-black": {
+   "title": "Dreaming Whilst Black",
+   "directedBy": [
+    "Adjani Salmon",
+    "Maximilian Evans",
+    "Natasha Jatania",
+    "Laura Seixas"
+   ],
+   "writtenBy": [
+    "Adjani Salmon",
+    "Ali Hughes"
+   ],
+   "starring": [
+    "Adjani Salmon",
+    "Dani Moseley",
+    "Rachel Adedeji",
+    "Babirye Bukilwa"
+   ],
+   "year": "2023–",
+   "genre": "Comedy",
+   "languages": "English",
+   "episodes": "12",
+   "links": [
+    "WATCH ONLINE https://www.disneyplus.com/browse/entity-f38c9076-15e0-4445-a3bb-6a6fde7a0c0c"
+   ],
+   "trailerQuote": "I've been Googling Black Oscar films",
+   "synopsis": "Kwabena, a Black Londoner stuck in a recruitment job, tries to break into filmmaking with his producer friend Amy while navigating the gig economy, workplace discrimination and a budding relationship.",
+   "awards": [
+    [
+     "EMERGING TALENT",
+     "BAFTA CRAFT AWARDS"
+    ],
+    [
+     "BREAKTHROUGH AWARD",
+     "ROYAL TELEVISION SOCIETY"
+    ],
+    [
+     "INTERNATIONAL PROGRAMME",
+     "BROADCAST AWARDS"
+    ]
+   ],
+   "upNext": "Euphoria"
+  },
+  "euphoria": {
+   "title": "Euphoria",
+   "directedBy": [
+    "Sam Levinson"
+   ],
+   "writtenBy": [
+    "Sam Levinson"
+   ],
+   "starring": [
+    "Zendaya",
+    "Hunter Schafer",
+    "Jacob Elordi",
+    "Sydney Sweeney",
+    "Alexa Demie",
+    "Maude Apatow"
+   ],
+   "year": "2019–2026",
+   "genre": "Teen Drama, Psychological Drama",
+   "languages": "English",
+   "episodes": "26",
+   "links": [
+    "WATCH ONLINE https://www.hbo.com/euphoria"
+   ],
+   "trailerQuote": "I have never, ever been happier!",
+   "synopsis": "Euphoria follows a group of high school students as they navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+   "awards": [
+    [
+     "OUTSTANDING LEAD ACTRESS",
+     "PRIMETIME EMMY AWARDS"
+    ],
+    [
+     "OUTSTANDING GUEST ACTOR",
+     "PRIMETIME EMMY AWARDS"
+    ],
+    [
+     "ORIGINAL MUSIC AND LYRICS",
+     "CREATIVE ARTS EMMY AWARDS"
+    ],
+    [
+     "CINEMATOGRAPHY · PICTURE EDITING",
+     "CREATIVE ARTS EMMY AWARDS"
+    ],
+    [
+     "MAKEUP · CHOREOGRAPHY",
+     "CREATIVE ARTS EMMY AWARDS"
+    ],
+    [
+     "+1 more",
+     ""
+    ]
+   ],
+   "upNext": "Ramy"
+  },
+  "ramy": {
+   "title": "Ramy",
+   "directedBy": [
+    "Ramy Youssef"
+   ],
+   "writtenBy": [
+    "Ramy Youssef"
+   ],
+   "starring": [
+    "Ramy Youssef",
+    "Amr Waked",
+    "Mohammed Amer",
+    "Hiam Abbass"
+   ],
+   "year": "2019–2022",
+   "genre": "Comedy Drama",
+   "languages": "English, Arabic",
+   "episodes": "30",
+   "links": [
+    "WATCH ONLINE https://www.disneyplus.com/browse/entity-4bcb6c3a-3d9a-4d49-b8e0-57fb7de9c8d6"
+   ],
+   "trailerQuote": "God knows me",
+   "synopsis": "First-generation Egyptian-American Ramy Hassan and his family navigate spirituality in their politically divided New Jersey neighborhood, caught between a religious community that believes life is a moral test and a millennial generation that doubts an afterlife exists.",
+   "awards": [
+    [
+     "BEST ACTOR · COMEDY SERIES",
+     "GOLDEN GLOBES"
+    ],
+    [
+     "ENTERTAINMENT",
+     "PEABODY AWARDS"
+    ],
+    [
+     "EPISODIC AUDIENCE AWARD",
+     "SXSW FILM FESTIVAL"
+    ]
+   ],
+   "upNext": "Random Acts of Flyness"
+  },
+  "random-acts-of-flyness": {
+   "title": "Random Acts of Flyness",
+   "directedBy": [
+    "Terence Nance"
+   ],
+   "writtenBy": [
+    "Terence Nance"
+   ],
+   "starring": [
+    "Terence Nance",
+    "Jon Hamm",
+    "Whoopi Goldberg",
+    "Lakeith Stanfield"
+   ],
+   "year": "2018–2022",
+   "genre": "Surrealist, Anthology",
+   "languages": "English",
+   "episodes": "12",
+   "links": [
+    "WATCH ONLINE https://www.primevideo.com/detail/0R297ZRAXX7SVUI0SJP1T0X8H5"
+   ],
+   "trailerQuote": "Do you suffer from white thoughts?",
+   "synopsis": "A late-night stream-of-consciousness response to the contemporary American mediascape, built from interconnected vignettes blending verité documentary, musical performance, surrealist melodrama and animation.",
+   "awards": [
+    [
+     "ENTERTAINMENT",
+     "PEABODY AWARDS"
+    ]
+   ],
+   "upNext": "Hazbin Hotel"
+  }
+ }
+}

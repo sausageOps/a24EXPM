@@ -1,0 +1,198 @@
+name: CI
+
+# Every stage below fails the workflow when it fails: there is no
+# `continue-on-error`, no `|| true`, and no step that swallows an exit code.
+# Diagnostics (reports, traces, screenshots, visual diffs) are uploaded with
+# `if: always()` / `if: failure()` so a red run can be debugged from artifacts.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  CI: 'true'
+  NODE_VERSION: '22'
+  # One browser everywhere: the version-pinned Chromium delivered through npm
+  # (@sparticuz/chromium, exact version in package-lock.json). No browser
+  # download step, and the same binary that produced the visual baselines.
+  PLAYWRIGHT_USE_BUNDLED_CHROMIUM: '1'
+  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+
+jobs:
+  verify:
+    name: Typecheck · validation · unit · component · build · HTTP
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies (exact lockfile)
+        run: npm ci --no-audit --no-fund
+
+      - name: Typecheck application
+        run: npm run typecheck
+
+      - name: Typecheck tests and test configuration
+        run: npm run typecheck:tests
+
+      - name: Validate content
+        run: npm run validate:content
+
+      - name: Unit tests
+        run: npm run test:unit
+
+      - name: Component tests
+        run: npm run test:components
+
+      - name: Asset audit
+        run: npm run test:assets
+
+      - name: Server-render every route
+        run: npm run test:render
+
+      - name: Content architecture tests
+        run: npm run test:content
+
+      - name: Content-editing acceptance tests
+        run: npm run test:content-edit
+
+      - name: Runtime contract tests
+        run: npm run test:runtime
+
+      - name: Production build
+        run: npm run build
+
+      - name: Build output tests
+        run: npm run test:build:nobuild
+
+      - name: Production server route and asset tests
+        run: npm run test:routes
+
+      - name: HTTP security tests
+        run: npm run test:security:nobuild
+
+      - name: Development, preview and production server tests
+        run: npm run test:servers:nobuild
+
+      - name: Disposable category and runtime configuration acceptance
+        run: npm run test:category-acceptance
+
+      - name: Disposable brand and asset acceptance
+        run: npm run test:brand-acceptance
+
+      - name: Upload production build
+        uses: actions/upload-artifact@v4
+        with:
+          name: dist
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload Vitest report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vitest-report
+          path: test-results/vitest/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  e2e:
+    name: Browser tests (shard ${{ matrix.shard }}/${{ strategy.job-total }})
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies (exact lockfile)
+        run: npm ci --no-audit --no-fund
+
+      # Playwright's webServer builds the production bundle and starts
+      # server.mjs itself, so the browser tests always run against a build of
+      # exactly this commit.
+      - name: End-to-end, responsive, reduced-motion and accessibility tests
+        run: npx playwright test --project=chromium-desktop --shard=${{ matrix.shard }}/${{ strategy.job-total }}
+
+      - name: Upload Playwright report, traces and failure screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-e2e-shard-${{ matrix.shard }}
+          path: |
+            test-results/playwright-report/
+            test-results/playwright/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  visual:
+    name: Visual regression
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+
+      - name: Install dependencies (exact lockfile)
+        run: npm ci --no-audit --no-fund
+
+      # Baselines are never updated here. A difference fails the job; the
+      # expected/actual/diff images are uploaded for review. Updating a
+      # baseline is a deliberate local action (docs/VISUAL_REGRESSION.md).
+      - name: Compare screenshots with the committed baselines
+        run: npm run test:visual
+
+      - name: Fail if the run created or modified baselines
+        run: git diff --exit-code -- tests/visual-baselines && test -z "$(git status --porcelain -- tests/visual-baselines)"
+
+      - name: Upload visual diffs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-regression-report
+          path: |
+            test-results/playwright-report/
+            test-results/playwright/
+          if-no-files-found: ignore
+          retention-days: 14
+
+  ci-passed:
+    name: All required checks passed
+    if: always()
+    needs: [verify, e2e, visual]
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Require every job to have succeeded
+        run: |
+          echo "verify=${{ needs.verify.result }} e2e=${{ needs.e2e.result }} visual=${{ needs.visual.result }}"
+          test "${{ needs.verify.result }}" = "success"
+          test "${{ needs.e2e.result }}" = "success"
+          test "${{ needs.visual.result }}" = "success"

@@ -1,0 +1,120 @@
+{
+ "generatedAt": "2026-12-03T04:34:52.212Z",
+ "method": {
+  "distance": "pixelmatch YIQ colour-distance formula: Δ = 0.5053·ΔY² + 0.299·ΔI² + 0.1957·ΔQ², YIQ from RGB",
+  "pixelThreshold": "Δ > 35215·0.2² (1408.6000000000001) counts as differing (pixelmatch maxDelta rule, threshold=0.2 = the suite's toHaveScreenshot threshold)",
+  "pairTolerance": "differingRatio ≤ 0.01 (the suite's maxDiffPixelRatio)",
+  "mae": "separate RGB metric: mean over pixels of (|ΔR|+|ΔG|+|ΔB|)/3, 0–255 scale (informational, not the verdict metric)",
+  "pipelineScope": "distance + maxDelta rule only; pixelmatch's anti-alias detection/classification and alpha handling are NOT implemented — counts may differ from pixelmatch/Playwright on AA-heavy edges"
+ },
+ "results": [
+  {
+   "name": "films-desktop",
+   "left": "tests/visual-baselines/films-desktop.png",
+   "right": "docs/parity-evidence/desktop/desktop-1440x900__home.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0.01,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "films-index-open-desktop",
+   "left": "tests/visual-baselines/films-index-open-desktop.png",
+   "right": "docs/parity-evidence/interactions/nav-index-open.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0.007,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "television-desktop",
+   "left": "tests/visual-baselines/television-desktop.png",
+   "right": "docs/parity-evidence/desktop/desktop-1440x900__television.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0.018,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "production-desktop",
+   "left": "tests/visual-baselines/production-desktop.png",
+   "right": "docs/parity-evidence/desktop/desktop-1440x900__production__tony.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "production-trailer-desktop",
+   "left": "tests/visual-baselines/production-trailer-desktop.png",
+   "right": "docs/parity-evidence/interactions/trailer-lightbox-open-offline.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "not-found-desktop",
+   "left": "tests/visual-baselines/not-found-desktop.png",
+   "right": "docs/parity-evidence/interactions/not-found-shelf-seeded.png",
+   "dimensions": "1440x900",
+   "meanAbsoluteError": 0,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "films-tablet",
+   "left": "tests/visual-baselines/films-tablet.png",
+   "right": "docs/parity-evidence/responsive/tablet-820x1180__home.png",
+   "dimensions": "820x1180",
+   "meanAbsoluteError": 0.005,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "films-mobile",
+   "left": "tests/visual-baselines/films-mobile.png",
+   "right": "docs/parity-evidence/responsive/mobile-390x844__home.png",
+   "dimensions": "390x844",
+   "meanAbsoluteError": 0.002,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  },
+  {
+   "name": "production-mobile",
+   "left": "tests/visual-baselines/production-mobile.png",
+   "right": "docs/parity-evidence/responsive/mobile-390x844__production__tony.png",
+   "dimensions": "390x844",
+   "meanAbsoluteError": 0,
+   "differingPixels": 0,
+   "differingRatio": 0,
+   "differingPercent": 0,
+   "diffBoundingBox": null,
+   "withinTolerance": true
+  }
+ ]
+}

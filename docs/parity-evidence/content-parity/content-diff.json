@@ -1,0 +1,5688 @@
+{
+ "generatedAt": "2026-12-02T20:30:27.985Z",
+ "summary": {
+  "totalChecks": 788,
+  "passed": 788,
+  "failed": 0,
+  "matchRate": "100.00%",
+  "routesChecked": 26,
+  "detailPagesFetched": 24
+ },
+ "routes": [
+  {
+   "route": "/",
+   "ok": 157,
+   "total": 157,
+   "kind": "gallery"
+  },
+  {
+   "route": "/television",
+   "ok": 157,
+   "total": 157,
+   "kind": "gallery"
+  },
+  {
+   "route": "/production/backrooms",
+   "ok": 14,
+   "total": 14,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-invite",
+   "ok": 14,
+   "total": 14,
+   "kind": "production"
+  },
+  {
+   "route": "/production/tony",
+   "ok": 14,
+   "total": 14,
+   "kind": "production"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "ok": 20,
+   "total": 20,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "ok": 20,
+   "total": 20,
+   "kind": "production"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/hereditary",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/lady-bird",
+   "ok": 24,
+   "total": 24,
+   "kind": "production"
+  },
+  {
+   "route": "/production/ex-machina",
+   "ok": 18,
+   "total": 18,
+   "kind": "production"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "ok": 16,
+   "total": 16,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "ok": 18,
+   "total": 18,
+   "kind": "production"
+  },
+  {
+   "route": "/production/sunny",
+   "ok": 14,
+   "total": 14,
+   "kind": "production"
+  },
+  {
+   "route": "/production/the-curse",
+   "ok": 16,
+   "total": 16,
+   "kind": "production"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "ok": 18,
+   "total": 18,
+   "kind": "production"
+  },
+  {
+   "route": "/production/beef",
+   "ok": 26,
+   "total": 26,
+   "kind": "production"
+  },
+  {
+   "route": "/production/irma-vep",
+   "ok": 14,
+   "total": 14,
+   "kind": "production"
+  },
+  {
+   "route": "/production/mo",
+   "ok": 18,
+   "total": 18,
+   "kind": "production"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "ok": 20,
+   "total": 20,
+   "kind": "production"
+  },
+  {
+   "route": "/production/euphoria",
+   "ok": 24,
+   "total": 24,
+   "kind": "production"
+  },
+  {
+   "route": "/production/ramy",
+   "ok": 20,
+   "total": 20,
+   "kind": "production"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "ok": 16,
+   "total": 16,
+   "kind": "production"
+  }
+ ],
+ "fieldChecks": [
+  {
+   "route": "/",
+   "field": "card.backrooms.title",
+   "ok": true,
+   "expected": "Backrooms",
+   "actual": "Backrooms"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.directedBy",
+   "ok": true,
+   "expected": "Kane Parsons",
+   "actual": "Kane Parsons"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.cast.Chiwetel Ejiofor",
+   "ok": true,
+   "expected": "Chiwetel Ejiofor",
+   "actual": "Chiwetel Ejiofor, Renate Reinsve"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.cast.Renate Reinsve",
+   "ok": true,
+   "expected": "Renate Reinsve",
+   "actual": "Chiwetel Ejiofor, Renate Reinsve"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.review.The Playlist",
+   "ok": true,
+   "expected": "The Playlist",
+   "actual": "The Playlist | The Daily Beast"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.quote.Something Far More Haunting",
+   "ok": true,
+   "expected": "Something Far More Haunting",
+   "actual": "Something Far More Haunting | Casts A Surrealistic Spell"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.stars.The Playlist",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.review.The Daily Beast",
+   "ok": true,
+   "expected": "The Daily Beast",
+   "actual": "The Playlist | The Daily Beast"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.quote.Casts A Surrealistic Spell",
+   "ok": true,
+   "expected": "Casts A Surrealistic Spell",
+   "actual": "Something Far More Haunting | Casts A Surrealistic Spell"
+  },
+  {
+   "route": "/",
+   "field": "card.backrooms.stars.The Daily Beast",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.title",
+   "ok": true,
+   "expected": "The Invite",
+   "actual": "The Invite"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.directedBy",
+   "ok": true,
+   "expected": "Olivia Wilde",
+   "actual": "Olivia Wilde"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.cast.Seth Rogen",
+   "ok": true,
+   "expected": "Seth Rogen",
+   "actual": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.cast.Olivia Wilde",
+   "ok": true,
+   "expected": "Olivia Wilde",
+   "actual": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.cast.Penélope Cruz",
+   "ok": true,
+   "expected": "Penélope Cruz",
+   "actual": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.cast.Edward Norton",
+   "ok": true,
+   "expected": "Edward Norton",
+   "actual": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.review.The Times",
+   "ok": true,
+   "expected": "The Times",
+   "actual": "The Times | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.quote.Award-Worthy, Dazzling Sex Comedy",
+   "ok": true,
+   "expected": "Award-Worthy, Dazzling Sex Comedy",
+   "actual": "Award-Worthy, Dazzling Sex Comedy | Wincing Laughs Of Recognition"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.stars.The Times",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.review.Los Angeles Times",
+   "ok": true,
+   "expected": "Los Angeles Times",
+   "actual": "The Times | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.quote.Wincing Laughs Of Recognition",
+   "ok": true,
+   "expected": "Wincing Laughs Of Recognition",
+   "actual": "Award-Worthy, Dazzling Sex Comedy | Wincing Laughs Of Recognition"
+  },
+  {
+   "route": "/",
+   "field": "card.the-invite.stars.Los Angeles Times",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.title",
+   "ok": true,
+   "expected": "Tony",
+   "actual": "Tony"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.directedBy",
+   "ok": true,
+   "expected": "Matt Johnson",
+   "actual": "Matt Johnson"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.cast.Dominic Sessa",
+   "ok": true,
+   "expected": "Dominic Sessa",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.cast.Emilia Jones",
+   "ok": true,
+   "expected": "Emilia Jones",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.cast.Leo Woodall",
+   "ok": true,
+   "expected": "Leo Woodall",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.cast.Antonio Banderas",
+   "ok": true,
+   "expected": "Antonio Banderas",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.cast.Stavros Halkias",
+   "ok": true,
+   "expected": "Stavros Halkias",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.review.Consequence",
+   "ok": true,
+   "expected": "Consequence",
+   "actual": "Consequence | The Globe and Mail"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.quote.Power Of The Unexpected",
+   "ok": true,
+   "expected": "Power Of The Unexpected",
+   "actual": "Power Of The Unexpected | Rich One-Perfect-Summer Cinema"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.stars.Consequence",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.review.The Globe and Mail",
+   "ok": true,
+   "expected": "The Globe and Mail",
+   "actual": "Consequence | The Globe and Mail"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.quote.Rich One-Perfect-Summer Cinema",
+   "ok": true,
+   "expected": "Rich One-Perfect-Summer Cinema",
+   "actual": "Power Of The Unexpected | Rich One-Perfect-Summer Cinema"
+  },
+  {
+   "route": "/",
+   "field": "card.tony.stars.The Globe and Mail",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.title",
+   "ok": true,
+   "expected": "Marty Supreme",
+   "actual": "Marty Supreme"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.year",
+   "ok": true,
+   "expected": "2025",
+   "actual": "2025"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.directedBy",
+   "ok": true,
+   "expected": "Josh Safdie",
+   "actual": "Josh Safdie"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.cast.Timothée Chalamet",
+   "ok": true,
+   "expected": "Timothée Chalamet",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.cast.Gwyneth Paltrow",
+   "ok": true,
+   "expected": "Gwyneth Paltrow",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.cast.Kevin O'Leary",
+   "ok": true,
+   "expected": "Kevin O'Leary",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.cast.Odessa A’zion",
+   "ok": true,
+   "expected": "Odessa A’zion",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.cast.Abel Ferrara",
+   "ok": true,
+   "expected": "Abel Ferrara",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.review.Variety",
+   "ok": true,
+   "expected": "Variety",
+   "actual": "Variety | Slashfilm"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.quote.One Of Year’s Masterpieces",
+   "ok": true,
+   "expected": "One Of Year’s Masterpieces",
+   "actual": "One Of Year’s Masterpieces | Chalamet’s Best Career Performance"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.stars.Variety",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.review.Slashfilm",
+   "ok": true,
+   "expected": "Slashfilm",
+   "actual": "Variety | Slashfilm"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.quote.Chalamet’s Best Career Performance",
+   "ok": true,
+   "expected": "Chalamet’s Best Career Performance",
+   "actual": "One Of Year’s Masterpieces | Chalamet’s Best Career Performance"
+  },
+  {
+   "route": "/",
+   "field": "card.marty-supreme.stars.Slashfilm",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.title",
+   "ok": true,
+   "expected": "The Smashing Machine",
+   "actual": "The Smashing Machine"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.year",
+   "ok": true,
+   "expected": "2025",
+   "actual": "2025"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.directedBy",
+   "ok": true,
+   "expected": "Benny Safdie",
+   "actual": "Benny Safdie"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.cast.Dwayne Johnson",
+   "ok": true,
+   "expected": "Dwayne Johnson",
+   "actual": "Dwayne Johnson, Emily Blunt"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.cast.Emily Blunt",
+   "ok": true,
+   "expected": "Emily Blunt",
+   "actual": "Dwayne Johnson, Emily Blunt"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.review.Variety",
+   "ok": true,
+   "expected": "Variety",
+   "actual": "Variety | Austin Chronicle"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.quote.Subtler And More Moving",
+   "ok": true,
+   "expected": "Subtler And More Moving",
+   "actual": "Subtler And More Moving | A Surprisingly Gentle Giant"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.stars.Variety",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.review.Austin Chronicle",
+   "ok": true,
+   "expected": "Austin Chronicle",
+   "actual": "Variety | Austin Chronicle"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.quote.A Surprisingly Gentle Giant",
+   "ok": true,
+   "expected": "A Surprisingly Gentle Giant",
+   "actual": "Subtler And More Moving | A Surprisingly Gentle Giant"
+  },
+  {
+   "route": "/",
+   "field": "card.the-smashing-machine.stars.Austin Chronicle",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.title",
+   "ok": true,
+   "expected": "The Brutalist",
+   "actual": "The Brutalist"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.directedBy",
+   "ok": true,
+   "expected": "Brady Corbet",
+   "actual": "Brady Corbet"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.cast.Adrien Brody",
+   "ok": true,
+   "expected": "Adrien Brody",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.cast.Felicity Jones",
+   "ok": true,
+   "expected": "Felicity Jones",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.cast.Guy Pearce",
+   "ok": true,
+   "expected": "Guy Pearce",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.cast.Joe Alwyn",
+   "ok": true,
+   "expected": "Joe Alwyn",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.cast.Raffey Cassidy",
+   "ok": true,
+   "expected": "Raffey Cassidy",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.review.The Guardian",
+   "ok": true,
+   "expected": "The Guardian",
+   "actual": "The Guardian | Rolling Stone"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.quote.Thrilling Directness And Storytelling Force",
+   "ok": true,
+   "expected": "Thrilling Directness And Storytelling Force",
+   "actual": "Thrilling Directness And Storytelling Force | Storytelling Chops, Nerve And Verve"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.stars.The Guardian",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.review.Rolling Stone",
+   "ok": true,
+   "expected": "Rolling Stone",
+   "actual": "The Guardian | Rolling Stone"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.quote.Storytelling Chops, Nerve And Verve",
+   "ok": true,
+   "expected": "Storytelling Chops, Nerve And Verve",
+   "actual": "Thrilling Directness And Storytelling Force | Storytelling Chops, Nerve And Verve"
+  },
+  {
+   "route": "/",
+   "field": "card.the-brutalist.stars.Rolling Stone",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.title",
+   "ok": true,
+   "expected": "The Zone of Interest",
+   "actual": "The Zone of Interest"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.year",
+   "ok": true,
+   "expected": "2023",
+   "actual": "2023"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.directedBy",
+   "ok": true,
+   "expected": "Jonathan Glazer",
+   "actual": "Jonathan Glazer"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.cast.Sandra Hüller",
+   "ok": true,
+   "expected": "Sandra Hüller",
+   "actual": "Sandra Hüller, Christian Friedel"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.cast.Christian Friedel",
+   "ok": true,
+   "expected": "Christian Friedel",
+   "actual": "Sandra Hüller, Christian Friedel"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.review.Variety",
+   "ok": true,
+   "expected": "Variety",
+   "actual": "Variety | Time"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.quote.Chilling And Profound",
+   "ok": true,
+   "expected": "Chilling And Profound",
+   "actual": "Chilling And Profound | Devastating In The Quietest Way"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.stars.Variety",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.review.Time",
+   "ok": true,
+   "expected": "Time",
+   "actual": "Variety | Time"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.quote.Devastating In The Quietest Way",
+   "ok": true,
+   "expected": "Devastating In The Quietest Way",
+   "actual": "Chilling And Profound | Devastating In The Quietest Way"
+  },
+  {
+   "route": "/",
+   "field": "card.the-zone-of-interest.stars.Time",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.title",
+   "ok": true,
+   "expected": "Everything Everywhere All at Once",
+   "actual": "Everything Everywhere All at Once"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.year",
+   "ok": true,
+   "expected": "2022",
+   "actual": "2022"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.directedBy",
+   "ok": true,
+   "expected": "Daniel Kwan, Daniel Scheinert",
+   "actual": "Daniel Kwan, Daniel Scheinert"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.cast.Michelle Yeoh",
+   "ok": true,
+   "expected": "Michelle Yeoh",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.cast.Stephanie Hsu",
+   "ok": true,
+   "expected": "Stephanie Hsu",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.cast.Ke Huy Quan",
+   "ok": true,
+   "expected": "Ke Huy Quan",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.cast.Jenny Slate",
+   "ok": true,
+   "expected": "Jenny Slate",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.cast.Harry Shum Jr.",
+   "ok": true,
+   "expected": "Harry Shum Jr.",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.review.The New York Times",
+   "ok": true,
+   "expected": "The New York Times",
+   "actual": "The New York Times | IndieWire"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.quote.Galaxy-Brain Head Trip",
+   "ok": true,
+   "expected": "Galaxy-Brain Head Trip",
+   "actual": "Galaxy-Brain Head Trip | An Orgiastic Work Of Slaphappy Genius"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.stars.The New York Times",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.review.IndieWire",
+   "ok": true,
+   "expected": "IndieWire",
+   "actual": "The New York Times | IndieWire"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.quote.An Orgiastic Work Of Slaphappy Genius",
+   "ok": true,
+   "expected": "An Orgiastic Work Of Slaphappy Genius",
+   "actual": "Galaxy-Brain Head Trip | An Orgiastic Work Of Slaphappy Genius"
+  },
+  {
+   "route": "/",
+   "field": "card.everything-everywhere-all-at-once.stars.IndieWire",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.title",
+   "ok": true,
+   "expected": "Uncut Gems",
+   "actual": "Uncut Gems"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.year",
+   "ok": true,
+   "expected": "2019",
+   "actual": "2019"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.directedBy",
+   "ok": true,
+   "expected": "Josh Safdie, Benny Safdie",
+   "actual": "Josh Safdie, Benny Safdie"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.cast.Adam Sandler",
+   "ok": true,
+   "expected": "Adam Sandler",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.cast.Lakeith Stanfield",
+   "ok": true,
+   "expected": "Lakeith Stanfield",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.cast.Julia Fox",
+   "ok": true,
+   "expected": "Julia Fox",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.cast.Kevin Garnett",
+   "ok": true,
+   "expected": "Kevin Garnett",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.cast.Idina Menzel",
+   "ok": true,
+   "expected": "Idina Menzel",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.review.Variety",
+   "ok": true,
+   "expected": "Variety",
+   "actual": "Variety | RogerEbert.com"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.quote.Locked Inside The Pinwheeling Brain",
+   "ok": true,
+   "expected": "Locked Inside The Pinwheeling Brain",
+   "actual": "Locked Inside The Pinwheeling Brain | Delusion Feeds Addiction"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.stars.Variety",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.review.RogerEbert.com",
+   "ok": true,
+   "expected": "RogerEbert.com",
+   "actual": "Variety | RogerEbert.com"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.quote.Delusion Feeds Addiction",
+   "ok": true,
+   "expected": "Delusion Feeds Addiction",
+   "actual": "Locked Inside The Pinwheeling Brain | Delusion Feeds Addiction"
+  },
+  {
+   "route": "/",
+   "field": "card.uncut-gems.stars.RogerEbert.com",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.title",
+   "ok": true,
+   "expected": "Hereditary",
+   "actual": "Hereditary"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.year",
+   "ok": true,
+   "expected": "2018",
+   "actual": "2018"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.directedBy",
+   "ok": true,
+   "expected": "Ari Aster",
+   "actual": "Ari Aster"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.cast.Toni Collette",
+   "ok": true,
+   "expected": "Toni Collette",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.cast.Alex Wolff",
+   "ok": true,
+   "expected": "Alex Wolff",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.cast.Milly Shapiro",
+   "ok": true,
+   "expected": "Milly Shapiro",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.cast.Ann Dowd",
+   "ok": true,
+   "expected": "Ann Dowd",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.cast.Gabriel Byrne",
+   "ok": true,
+   "expected": "Gabriel Byrne",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.review.The Guardian",
+   "ok": true,
+   "expected": "The Guardian",
+   "actual": "The Guardian | RogerEbert.com"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.quote.A Brilliant Machine For Scaring Us",
+   "ok": true,
+   "expected": "A Brilliant Machine For Scaring Us",
+   "actual": "A Brilliant Machine For Scaring Us | Creepy Beyond Belief"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.stars.The Guardian",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.review.RogerEbert.com",
+   "ok": true,
+   "expected": "RogerEbert.com",
+   "actual": "The Guardian | RogerEbert.com"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.quote.Creepy Beyond Belief",
+   "ok": true,
+   "expected": "Creepy Beyond Belief",
+   "actual": "A Brilliant Machine For Scaring Us | Creepy Beyond Belief"
+  },
+  {
+   "route": "/",
+   "field": "card.hereditary.stars.RogerEbert.com",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.title",
+   "ok": true,
+   "expected": "Lady Bird",
+   "actual": "Lady Bird"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.year",
+   "ok": true,
+   "expected": "2017",
+   "actual": "2017"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.directedBy",
+   "ok": true,
+   "expected": "Greta Gerwig",
+   "actual": "Greta Gerwig"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.cast.Saoirse Ronan",
+   "ok": true,
+   "expected": "Saoirse Ronan",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.cast.Laurie Metcalf",
+   "ok": true,
+   "expected": "Laurie Metcalf",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.cast.Tracy Letts",
+   "ok": true,
+   "expected": "Tracy Letts",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.cast.Lucas Hedges",
+   "ok": true,
+   "expected": "Lucas Hedges",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.cast.Timothée Chalamet",
+   "ok": true,
+   "expected": "Timothée Chalamet",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.review.The New York Times",
+   "ok": true,
+   "expected": "The New York Times",
+   "actual": "The New York Times | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.quote.Never Quite Like This",
+   "ok": true,
+   "expected": "Never Quite Like This",
+   "actual": "Never Quite Like This | As Warm As It Is Smart"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.stars.The New York Times",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.review.Los Angeles Times",
+   "ok": true,
+   "expected": "Los Angeles Times",
+   "actual": "The New York Times | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.quote.As Warm As It Is Smart",
+   "ok": true,
+   "expected": "As Warm As It Is Smart",
+   "actual": "Never Quite Like This | As Warm As It Is Smart"
+  },
+  {
+   "route": "/",
+   "field": "card.lady-bird.stars.Los Angeles Times",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.title",
+   "ok": true,
+   "expected": "Ex Machina",
+   "actual": "Ex Machina"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.year",
+   "ok": true,
+   "expected": "2015",
+   "actual": "2015"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.directedBy",
+   "ok": true,
+   "expected": "Alex Garland",
+   "actual": "Alex Garland"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.cast.Oscar Isaac",
+   "ok": true,
+   "expected": "Oscar Isaac",
+   "actual": "Oscar Isaac, Domhnall Gleeson, Alicia Vikander"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.cast.Domhnall Gleeson",
+   "ok": true,
+   "expected": "Domhnall Gleeson",
+   "actual": "Oscar Isaac, Domhnall Gleeson, Alicia Vikander"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.cast.Alicia Vikander",
+   "ok": true,
+   "expected": "Alicia Vikander",
+   "actual": "Oscar Isaac, Domhnall Gleeson, Alicia Vikander"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.review.RogerEbert.com",
+   "ok": true,
+   "expected": "RogerEbert.com",
+   "actual": "RogerEbert.com | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.quote.A Rare And Welcome Exception",
+   "ok": true,
+   "expected": "A Rare And Welcome Exception",
+   "actual": "A Rare And Welcome Exception | Shrewdly Imagined And Persuasively Made"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.stars.RogerEbert.com",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.review.Los Angeles Times",
+   "ok": true,
+   "expected": "Los Angeles Times",
+   "actual": "RogerEbert.com | Los Angeles Times"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.quote.Shrewdly Imagined And Persuasively Made",
+   "ok": true,
+   "expected": "Shrewdly Imagined And Persuasively Made",
+   "actual": "A Rare And Welcome Exception | Shrewdly Imagined And Persuasively Made"
+  },
+  {
+   "route": "/",
+   "field": "card.ex-machina.stars.Los Angeles Times",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/",
+   "field": "heroHeading",
+   "ok": true,
+   "expected": "Discover the A24 library of Films",
+   "actual": "Discover the A24 library of Films"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.title",
+   "ok": true,
+   "expected": "Hazbin Hotel",
+   "actual": "Hazbin Hotel"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.year",
+   "ok": true,
+   "expected": "2024–",
+   "actual": "2024–"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.directedBy",
+   "ok": true,
+   "expected": "Vivienne Medrano",
+   "actual": "Vivienne Medrano"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.cast.Erika Henningsen",
+   "ok": true,
+   "expected": "Erika Henningsen",
+   "actual": "Erika Henningsen, Stephanie Beatriz, Blake Roman"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.cast.Stephanie Beatriz",
+   "ok": true,
+   "expected": "Stephanie Beatriz",
+   "actual": "Erika Henningsen, Stephanie Beatriz, Blake Roman"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.cast.Blake Roman",
+   "ok": true,
+   "expected": "Blake Roman",
+   "actual": "Erika Henningsen, Stephanie Beatriz, Blake Roman"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.review.Collider",
+   "ok": true,
+   "expected": "Collider",
+   "actual": "Collider | IGN"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.quote.Outperformed Every Expectation I Had",
+   "ok": true,
+   "expected": "Outperformed Every Expectation I Had",
+   "actual": "Outperformed Every Expectation I Had | Lovably Layered Characters"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.stars.Collider",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.review.IGN",
+   "ok": true,
+   "expected": "IGN",
+   "actual": "Collider | IGN"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.quote.Lovably Layered Characters",
+   "ok": true,
+   "expected": "Lovably Layered Characters",
+   "actual": "Outperformed Every Expectation I Had | Lovably Layered Characters"
+  },
+  {
+   "route": "/television",
+   "field": "card.hazbin-hotel.stars.IGN",
+   "ok": true,
+   "expected": "4",
+   "actual": "4"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.title",
+   "ok": true,
+   "expected": "The Sympathizer",
+   "actual": "The Sympathizer"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.directedBy",
+   "ok": true,
+   "expected": "Park Chan-wook",
+   "actual": "Park Chan-wook"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.cast.Hoa Xuande",
+   "ok": true,
+   "expected": "Hoa Xuande",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.cast.Fred Nguyen Khan",
+   "ok": true,
+   "expected": "Fred Nguyen Khan",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.cast.Toan Le",
+   "ok": true,
+   "expected": "Toan Le",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.cast.Vy Le",
+   "ok": true,
+   "expected": "Vy Le",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.cast.Alan Trong",
+   "ok": true,
+   "expected": "Alan Trong",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.review.Time",
+   "ok": true,
+   "expected": "Time",
+   "actual": "Time | Collider"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.quote.Vibrant, Faithful Yet Often Audacious",
+   "ok": true,
+   "expected": "Vibrant, Faithful Yet Often Audacious",
+   "actual": "Vibrant, Faithful Yet Often Audacious | A Future Television Classic"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.stars.Time",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.review.Collider",
+   "ok": true,
+   "expected": "Collider",
+   "actual": "Time | Collider"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.quote.A Future Television Classic",
+   "ok": true,
+   "expected": "A Future Television Classic",
+   "actual": "Vibrant, Faithful Yet Often Audacious | A Future Television Classic"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-sympathizer.stars.Collider",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.title",
+   "ok": true,
+   "expected": "Sunny",
+   "actual": "Sunny"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.directedBy",
+   "ok": true,
+   "expected": "Katie Robbins, Lucy Tcherniak",
+   "actual": "Katie Robbins, Lucy Tcherniak"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.cast.Rashida Jones",
+   "ok": true,
+   "expected": "Rashida Jones",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.cast.Hidetoshi Nishijima",
+   "ok": true,
+   "expected": "Hidetoshi Nishijima",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.cast.Joanna Sotomura",
+   "ok": true,
+   "expected": "Joanna Sotomura",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.cast.Judy Ongg",
+   "ok": true,
+   "expected": "Judy Ongg",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.cast.Jun Kunimura",
+   "ok": true,
+   "expected": "Jun Kunimura",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.review.The Observer",
+   "ok": true,
+   "expected": "The Observer",
+   "actual": "The Observer | RogerEbert.com"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.quote.Original And Tonally Arresting",
+   "ok": true,
+   "expected": "Original And Tonally Arresting",
+   "actual": "Original And Tonally Arresting | Not Only An Engaging Thriller"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.stars.The Observer",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.review.RogerEbert.com",
+   "ok": true,
+   "expected": "RogerEbert.com",
+   "actual": "The Observer | RogerEbert.com"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.quote.Not Only An Engaging Thriller",
+   "ok": true,
+   "expected": "Not Only An Engaging Thriller",
+   "actual": "Original And Tonally Arresting | Not Only An Engaging Thriller"
+  },
+  {
+   "route": "/television",
+   "field": "card.sunny.stars.RogerEbert.com",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.title",
+   "ok": true,
+   "expected": "Beef",
+   "actual": "Beef"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.directedBy",
+   "ok": true,
+   "expected": "Lee Sung Jin",
+   "actual": "Lee Sung Jin"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.cast.Steven Yeun",
+   "ok": true,
+   "expected": "Steven Yeun",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.cast.Ali Wong",
+   "ok": true,
+   "expected": "Ali Wong",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.cast.Joseph Lee",
+   "ok": true,
+   "expected": "Joseph Lee",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.cast.Young Mazino",
+   "ok": true,
+   "expected": "Young Mazino",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.cast.Patti Yasutake",
+   "ok": true,
+   "expected": "Patti Yasutake",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.review.The Hollywood Reporter",
+   "ok": true,
+   "expected": "The Hollywood Reporter",
+   "actual": "The Hollywood Reporter | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.quote.Their Energy Crackles",
+   "ok": true,
+   "expected": "Their Energy Crackles",
+   "actual": "Their Energy Crackles | A Smart, Sophisticated Comedy"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.stars.The Hollywood Reporter",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.review.Time",
+   "ok": true,
+   "expected": "Time",
+   "actual": "The Hollywood Reporter | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.quote.A Smart, Sophisticated Comedy",
+   "ok": true,
+   "expected": "A Smart, Sophisticated Comedy",
+   "actual": "Their Energy Crackles | A Smart, Sophisticated Comedy"
+  },
+  {
+   "route": "/television",
+   "field": "card.beef.stars.Time",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.title",
+   "ok": true,
+   "expected": "The Curse",
+   "actual": "The Curse"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.year",
+   "ok": true,
+   "expected": "2023–2024",
+   "actual": "2023–2024"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.directedBy",
+   "ok": true,
+   "expected": "Nathan Fielder, Benny Safdie",
+   "actual": "Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.cast.Emma Stone",
+   "ok": true,
+   "expected": "Emma Stone",
+   "actual": "Emma Stone, Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.cast.Nathan Fielder",
+   "ok": true,
+   "expected": "Nathan Fielder",
+   "actual": "Emma Stone, Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.cast.Benny Safdie",
+   "ok": true,
+   "expected": "Benny Safdie",
+   "actual": "Emma Stone, Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.review.Consequence",
+   "ok": true,
+   "expected": "Consequence",
+   "actual": "Consequence | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.quote.Loaded, Unsettling, And Magnificent",
+   "ok": true,
+   "expected": "Loaded, Unsettling, And Magnificent",
+   "actual": "Loaded, Unsettling, And Magnificent | Strange, Riveting, And Often Hilarious"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.stars.Consequence",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.review.Time",
+   "ok": true,
+   "expected": "Time",
+   "actual": "Consequence | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.quote.Strange, Riveting, And Often Hilarious",
+   "ok": true,
+   "expected": "Strange, Riveting, And Often Hilarious",
+   "actual": "Loaded, Unsettling, And Magnificent | Strange, Riveting, And Often Hilarious"
+  },
+  {
+   "route": "/television",
+   "field": "card.the-curse.stars.Time",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.title",
+   "ok": true,
+   "expected": "Such Brave Girls",
+   "actual": "Such Brave Girls"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.directedBy",
+   "ok": true,
+   "expected": "Kat Sadler",
+   "actual": "Kat Sadler"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.cast.Kat Sadler",
+   "ok": true,
+   "expected": "Kat Sadler",
+   "actual": "Kat Sadler, Lizzie Davidson, Louise Brealey"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.cast.Lizzie Davidson",
+   "ok": true,
+   "expected": "Lizzie Davidson",
+   "actual": "Kat Sadler, Lizzie Davidson, Louise Brealey"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.cast.Louise Brealey",
+   "ok": true,
+   "expected": "Louise Brealey",
+   "actual": "Kat Sadler, Lizzie Davidson, Louise Brealey"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.review.The Guardian",
+   "ok": true,
+   "expected": "The Guardian",
+   "actual": "The Guardian | The Hollywood Reporter"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.quote.A Total Knockout",
+   "ok": true,
+   "expected": "A Total Knockout",
+   "actual": "A Total Knockout | Lethally Droll And Riotously Depressing"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.stars.The Guardian",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.review.The Hollywood Reporter",
+   "ok": true,
+   "expected": "The Hollywood Reporter",
+   "actual": "The Guardian | The Hollywood Reporter"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.quote.Lethally Droll And Riotously Depressing",
+   "ok": true,
+   "expected": "Lethally Droll And Riotously Depressing",
+   "actual": "A Total Knockout | Lethally Droll And Riotously Depressing"
+  },
+  {
+   "route": "/television",
+   "field": "card.such-brave-girls.stars.The Hollywood Reporter",
+   "ok": true,
+   "expected": "4",
+   "actual": "4"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.title",
+   "ok": true,
+   "expected": "Irma Vep",
+   "actual": "Irma Vep"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.year",
+   "ok": true,
+   "expected": "2022",
+   "actual": "2022"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.directedBy",
+   "ok": true,
+   "expected": "Olivier Assayas",
+   "actual": "Olivier Assayas"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.cast.Alicia Vikander",
+   "ok": true,
+   "expected": "Alicia Vikander",
+   "actual": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.cast.Adria Arjona",
+   "ok": true,
+   "expected": "Adria Arjona",
+   "actual": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.cast.Carrie Brownstein",
+   "ok": true,
+   "expected": "Carrie Brownstein",
+   "actual": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.cast.Jerrod Carmichael",
+   "ok": true,
+   "expected": "Jerrod Carmichael",
+   "actual": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.review.The A.V. Club",
+   "ok": true,
+   "expected": "The A.V. Club",
+   "actual": "The A.V. Club | The Atlantic"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.quote.Wistful But Believable Dialogue",
+   "ok": true,
+   "expected": "Wistful But Believable Dialogue",
+   "actual": "Wistful But Believable Dialogue | A Pleasurable Lightness"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.stars.The A.V. Club",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.review.The Atlantic",
+   "ok": true,
+   "expected": "The Atlantic",
+   "actual": "The A.V. Club | The Atlantic"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.quote.A Pleasurable Lightness",
+   "ok": true,
+   "expected": "A Pleasurable Lightness",
+   "actual": "Wistful But Believable Dialogue | A Pleasurable Lightness"
+  },
+  {
+   "route": "/television",
+   "field": "card.irma-vep.stars.The Atlantic",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.title",
+   "ok": true,
+   "expected": "Mo",
+   "actual": "Mo"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.year",
+   "ok": true,
+   "expected": "2022–2025",
+   "actual": "2022–2025"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.directedBy",
+   "ok": true,
+   "expected": "Mohammed Amer, Ramy Youssef",
+   "actual": "Mohammed Amer, Ramy Youssef"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.cast.Mohammed Amer",
+   "ok": true,
+   "expected": "Mohammed Amer",
+   "actual": "Mohammed Amer, Teresa Ruiz, Omar Elba"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.cast.Teresa Ruiz",
+   "ok": true,
+   "expected": "Teresa Ruiz",
+   "actual": "Mohammed Amer, Teresa Ruiz, Omar Elba"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.cast.Omar Elba",
+   "ok": true,
+   "expected": "Omar Elba",
+   "actual": "Mohammed Amer, Teresa Ruiz, Omar Elba"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.review.The A.V. Club",
+   "ok": true,
+   "expected": "The A.V. Club",
+   "actual": "The A.V. Club | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.quote.Masterful Comic Relief",
+   "ok": true,
+   "expected": "Masterful Comic Relief",
+   "actual": "Masterful Comic Relief | Self-Deprecating Humor And Slice-Of-Life Scope"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.stars.The A.V. Club",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.review.Time",
+   "ok": true,
+   "expected": "Time",
+   "actual": "The A.V. Club | Time"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.quote.Self-Deprecating Humor And Slice-Of-Life Scope",
+   "ok": true,
+   "expected": "Self-Deprecating Humor And Slice-Of-Life Scope",
+   "actual": "Masterful Comic Relief | Self-Deprecating Humor And Slice-Of-Life Scope"
+  },
+  {
+   "route": "/television",
+   "field": "card.mo.stars.Time",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.title",
+   "ok": true,
+   "expected": "Dreaming Whilst Black",
+   "actual": "Dreaming Whilst Black"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.directedBy",
+   "ok": true,
+   "expected": "Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas",
+   "actual": "Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.cast.Adjani Salmon",
+   "ok": true,
+   "expected": "Adjani Salmon",
+   "actual": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.cast.Dani Moseley",
+   "ok": true,
+   "expected": "Dani Moseley",
+   "actual": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.cast.Rachel Adedeji",
+   "ok": true,
+   "expected": "Rachel Adedeji",
+   "actual": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.cast.Babirye Bukilwa",
+   "ok": true,
+   "expected": "Babirye Bukilwa",
+   "actual": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.review.The Guardian",
+   "ok": true,
+   "expected": "The Guardian",
+   "actual": "The Guardian | RogerEbert.com"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.quote.Quietly Rips Up The Formula",
+   "ok": true,
+   "expected": "Quietly Rips Up The Formula",
+   "actual": "Quietly Rips Up The Formula | Hilarious And Authentic Portrayal"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.stars.The Guardian",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.review.RogerEbert.com",
+   "ok": true,
+   "expected": "RogerEbert.com",
+   "actual": "The Guardian | RogerEbert.com"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.quote.Hilarious And Authentic Portrayal",
+   "ok": true,
+   "expected": "Hilarious And Authentic Portrayal",
+   "actual": "Quietly Rips Up The Formula | Hilarious And Authentic Portrayal"
+  },
+  {
+   "route": "/television",
+   "field": "card.dreaming-whilst-black.stars.RogerEbert.com",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.title",
+   "ok": true,
+   "expected": "Euphoria",
+   "actual": "Euphoria"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.year",
+   "ok": true,
+   "expected": "2019–2026",
+   "actual": "2019–2026"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.directedBy",
+   "ok": true,
+   "expected": "Sam Levinson",
+   "actual": "Sam Levinson"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.cast.Zendaya",
+   "ok": true,
+   "expected": "Zendaya",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.cast.Hunter Schafer",
+   "ok": true,
+   "expected": "Hunter Schafer",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.cast.Jacob Elordi",
+   "ok": true,
+   "expected": "Jacob Elordi",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.cast.Sydney Sweeney",
+   "ok": true,
+   "expected": "Sydney Sweeney",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.cast.Alexa Demie",
+   "ok": true,
+   "expected": "Alexa Demie",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.review.The Hollywood Reporter",
+   "ok": true,
+   "expected": "The Hollywood Reporter",
+   "actual": "The Hollywood Reporter | Consequence"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.quote.An Absolute Revelation Here",
+   "ok": true,
+   "expected": "An Absolute Revelation Here",
+   "actual": "An Absolute Revelation Here | A Remarkable Zendaya Anchors Euphoria"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.stars.The Hollywood Reporter",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.review.Consequence",
+   "ok": true,
+   "expected": "Consequence",
+   "actual": "The Hollywood Reporter | Consequence"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.quote.A Remarkable Zendaya Anchors Euphoria",
+   "ok": true,
+   "expected": "A Remarkable Zendaya Anchors Euphoria",
+   "actual": "An Absolute Revelation Here | A Remarkable Zendaya Anchors Euphoria"
+  },
+  {
+   "route": "/television",
+   "field": "card.euphoria.stars.Consequence",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.title",
+   "ok": true,
+   "expected": "Ramy",
+   "actual": "Ramy"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.year",
+   "ok": true,
+   "expected": "2019–2022",
+   "actual": "2019–2022"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.directedBy",
+   "ok": true,
+   "expected": "Ramy Youssef",
+   "actual": "Ramy Youssef"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.cast.Ramy Youssef",
+   "ok": true,
+   "expected": "Ramy Youssef",
+   "actual": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.cast.Amr Waked",
+   "ok": true,
+   "expected": "Amr Waked",
+   "actual": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.cast.Mohammed Amer",
+   "ok": true,
+   "expected": "Mohammed Amer",
+   "actual": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.cast.Hiam Abbass",
+   "ok": true,
+   "expected": "Hiam Abbass",
+   "actual": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.review.Entertainment Weekly",
+   "ok": true,
+   "expected": "Entertainment Weekly",
+   "actual": "Entertainment Weekly | The Hollywood Reporter"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.quote.Ramy Is Essential Viewing",
+   "ok": true,
+   "expected": "Ramy Is Essential Viewing",
+   "actual": "Ramy Is Essential Viewing | Depth And Diversity Of Perspectives"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.stars.Entertainment Weekly",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.review.The Hollywood Reporter",
+   "ok": true,
+   "expected": "The Hollywood Reporter",
+   "actual": "Entertainment Weekly | The Hollywood Reporter"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.quote.Depth And Diversity Of Perspectives",
+   "ok": true,
+   "expected": "Depth And Diversity Of Perspectives",
+   "actual": "Ramy Is Essential Viewing | Depth And Diversity Of Perspectives"
+  },
+  {
+   "route": "/television",
+   "field": "card.ramy.stars.The Hollywood Reporter",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.title",
+   "ok": true,
+   "expected": "Random Acts of Flyness",
+   "actual": "Random Acts of Flyness"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.year",
+   "ok": true,
+   "expected": "2018–2022",
+   "actual": "2018–2022"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.directedBy",
+   "ok": true,
+   "expected": "Terence Nance",
+   "actual": "Terence Nance"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.cast.Terence Nance",
+   "ok": true,
+   "expected": "Terence Nance",
+   "actual": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.cast.Jon Hamm",
+   "ok": true,
+   "expected": "Jon Hamm",
+   "actual": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.cast.Whoopi Goldberg",
+   "ok": true,
+   "expected": "Whoopi Goldberg",
+   "actual": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.cast.Lakeith Stanfield",
+   "ok": true,
+   "expected": "Lakeith Stanfield",
+   "actual": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.review.The New Yorker",
+   "ok": true,
+   "expected": "The New Yorker",
+   "actual": "The New Yorker | The New York Times"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.quote.A Work Of Meticulous Composition",
+   "ok": true,
+   "expected": "A Work Of Meticulous Composition",
+   "actual": "A Work Of Meticulous Composition | Like Almost Nothing You've Seen"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.stars.The New Yorker",
+   "ok": true,
+   "expected": "5",
+   "actual": "5"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.review.The New York Times",
+   "ok": true,
+   "expected": "The New York Times",
+   "actual": "The New Yorker | The New York Times"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.quote.Like Almost Nothing You've Seen",
+   "ok": true,
+   "expected": "Like Almost Nothing You've Seen",
+   "actual": "A Work Of Meticulous Composition | Like Almost Nothing You've Seen"
+  },
+  {
+   "route": "/television",
+   "field": "card.random-acts-of-flyness.stars.The New York Times",
+   "ok": true,
+   "expected": "4.5",
+   "actual": "4.5"
+  },
+  {
+   "route": "/television",
+   "field": "heroHeading",
+   "ok": true,
+   "expected": "Discover the A24 library of Television",
+   "actual": "Discover the A24 library of Television"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "title",
+   "ok": true,
+   "expected": "Backrooms",
+   "actual": "Backrooms"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Kane Parsons",
+   "actual": "Kane Parsons"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Will Soodik",
+   "actual": "Will Soodik"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "starring",
+   "ok": true,
+   "expected": "Chiwetel Ejiofor, Renate Reinsve",
+   "actual": "Chiwetel Ejiofor, Renate Reinsve"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "genre",
+   "ok": true,
+   "expected": "Science Fiction, Psychological Horror",
+   "actual": "Science Fiction, Psychological Horror"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:50:00",
+   "actual": "1:50:00"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I like it in here",
+   "actual": "I like it in here"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A strange doorway appears in the basement of a furniture showroom.",
+   "actual": "A strange doorway appears in the basement of a furniture showroom."
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Backrooms",
+   "actual": "BACKROOMS DIRECTED BY Kane Parsons WRITTEN BY Will Soodik STARRING Chiwetel Ejiofor, Renate Reinsve YEAR 2026 GENRE Science Fiction, Psychological Horror LANGUA"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I like it in here",
+   "actual": "BACKROOMS DIRECTED BY Kane Parsons WRITTEN BY Will Soodik STARRING Chiwetel Ejiofor, Renate Reinsve YEAR 2026 GENRE Science Fiction, Psychological Horror LANGUA"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A strange doorway appears in the basement of a furniture showroom",
+   "actual": "BACKROOMS DIRECTED BY Kane Parsons WRITTEN BY Will Soodik STARRING Chiwetel Ejiofor, Renate Reinsve YEAR 2026 GENRE Science Fiction, Psychological Horror LANGUA"
+  },
+  {
+   "route": "/production/backrooms",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Invite",
+   "actual": "TheInvite"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "title",
+   "ok": true,
+   "expected": "The Invite",
+   "actual": "The Invite"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Olivia Wilde",
+   "actual": "Olivia Wilde"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Will McCormack, Rashida Jones, Cesc Gay",
+   "actual": "Will McCormack, Rashida Jones, Cesc Gay"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "starring",
+   "ok": true,
+   "expected": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton",
+   "actual": "Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy, Drama",
+   "actual": "Comedy, Drama"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:47:00",
+   "actual": "1:47:00"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "It's called a conversation!",
+   "actual": "It's called a conversation!"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have",
+   "actual": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Invite",
+   "actual": "THE INVITE DIRECTED BY Olivia Wilde WRITTEN BY Will McCormack, Rashida Jones, Cesc Gay STARRING Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton YEAR 2026"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "It's called a conversation!",
+   "actual": "THE INVITE DIRECTED BY Olivia Wilde WRITTEN BY Will McCormack, Rashida Jones, Cesc Gay STARRING Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton YEAR 2026"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Joe and Angela's marriage is on thin ice",
+   "actual": "THE INVITE DIRECTED BY Olivia Wilde WRITTEN BY Will McCormack, Rashida Jones, Cesc Gay STARRING Seth Rogen, Olivia Wilde, Penélope Cruz, Edward Norton YEAR 2026"
+  },
+  {
+   "route": "/production/the-invite",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Tony",
+   "actual": "Tony"
+  },
+  {
+   "route": "/production/tony",
+   "field": "title",
+   "ok": true,
+   "expected": "Tony",
+   "actual": "Tony"
+  },
+  {
+   "route": "/production/tony",
+   "field": "year",
+   "ok": true,
+   "expected": "2026",
+   "actual": "2026"
+  },
+  {
+   "route": "/production/tony",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Matt Johnson",
+   "actual": "Matt Johnson"
+  },
+  {
+   "route": "/production/tony",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe",
+   "actual": "Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe"
+  },
+  {
+   "route": "/production/tony",
+   "field": "starring",
+   "ok": true,
+   "expected": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias",
+   "actual": "Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Banderas, Stavros Halkias"
+  },
+  {
+   "route": "/production/tony",
+   "field": "genre",
+   "ok": true,
+   "expected": "Biographical, Comedy, Drama",
+   "actual": "Biographical, Comedy, Drama"
+  },
+  {
+   "route": "/production/tony",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/tony",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:46:00",
+   "actual": "1:46:00"
+  },
+  {
+   "route": "/production/tony",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Only my mother calls me Anthony",
+   "actual": "Only my mother calls me Anthony"
+  },
+  {
+   "route": "/production/tony",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the cou",
+   "actual": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the cou"
+  },
+  {
+   "route": "/production/tony",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Tony",
+   "actual": "TONY DIRECTED BY Matt Johnson WRITTEN BY Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe STARRING Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Bandera"
+  },
+  {
+   "route": "/production/tony",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Only my mother calls me Anthony",
+   "actual": "TONY DIRECTED BY Matt Johnson WRITTEN BY Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe STARRING Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Bandera"
+  },
+  {
+   "route": "/production/tony",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the cou",
+   "actual": "TONY DIRECTED BY Matt Johnson WRITTEN BY Matt Johnson, Matthew Miller, Todd Bartels, Lou Howe STARRING Dominic Sessa, Emilia Jones, Leo Woodall, Antonio Bandera"
+  },
+  {
+   "route": "/production/tony",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Marty Supreme",
+   "actual": "MartySupreme"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "title",
+   "ok": true,
+   "expected": "Marty Supreme",
+   "actual": "Marty Supreme"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "year",
+   "ok": true,
+   "expected": "2025",
+   "actual": "2025"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Josh Safdie",
+   "actual": "Josh Safdie"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Josh Safdie, Ronald Bronstein",
+   "actual": "Josh Safdie, Ronald Bronstein"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "starring",
+   "ok": true,
+   "expected": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma",
+   "actual": "Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel Ferrara, Tyler Okonma"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy, Drama, Sport",
+   "actual": "Comedy, Drama, Sport"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Japanese, French, Bosnian",
+   "actual": "English, Japanese, French, Bosnian"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "runtime",
+   "ok": true,
+   "expected": "2:29:00",
+   "actual": "2:29:00"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I have a purpose",
+   "actual": "I have a purpose"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness.",
+   "actual": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness."
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST ACTOR",
+   "ok": true,
+   "expected": "BEST ACTOR",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST ACTOR",
+   "ok": true,
+   "expected": "BEST ACTOR",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.CRITICS CHOICE AWARDS",
+   "ok": true,
+   "expected": "CRITICS CHOICE AWARDS",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST ACTOR",
+   "ok": true,
+   "expected": "BEST ACTOR",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.AACTA INTERNATIONAL AWARDS",
+   "ok": true,
+   "expected": "AACTA INTERNATIONAL AWARDS",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST PICTURE · BEST ACTOR",
+   "ok": true,
+   "expected": "BEST PICTURE · BEST ACTOR",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.SATELLITE AWARDS",
+   "ok": true,
+   "expected": "SATELLITE AWARDS",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST SCREENPLAY",
+   "ok": true,
+   "expected": "BEST SCREENPLAY",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.NEW YORK FILM CRITICS CIRCLE",
+   "ok": true,
+   "expected": "NEW YORK FILM CRITICS CIRCLE",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "award.BEST EDITING",
+   "ok": true,
+   "expected": "BEST EDITING",
+   "actual": "BEST ACTOR | BEST ACTOR | BEST ACTOR | BEST PICTURE · BEST ACTOR | BEST SCREENPLAY | BEST EDITING | +39 more"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "awardWinner.LOS ANGELES FILM CRITICS ASSOCIATION",
+   "ok": true,
+   "expected": "LOS ANGELES FILM CRITICS ASSOCIATION",
+   "actual": "GOLDEN GLOBES | CRITICS CHOICE AWARDS | AACTA INTERNATIONAL AWARDS | SATELLITE AWARDS | NEW YORK FILM CRITICS CIRCLE | LOS ANGELES FILM CRITICS ASSOCIATION |"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Marty Supreme",
+   "actual": "MARTY SUPREME DIRECTED BY Josh Safdie WRITTEN BY Josh Safdie, Ronald Bronstein STARRING Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel F"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I have a purpose",
+   "actual": "MARTY SUPREME DIRECTED BY Josh Safdie WRITTEN BY Josh Safdie, Ronald Bronstein STARRING Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel F"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Marty Mauser, a young man with a dream no one respects, goes to hell and back in pursuit of greatness",
+   "actual": "MARTY SUPREME DIRECTED BY Josh Safdie WRITTEN BY Josh Safdie, Ronald Bronstein STARRING Timothée Chalamet, Gwyneth Paltrow, Kevin O'Leary, Odessa A’zion, Abel F"
+  },
+  {
+   "route": "/production/marty-supreme",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Smashing Machine",
+   "actual": "The SmashingMachine"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "title",
+   "ok": true,
+   "expected": "The Smashing Machine",
+   "actual": "The Smashing Machine"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "year",
+   "ok": true,
+   "expected": "2025",
+   "actual": "2025"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Benny Safdie",
+   "actual": "Benny Safdie"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Benny Safdie",
+   "actual": "Benny Safdie"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "starring",
+   "ok": true,
+   "expected": "Dwayne Johnson, Emily Blunt",
+   "actual": "Dwayne Johnson, Emily Blunt"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "genre",
+   "ok": true,
+   "expected": "Biographical, Sport, Drama",
+   "actual": "Biographical, Sport, Drama"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "runtime",
+   "ok": true,
+   "expected": "2:03:00",
+   "actual": "2:03:00"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I've never lost a fight",
+   "actual": "I've never lost a fight"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "The story of legendary mixed martial arts & UFC fighter Mark Kerr.",
+   "actual": "The story of legendary mixed martial arts & UFC fighter Mark Kerr."
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "award.SILVER LION",
+   "ok": true,
+   "expected": "SILVER LION",
+   "actual": "SILVER LION | MAVERICK DIRECTOR | CREATIVE IMPACT IN ACTING"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "awardWinner.VENICE FILM FESTIVAL",
+   "ok": true,
+   "expected": "VENICE FILM FESTIVAL",
+   "actual": "VENICE FILM FESTIVAL | SAVANNAH FILM FESTIVAL | PALM SPRINGS FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "award.MAVERICK DIRECTOR",
+   "ok": true,
+   "expected": "MAVERICK DIRECTOR",
+   "actual": "SILVER LION | MAVERICK DIRECTOR | CREATIVE IMPACT IN ACTING"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "awardWinner.SAVANNAH FILM FESTIVAL",
+   "ok": true,
+   "expected": "SAVANNAH FILM FESTIVAL",
+   "actual": "VENICE FILM FESTIVAL | SAVANNAH FILM FESTIVAL | PALM SPRINGS FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "award.CREATIVE IMPACT IN ACTING",
+   "ok": true,
+   "expected": "CREATIVE IMPACT IN ACTING",
+   "actual": "SILVER LION | MAVERICK DIRECTOR | CREATIVE IMPACT IN ACTING"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "awardWinner.PALM SPRINGS FILM FESTIVAL",
+   "ok": true,
+   "expected": "PALM SPRINGS FILM FESTIVAL",
+   "actual": "VENICE FILM FESTIVAL | SAVANNAH FILM FESTIVAL | PALM SPRINGS FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Smashing Machine",
+   "actual": "THE SMASHING MACHINE DIRECTED BY Benny Safdie WRITTEN BY Benny Safdie STARRING Dwayne Johnson, Emily Blunt YEAR 2025 GENRE Biographical, Sport, Drama LANGUAGES "
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I've never lost a fight",
+   "actual": "THE SMASHING MACHINE DIRECTED BY Benny Safdie WRITTEN BY Benny Safdie STARRING Dwayne Johnson, Emily Blunt YEAR 2025 GENRE Biographical, Sport, Drama LANGUAGES "
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "The story of legendary mixed martial arts & UFC fighter Mark Kerr",
+   "actual": "THE SMASHING MACHINE DIRECTED BY Benny Safdie WRITTEN BY Benny Safdie STARRING Dwayne Johnson, Emily Blunt YEAR 2025 GENRE Biographical, Sport, Drama LANGUAGES "
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Brutalist",
+   "actual": "TheBrutalist"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "title",
+   "ok": true,
+   "expected": "The Brutalist",
+   "actual": "The Brutalist"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Brady Corbet",
+   "actual": "Brady Corbet"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Brady Corbet, Mona Fastvold",
+   "actual": "Brady Corbet, Mona Fastvold"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "starring",
+   "ok": true,
+   "expected": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola",
+   "actual": "Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stacy Martin, Emma Laird, Isaach De Bankolé, Alessandro Nivola"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "genre",
+   "ok": true,
+   "expected": "Drama, Epic, Period",
+   "actual": "Drama, Epic, Period"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "runtime",
+   "ok": true,
+   "expected": "3:35:00",
+   "actual": "3:35:00"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "They do not want us here",
+   "actual": "They do not want us here"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Escaping post-war Europe, visionary architect László Tóth arrives in America to rebuild his life, his work, and his marriage to his wife Erzsébet after being fo",
+   "actual": "Escaping post-war Europe, visionary architect László Tóth arrives in America to rebuild his life, his work, and his marriage to his wife Erzsébet after being fo"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.BEST ACTOR · SCORE · CINEMATOGRAPHY",
+   "ok": true,
+   "expected": "BEST ACTOR · SCORE · CINEMATOGRAPHY",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.ACADEMY AWARDS",
+   "ok": true,
+   "expected": "ACADEMY AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.BEST DIRECTOR · ACTOR · CINEMATOGRAPHY",
+   "ok": true,
+   "expected": "BEST DIRECTOR · ACTOR · CINEMATOGRAPHY",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.BAFTA AWARDS",
+   "ok": true,
+   "expected": "BAFTA AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.BEST DRAMA · DIRECTOR · ACTOR",
+   "ok": true,
+   "expected": "BEST DRAMA · DIRECTOR · ACTOR",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.BEST ACTOR",
+   "ok": true,
+   "expected": "BEST ACTOR",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.CRITICS CHOICE AWARDS",
+   "ok": true,
+   "expected": "CRITICS CHOICE AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.SILVER LION",
+   "ok": true,
+   "expected": "SILVER LION",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.VENICE FILM FESTIVAL",
+   "ok": true,
+   "expected": "VENICE FILM FESTIVAL",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "award.BEST FILM · BEST ACTOR",
+   "ok": true,
+   "expected": "BEST FILM · BEST ACTOR",
+   "actual": "BEST ACTOR · SCORE · CINEMATOGRAPHY | BEST DIRECTOR · ACTOR · CINEMATOGRAPHY | BEST DRAMA · DIRECTOR · ACTOR | BEST ACTOR | SILVER LION | BEST FILM · BEST ACTOR"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "awardWinner.NEW YORK FILM CRITICS CIRCLE",
+   "ok": true,
+   "expected": "NEW YORK FILM CRITICS CIRCLE",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | CRITICS CHOICE AWARDS | VENICE FILM FESTIVAL | NEW YORK FILM CRITICS CIRCLE |"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Brutalist",
+   "actual": "THE BRUTALIST DIRECTED BY Brady Corbet WRITTEN BY Brady Corbet, Mona Fastvold STARRING Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stac"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "They do not want us here",
+   "actual": "THE BRUTALIST DIRECTED BY Brady Corbet WRITTEN BY Brady Corbet, Mona Fastvold STARRING Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stac"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Escaping post-war Europe, visionary architect László Tóth arrives in America to rebuild his life, his work, and his marriage to his wife Erzsébet after being fo",
+   "actual": "THE BRUTALIST DIRECTED BY Brady Corbet WRITTEN BY Brady Corbet, Mona Fastvold STARRING Adrien Brody, Felicity Jones, Guy Pearce, Joe Alwyn, Raffey Cassidy, Stac"
+  },
+  {
+   "route": "/production/the-brutalist",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Zone of Interest",
+   "actual": "The Zone ofInterest"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "title",
+   "ok": true,
+   "expected": "The Zone of Interest",
+   "actual": "The Zone of Interest"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "year",
+   "ok": true,
+   "expected": "2023",
+   "actual": "2023"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Jonathan Glazer",
+   "actual": "Jonathan Glazer"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Jonathan Glazer",
+   "actual": "Jonathan Glazer"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "starring",
+   "ok": true,
+   "expected": "Sandra Hüller, Christian Friedel",
+   "actual": "Sandra Hüller, Christian Friedel"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "genre",
+   "ok": true,
+   "expected": "Drama, Historical",
+   "actual": "Drama, Historical"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "languages",
+   "ok": true,
+   "expected": "German, Polish, Yiddish",
+   "actual": "German, Polish, Yiddish"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:45:00",
+   "actual": "1:45:00"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "This is our living space",
+   "actual": "This is our living space"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp.",
+   "actual": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp."
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "award.BEST INTERNATIONAL FILM · SOUND",
+   "ok": true,
+   "expected": "BEST INTERNATIONAL FILM · SOUND",
+   "actual": "BEST INTERNATIONAL FILM · SOUND | FILM NOT IN ENGLISH · BRITISH FILM | GRAND PRIX · FIPRESCI PRIZE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "awardWinner.ACADEMY AWARDS",
+   "ok": true,
+   "expected": "ACADEMY AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | CANNES FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "award.FILM NOT IN ENGLISH · BRITISH FILM",
+   "ok": true,
+   "expected": "FILM NOT IN ENGLISH · BRITISH FILM",
+   "actual": "BEST INTERNATIONAL FILM · SOUND | FILM NOT IN ENGLISH · BRITISH FILM | GRAND PRIX · FIPRESCI PRIZE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "awardWinner.BAFTA AWARDS",
+   "ok": true,
+   "expected": "BAFTA AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | CANNES FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "award.GRAND PRIX · FIPRESCI PRIZE",
+   "ok": true,
+   "expected": "GRAND PRIX · FIPRESCI PRIZE",
+   "actual": "BEST INTERNATIONAL FILM · SOUND | FILM NOT IN ENGLISH · BRITISH FILM | GRAND PRIX · FIPRESCI PRIZE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "awardWinner.CANNES FILM FESTIVAL",
+   "ok": true,
+   "expected": "CANNES FILM FESTIVAL",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | CANNES FILM FESTIVAL"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Zone of Interest",
+   "actual": "THE ZONE OF INTEREST DIRECTED BY Jonathan Glazer WRITTEN BY Jonathan Glazer STARRING Sandra Hüller, Christian Friedel YEAR 2023 GENRE Drama, Historical LANGUAGE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "This is our living space",
+   "actual": "THE ZONE OF INTEREST DIRECTED BY Jonathan Glazer WRITTEN BY Jonathan Glazer STARRING Sandra Hüller, Christian Friedel YEAR 2023 GENRE Drama, Historical LANGUAGE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "The commandant of Auschwitz, Rudolf Höss, and his wife Hedwig, strive to build a dream life for their family in a house and garden next to the camp",
+   "actual": "THE ZONE OF INTEREST DIRECTED BY Jonathan Glazer WRITTEN BY Jonathan Glazer STARRING Sandra Hüller, Christian Friedel YEAR 2023 GENRE Drama, Historical LANGUAGE"
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Everything Everywhere All at Once",
+   "actual": "Everything EverywhereAll at Once"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "title",
+   "ok": true,
+   "expected": "Everything Everywhere All at Once",
+   "actual": "Everything Everywhere All at Once"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "year",
+   "ok": true,
+   "expected": "2022",
+   "actual": "2022"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Daniel Kwan, Daniel Scheinert",
+   "actual": "Daniel Kwan, Daniel Scheinert"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Daniel Kwan, Daniel Scheinert",
+   "actual": "Daniel Kwan, Daniel Scheinert"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "starring",
+   "ok": true,
+   "expected": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis",
+   "actual": "Michelle Yeoh, Stephanie Hsu, Ke Huy Quan, Jenny Slate, Harry Shum Jr., James Hong, Jamie Lee Curtis"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy, Drama, Science Fiction",
+   "actual": "Comedy, Drama, Science Fiction"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Mandarin, Cantonese",
+   "actual": "English, Mandarin, Cantonese"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "runtime",
+   "ok": true,
+   "expected": "2:19:00",
+   "actual": "2:19:00"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Please, be kind",
+   "actual": "Please, be kind"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A hilarious and big-hearted sci-fi action adventure about an exhausted Chinese American woman who can't seem to finish her taxes.",
+   "actual": "A hilarious and big-hearted sci-fi action adventure about an exhausted Chinese American woman who can't seem to finish her taxes."
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST PICTURE · DIRECTOR · ACTRESS",
+   "ok": true,
+   "expected": "BEST PICTURE · DIRECTOR · ACTRESS",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.ACADEMY AWARDS",
+   "ok": true,
+   "expected": "ACADEMY AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST EDITING",
+   "ok": true,
+   "expected": "BEST EDITING",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.BAFTA AWARDS",
+   "ok": true,
+   "expected": "BAFTA AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST ACTRESS · SUPPORTING ACTOR",
+   "ok": true,
+   "expected": "BEST ACTRESS · SUPPORTING ACTOR",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST CAST · ACTRESS · SUPPORTING ACTOR",
+   "ok": true,
+   "expected": "BEST CAST · ACTRESS · SUPPORTING ACTOR",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.SCREEN ACTORS GUILD AWARDS",
+   "ok": true,
+   "expected": "SCREEN ACTORS GUILD AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST PICTURE · DIRECTOR · SCREENPLAY",
+   "ok": true,
+   "expected": "BEST PICTURE · DIRECTOR · SCREENPLAY",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.CRITICS CHOICE AWARDS",
+   "ok": true,
+   "expected": "CRITICS CHOICE AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "award.BEST FEATURE · DIRECTOR · LEAD PERFORMANCE",
+   "ok": true,
+   "expected": "BEST FEATURE · DIRECTOR · LEAD PERFORMANCE",
+   "actual": "BEST PICTURE · DIRECTOR · ACTRESS | BEST EDITING | BEST ACTRESS · SUPPORTING ACTOR | BEST CAST · ACTRESS · SUPPORTING ACTOR | BEST PICTURE · DIRECTOR · SCREENPL"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "awardWinner.INDEPENDENT SPIRIT AWARDS",
+   "ok": true,
+   "expected": "INDEPENDENT SPIRIT AWARDS",
+   "actual": "ACADEMY AWARDS | BAFTA AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS |"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Everything Everywhere All at Once",
+   "actual": "EVERYTHING EVERYWHERE ALL AT ONCE DIRECTED BY Daniel Kwan, Daniel Scheinert WRITTEN BY Daniel Kwan, Daniel Scheinert STARRING Michelle Yeoh, Stephanie Hsu, Ke H"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Please, be kind",
+   "actual": "EVERYTHING EVERYWHERE ALL AT ONCE DIRECTED BY Daniel Kwan, Daniel Scheinert WRITTEN BY Daniel Kwan, Daniel Scheinert STARRING Michelle Yeoh, Stephanie Hsu, Ke H"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A hilarious and big-hearted sci-fi action adventure about an exhausted Chinese American woman who can't seem to finish her taxes",
+   "actual": "EVERYTHING EVERYWHERE ALL AT ONCE DIRECTED BY Daniel Kwan, Daniel Scheinert WRITTEN BY Daniel Kwan, Daniel Scheinert STARRING Michelle Yeoh, Stephanie Hsu, Ke H"
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Uncut Gems",
+   "actual": "UncutGems"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "title",
+   "ok": true,
+   "expected": "Uncut Gems",
+   "actual": "Uncut Gems"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "year",
+   "ok": true,
+   "expected": "2019",
+   "actual": "2019"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Josh Safdie, Benny Safdie",
+   "actual": "Josh Safdie, Benny Safdie"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Ronald Bronstein, Josh Safdie, Benny Safdie",
+   "actual": "Ronald Bronstein, Josh Safdie, Benny Safdie"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "starring",
+   "ok": true,
+   "expected": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch",
+   "actual": "Adam Sandler, Lakeith Stanfield, Julia Fox, Kevin Garnett, Idina Menzel, Eric Bogosian, Judd Hirsch"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "genre",
+   "ok": true,
+   "expected": "Crime, Thriller",
+   "actual": "Crime, Thriller"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "runtime",
+   "ok": true,
+   "expected": "2:15:00",
+   "actual": "2:15:00"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "This is how I win",
+   "actual": "This is how I win"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "An electrifying crime thriller about Howard Ratner, a charismatic New York City jeweler always on the lookout for the next big score, who must balance business,",
+   "actual": "An electrifying crime thriller about Howard Ratner, a charismatic New York City jeweler always on the lookout for the next big score, who must balance business,"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST DIRECTOR",
+   "ok": true,
+   "expected": "BEST DIRECTOR",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.NEW YORK FILM CRITICS CIRCLE",
+   "ok": true,
+   "expected": "NEW YORK FILM CRITICS CIRCLE",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST DIRECTOR · MALE LEAD · EDITING",
+   "ok": true,
+   "expected": "BEST DIRECTOR · MALE LEAD · EDITING",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.INDEPENDENT SPIRIT AWARDS",
+   "ok": true,
+   "expected": "INDEPENDENT SPIRIT AWARDS",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST ACTOR · SCREENPLAY",
+   "ok": true,
+   "expected": "BEST ACTOR · SCREENPLAY",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.NATIONAL BOARD OF REVIEW",
+   "ok": true,
+   "expected": "NATIONAL BOARD OF REVIEW",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST SCREENPLAY · SCORE",
+   "ok": true,
+   "expected": "BEST SCREENPLAY · SCORE",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.FLORIDA FILM CRITICS CIRCLE",
+   "ok": true,
+   "expected": "FLORIDA FILM CRITICS CIRCLE",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST DIRECTOR · EDITING",
+   "ok": true,
+   "expected": "BEST DIRECTOR · EDITING",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.SAN DIEGO FILM CRITICS SOCIETY",
+   "ok": true,
+   "expected": "SAN DIEGO FILM CRITICS SOCIETY",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "award.BEST EDITING · SCORE",
+   "ok": true,
+   "expected": "BEST EDITING · SCORE",
+   "actual": "BEST DIRECTOR | BEST DIRECTOR · MALE LEAD · EDITING | BEST ACTOR · SCREENPLAY | BEST SCREENPLAY · SCORE | BEST DIRECTOR · EDITING | BEST EDITING · SCORE | +2 mo"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "awardWinner.SEATTLE FILM CRITICS SOCIETY",
+   "ok": true,
+   "expected": "SEATTLE FILM CRITICS SOCIETY",
+   "actual": "NEW YORK FILM CRITICS CIRCLE | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW | FLORIDA FILM CRITICS CIRCLE | SAN DIEGO FILM CRITICS SOCIETY | SEATTLE FIL"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Uncut Gems",
+   "actual": "UNCUT GEMS DIRECTED BY Josh Safdie, Benny Safdie WRITTEN BY Ronald Bronstein, Josh Safdie, Benny Safdie STARRING Adam Sandler, Lakeith Stanfield, Julia Fox, Kev"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "This is how I win",
+   "actual": "UNCUT GEMS DIRECTED BY Josh Safdie, Benny Safdie WRITTEN BY Ronald Bronstein, Josh Safdie, Benny Safdie STARRING Adam Sandler, Lakeith Stanfield, Julia Fox, Kev"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "An electrifying crime thriller about Howard Ratner, a charismatic New York City jeweler always on the lookout for the next big score, who must balance business,",
+   "actual": "UNCUT GEMS DIRECTED BY Josh Safdie, Benny Safdie WRITTEN BY Ronald Bronstein, Josh Safdie, Benny Safdie STARRING Adam Sandler, Lakeith Stanfield, Julia Fox, Kev"
+  },
+  {
+   "route": "/production/uncut-gems",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Hereditary",
+   "actual": "Hereditary"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "title",
+   "ok": true,
+   "expected": "Hereditary",
+   "actual": "Hereditary"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "year",
+   "ok": true,
+   "expected": "2018",
+   "actual": "2018"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Ari Aster",
+   "actual": "Ari Aster"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Ari Aster",
+   "actual": "Ari Aster"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "starring",
+   "ok": true,
+   "expected": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne",
+   "actual": "Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "genre",
+   "ok": true,
+   "expected": "Supernatural Horror, Psychological Horror",
+   "actual": "Supernatural Horror, Psychological Horror"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "runtime",
+   "ok": true,
+   "expected": "2:07:00",
+   "actual": "2:07:00"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I am your mother!",
+   "actual": "I am your mother!"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "When Ellen, the matriarch of the Graham family, passes away, her daughter's family begins to unravel cryptic and increasingly terrifying secrets about their anc",
+   "actual": "When Ellen, the matriarch of the Graham family, passes away, her daughter's family begins to unravel cryptic and increasingly terrifying secrets about their anc"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.BEST ACTRESS",
+   "ok": true,
+   "expected": "BEST ACTRESS",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.GOTHAM AWARDS",
+   "ok": true,
+   "expected": "GOTHAM AWARDS",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.BEST ACTRESS · PROMISING FILMMAKER",
+   "ok": true,
+   "expected": "BEST ACTRESS · PROMISING FILMMAKER",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.CHICAGO FILM CRITICS ASSOCIATION",
+   "ok": true,
+   "expected": "CHICAGO FILM CRITICS ASSOCIATION",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.BEST ACTRESS",
+   "ok": true,
+   "expected": "BEST ACTRESS",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.DETROIT FILM CRITICS SOCIETY",
+   "ok": true,
+   "expected": "DETROIT FILM CRITICS SOCIETY",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.BEST ACTRESS",
+   "ok": true,
+   "expected": "BEST ACTRESS",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.ST. LOUIS FILM CRITICS",
+   "ok": true,
+   "expected": "ST. LOUIS FILM CRITICS",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.BEST WIDE RELEASE · DIRECTOR · ACTRESS",
+   "ok": true,
+   "expected": "BEST WIDE RELEASE · DIRECTOR · ACTRESS",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.FANGORIA CHAINSAW AWARDS",
+   "ok": true,
+   "expected": "FANGORIA CHAINSAW AWARDS",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "award.SUPPORTING ACTOR · SCREENPLAY · BEST KILL",
+   "ok": true,
+   "expected": "SUPPORTING ACTOR · SCREENPLAY · BEST KILL",
+   "actual": "BEST ACTRESS | BEST ACTRESS · PROMISING FILMMAKER | BEST ACTRESS | BEST ACTRESS | BEST WIDE RELEASE · DIRECTOR · ACTRESS | SUPPORTING ACTOR · SCREENPLAY · BEST "
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "awardWinner.FANGORIA CHAINSAW AWARDS",
+   "ok": true,
+   "expected": "FANGORIA CHAINSAW AWARDS",
+   "actual": "GOTHAM AWARDS | CHICAGO FILM CRITICS ASSOCIATION | DETROIT FILM CRITICS SOCIETY | ST. LOUIS FILM CRITICS | FANGORIA CHAINSAW AWARDS | FANGORIA CHAINSAW AWARDS"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Hereditary",
+   "actual": "HEREDITARY DIRECTED BY Ari Aster WRITTEN BY Ari Aster STARRING Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne YEAR 2018 GENRE Supernatural Ho"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I am your mother!",
+   "actual": "HEREDITARY DIRECTED BY Ari Aster WRITTEN BY Ari Aster STARRING Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne YEAR 2018 GENRE Supernatural Ho"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "When Ellen, the matriarch of the Graham family, passes away, her daughter's family begins to unravel cryptic and increasingly terrifying secrets about their anc",
+   "actual": "HEREDITARY DIRECTED BY Ari Aster WRITTEN BY Ari Aster STARRING Toni Collette, Alex Wolff, Milly Shapiro, Ann Dowd, Gabriel Byrne YEAR 2018 GENRE Supernatural Ho"
+  },
+  {
+   "route": "/production/hereditary",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Lady Bird",
+   "actual": "LadyBird"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "title",
+   "ok": true,
+   "expected": "Lady Bird",
+   "actual": "Lady Bird"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "year",
+   "ok": true,
+   "expected": "2017",
+   "actual": "2017"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Greta Gerwig",
+   "actual": "Greta Gerwig"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Greta Gerwig",
+   "actual": "Greta Gerwig"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "starring",
+   "ok": true,
+   "expected": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith",
+   "actual": "Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstein, Stephen McKinley Henderson, Lois Smith"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "genre",
+   "ok": true,
+   "expected": "Coming-Of-Age, Comedy, Drama",
+   "actual": "Coming-Of-Age, Comedy, Drama"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:34:00",
+   "actual": "1:34:00"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "But do you like me?",
+   "actual": "But do you like me?"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Set in Sacramento in 2002, Christine \"Lady Bird\" McPherson fights against but is exactly like her wildly loving, deeply opinionated and strong-willed mother, in",
+   "actual": "Set in Sacramento in 2002, Christine \"Lady Bird\" McPherson fights against but is exactly like her wildly loving, deeply opinionated and strong-willed mother, in"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "award.BEST COMEDY · BEST ACTRESS",
+   "ok": true,
+   "expected": "BEST COMEDY · BEST ACTRESS",
+   "actual": "BEST COMEDY · BEST ACTRESS | BEST FILM | BEST FILM · DIRECTOR · SUPPORTING ACTRESS | BEST SCREENPLAY | BEST DIRECTOR · SUPPORTING ACTRESS"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "GOLDEN GLOBES | NEW YORK FILM CRITICS CIRCLE | NATIONAL SOCIETY OF FILM CRITICS | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "award.BEST FILM",
+   "ok": true,
+   "expected": "BEST FILM",
+   "actual": "BEST COMEDY · BEST ACTRESS | BEST FILM | BEST FILM · DIRECTOR · SUPPORTING ACTRESS | BEST SCREENPLAY | BEST DIRECTOR · SUPPORTING ACTRESS"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "awardWinner.NEW YORK FILM CRITICS CIRCLE",
+   "ok": true,
+   "expected": "NEW YORK FILM CRITICS CIRCLE",
+   "actual": "GOLDEN GLOBES | NEW YORK FILM CRITICS CIRCLE | NATIONAL SOCIETY OF FILM CRITICS | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "award.BEST FILM · DIRECTOR · SUPPORTING ACTRESS",
+   "ok": true,
+   "expected": "BEST FILM · DIRECTOR · SUPPORTING ACTRESS",
+   "actual": "BEST COMEDY · BEST ACTRESS | BEST FILM | BEST FILM · DIRECTOR · SUPPORTING ACTRESS | BEST SCREENPLAY | BEST DIRECTOR · SUPPORTING ACTRESS"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "awardWinner.NATIONAL SOCIETY OF FILM CRITICS",
+   "ok": true,
+   "expected": "NATIONAL SOCIETY OF FILM CRITICS",
+   "actual": "GOLDEN GLOBES | NEW YORK FILM CRITICS CIRCLE | NATIONAL SOCIETY OF FILM CRITICS | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "award.BEST SCREENPLAY",
+   "ok": true,
+   "expected": "BEST SCREENPLAY",
+   "actual": "BEST COMEDY · BEST ACTRESS | BEST FILM | BEST FILM · DIRECTOR · SUPPORTING ACTRESS | BEST SCREENPLAY | BEST DIRECTOR · SUPPORTING ACTRESS"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "awardWinner.INDEPENDENT SPIRIT AWARDS",
+   "ok": true,
+   "expected": "INDEPENDENT SPIRIT AWARDS",
+   "actual": "GOLDEN GLOBES | NEW YORK FILM CRITICS CIRCLE | NATIONAL SOCIETY OF FILM CRITICS | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "award.BEST DIRECTOR · SUPPORTING ACTRESS",
+   "ok": true,
+   "expected": "BEST DIRECTOR · SUPPORTING ACTRESS",
+   "actual": "BEST COMEDY · BEST ACTRESS | BEST FILM | BEST FILM · DIRECTOR · SUPPORTING ACTRESS | BEST SCREENPLAY | BEST DIRECTOR · SUPPORTING ACTRESS"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "awardWinner.NATIONAL BOARD OF REVIEW",
+   "ok": true,
+   "expected": "NATIONAL BOARD OF REVIEW",
+   "actual": "GOLDEN GLOBES | NEW YORK FILM CRITICS CIRCLE | NATIONAL SOCIETY OF FILM CRITICS | INDEPENDENT SPIRIT AWARDS | NATIONAL BOARD OF REVIEW"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Lady Bird",
+   "actual": "LADY BIRD DIRECTED BY Greta Gerwig WRITTEN BY Greta Gerwig STARRING Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstei"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "But do you like me?",
+   "actual": "LADY BIRD DIRECTED BY Greta Gerwig WRITTEN BY Greta Gerwig STARRING Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstei"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Set in Sacramento in 2002, Christine \"Lady Bird\" McPherson fights against but is exactly like her wildly loving, deeply opinionated and strong-willed mother, in",
+   "actual": "LADY BIRD DIRECTED BY Greta Gerwig WRITTEN BY Greta Gerwig STARRING Saoirse Ronan, Laurie Metcalf, Tracy Letts, Lucas Hedges, Timothée Chalamet, Beanie Feldstei"
+  },
+  {
+   "route": "/production/lady-bird",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Ex Machina",
+   "actual": "ExMachina"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "title",
+   "ok": true,
+   "expected": "Ex Machina",
+   "actual": "Ex Machina"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "year",
+   "ok": true,
+   "expected": "2015",
+   "actual": "2015"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Alex Garland",
+   "actual": "Alex Garland"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Alex Garland",
+   "actual": "Alex Garland"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "starring",
+   "ok": true,
+   "expected": "Oscar Isaac, Domhnall Gleeson, Alicia Vikander",
+   "actual": "Oscar Isaac, Domhnall Gleeson, Alicia Vikander"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "genre",
+   "ok": true,
+   "expected": "Science Fiction, Thriller",
+   "actual": "Science Fiction, Thriller"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "runtime",
+   "ok": true,
+   "expected": "1:48:00",
+   "actual": "1:48:00"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Creating something that hates you",
+   "actual": "Creating something that hates you"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A young programmer wins a competition to spend a week at the private mountain estate of his company's brilliant, reclusive CEO, where he is charged with evaluat",
+   "actual": "A young programmer wins a competition to spend a week at the private mountain estate of his company's brilliant, reclusive CEO, where he is charged with evaluat"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "award.BEST VISUAL EFFECTS",
+   "ok": true,
+   "expected": "BEST VISUAL EFFECTS",
+   "actual": "BEST VISUAL EFFECTS | BEST SCI-FI/HORROR MOVIE"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "awardWinner.ACADEMY AWARDS",
+   "ok": true,
+   "expected": "ACADEMY AWARDS",
+   "actual": "ACADEMY AWARDS | CRITICS CHOICE AWARDS"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "award.BEST SCI-FI/HORROR MOVIE",
+   "ok": true,
+   "expected": "BEST SCI-FI/HORROR MOVIE",
+   "actual": "BEST VISUAL EFFECTS | BEST SCI-FI/HORROR MOVIE"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "awardWinner.CRITICS CHOICE AWARDS",
+   "ok": true,
+   "expected": "CRITICS CHOICE AWARDS",
+   "actual": "ACADEMY AWARDS | CRITICS CHOICE AWARDS"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Ex Machina",
+   "actual": "EX MACHINA DIRECTED BY Alex Garland WRITTEN BY Alex Garland STARRING Oscar Isaac, Domhnall Gleeson, Alicia Vikander YEAR 2015 GENRE Science Fiction, Thriller LA"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Creating something that hates you",
+   "actual": "EX MACHINA DIRECTED BY Alex Garland WRITTEN BY Alex Garland STARRING Oscar Isaac, Domhnall Gleeson, Alicia Vikander YEAR 2015 GENRE Science Fiction, Thriller LA"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A young programmer wins a competition to spend a week at the private mountain estate of his company's brilliant, reclusive CEO, where he is charged with evaluat",
+   "actual": "EX MACHINA DIRECTED BY Alex Garland WRITTEN BY Alex Garland STARRING Oscar Isaac, Domhnall Gleeson, Alicia Vikander YEAR 2015 GENRE Science Fiction, Thriller LA"
+  },
+  {
+   "route": "/production/ex-machina",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Backrooms",
+   "actual": "Backrooms"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "title",
+   "ok": true,
+   "expected": "Hazbin Hotel",
+   "actual": "Hazbin Hotel"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "year",
+   "ok": true,
+   "expected": "2024–",
+   "actual": "2024–"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Vivienne Medrano",
+   "actual": "Vivienne Medrano"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Vivienne Medrano",
+   "actual": "Vivienne Medrano"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "starring",
+   "ok": true,
+   "expected": "Erika Henningsen, Stephanie Beatriz, Blake Roman",
+   "actual": "Erika Henningsen, Stephanie Beatriz, Blake Roman"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "genre",
+   "ok": true,
+   "expected": "Musical, Black Comedy, Adult Animation",
+   "actual": "Musical, Black Comedy, Adult Animation"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "episodes",
+   "ok": true,
+   "expected": "16",
+   "actual": "16"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I was an Overlord once",
+   "actual": "I was an Overlord once"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Charlie, the princess of Hell, pursues her seemingly impossible goal of rehabilitating demons, opening a hotel in the hope that its patrons can prove their soul",
+   "actual": "Charlie, the princess of Hell, pursues her seemingly impossible goal of rehabilitating demons, opening a hotel in the hope that its patrons can prove their soul"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "award.BEST ANIMATED SERIES · VOICE-OVER",
+   "ok": true,
+   "expected": "BEST ANIMATED SERIES · VOICE-OVER",
+   "actual": "BEST ANIMATED SERIES · VOICE-OVER"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "awardWinner.ASTRA TV AWARDS",
+   "ok": true,
+   "expected": "ASTRA TV AWARDS",
+   "actual": "ASTRA TV AWARDS"
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Hazbin Hotel",
+   "actual": "HAZBIN HOTEL DIRECTED BY Vivienne Medrano WRITTEN BY Vivienne Medrano STARRING Erika Henningsen, Stephanie Beatriz, Blake Roman YEAR 2024– GENRE Musical, Black "
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I was an Overlord once",
+   "actual": "HAZBIN HOTEL DIRECTED BY Vivienne Medrano WRITTEN BY Vivienne Medrano STARRING Erika Henningsen, Stephanie Beatriz, Blake Roman YEAR 2024– GENRE Musical, Black "
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Charlie, the princess of Hell, pursues her seemingly impossible goal of rehabilitating demons, opening a hotel in the hope that its patrons can prove their soul",
+   "actual": "HAZBIN HOTEL DIRECTED BY Vivienne Medrano WRITTEN BY Vivienne Medrano STARRING Erika Henningsen, Stephanie Beatriz, Blake Roman YEAR 2024– GENRE Musical, Black "
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Sympathizer",
+   "actual": "TheSympathizer"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "title",
+   "ok": true,
+   "expected": "The Sympathizer",
+   "actual": "The Sympathizer"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Park Chan-wook",
+   "actual": "Park Chan-wook"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Park Chan-wook, Don McKellar",
+   "actual": "Park Chan-wook, Don McKellar"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "starring",
+   "ok": true,
+   "expected": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr.",
+   "actual": "Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, Sandra Oh, Robert Downey Jr."
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "genre",
+   "ok": true,
+   "expected": "Black Comedy, Historical Drama, Spy Thriller",
+   "actual": "Black Comedy, Historical Drama, Spy Thriller"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Vietnamese",
+   "actual": "English, Vietnamese"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "episodes",
+   "ok": true,
+   "expected": "7",
+   "actual": "7"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Feeling is believing",
+   "actual": "Feeling is believing"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Based on Viet Thanh Nguyen's Pulitzer Prize-winning novel, an espionage thriller and cross-culture satire about a half-French, half-Vietnamese communist spy dur",
+   "actual": "Based on Viet Thanh Nguyen's Pulitzer Prize-winning novel, an espionage thriller and cross-culture satire about a half-French, half-Vietnamese communist spy dur"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "award.BEST SUPPORTING ACTOR",
+   "ok": true,
+   "expected": "BEST SUPPORTING ACTOR",
+   "actual": "BEST SUPPORTING ACTOR | GOLDEN BIRD PRIZE"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "awardWinner.SATELLITE AWARDS",
+   "ok": true,
+   "expected": "SATELLITE AWARDS",
+   "actual": "SATELLITE AWARDS | SEOUL DRAMA AWARDS"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "award.GOLDEN BIRD PRIZE",
+   "ok": true,
+   "expected": "GOLDEN BIRD PRIZE",
+   "actual": "BEST SUPPORTING ACTOR | GOLDEN BIRD PRIZE"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "awardWinner.SEOUL DRAMA AWARDS",
+   "ok": true,
+   "expected": "SEOUL DRAMA AWARDS",
+   "actual": "SATELLITE AWARDS | SEOUL DRAMA AWARDS"
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Sympathizer",
+   "actual": "THE SYMPATHIZER DIRECTED BY Park Chan-wook WRITTEN BY Park Chan-wook, Don McKellar STARRING Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, "
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Feeling is believing",
+   "actual": "THE SYMPATHIZER DIRECTED BY Park Chan-wook WRITTEN BY Park Chan-wook, Don McKellar STARRING Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, "
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Based on Viet Thanh Nguyen's Pulitzer Prize-winning novel, an espionage thriller and cross-culture satire about a half-French, half-Vietnamese communist spy dur",
+   "actual": "THE SYMPATHIZER DIRECTED BY Park Chan-wook WRITTEN BY Park Chan-wook, Don McKellar STARRING Hoa Xuande, Fred Nguyen Khan, Toan Le, Vy Le, Alan Trong, Ky Duyen, "
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Sunny",
+   "actual": "Sunny"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "title",
+   "ok": true,
+   "expected": "Sunny",
+   "actual": "Sunny"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "year",
+   "ok": true,
+   "expected": "2024",
+   "actual": "2024"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Katie Robbins, Lucy Tcherniak",
+   "actual": "Katie Robbins, Lucy Tcherniak"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Katie Robbins",
+   "actual": "Katie Robbins"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "starring",
+   "ok": true,
+   "expected": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura",
+   "actual": "Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "genre",
+   "ok": true,
+   "expected": "Black Comedy, Mystery Thriller, Science Fiction",
+   "actual": "Black Comedy, Mystery Thriller, Science Fiction"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Japanese",
+   "actual": "English, Japanese"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "episodes",
+   "ok": true,
+   "expected": "10",
+   "actual": "10"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I don't want a robot",
+   "actual": "I don't want a robot"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash. As consolation, she's given Sun",
+   "actual": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash. As consolation, she's given Sun"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Sunny",
+   "actual": "SUNNY DIRECTED BY Katie Robbins, Lucy Tcherniak WRITTEN BY Katie Robbins STARRING Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura Y"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I don't want a robot",
+   "actual": "SUNNY DIRECTED BY Katie Robbins, Lucy Tcherniak WRITTEN BY Katie Robbins STARRING Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura Y"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "The life of an American woman living in Kyoto, Japan, is upended when her husband and son disappear in a mysterious plane crash",
+   "actual": "SUNNY DIRECTED BY Katie Robbins, Lucy Tcherniak WRITTEN BY Katie Robbins STARRING Rashida Jones, Hidetoshi Nishijima, Joanna Sotomura, Judy Ongg, Jun Kunimura Y"
+  },
+  {
+   "route": "/production/sunny",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Beef",
+   "actual": "Beef"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "title",
+   "ok": true,
+   "expected": "The Curse",
+   "actual": "The Curse"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "year",
+   "ok": true,
+   "expected": "2023–2024",
+   "actual": "2023–2024"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Nathan Fielder, Benny Safdie",
+   "actual": "Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Nathan Fielder, Benny Safdie, Carrie Kemper",
+   "actual": "Nathan Fielder, Benny Safdie, Carrie Kemper"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "starring",
+   "ok": true,
+   "expected": "Emma Stone, Nathan Fielder, Benny Safdie",
+   "actual": "Emma Stone, Nathan Fielder, Benny Safdie"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "genre",
+   "ok": true,
+   "expected": "Black Comedy, Psychological Thriller, Satire",
+   "actual": "Black Comedy, Psychological Thriller, Satire"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "episodes",
+   "ok": true,
+   "expected": "10",
+   "actual": "10"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I curse you",
+   "actual": "I curse you"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Whitney and Asher Siegel, a newlywed couple, struggle to bring their vision for eco-conscious housing to the small community of Española, New Mexico — until an ",
+   "actual": "Whitney and Asher Siegel, a newlywed couple, struggle to bring their vision for eco-conscious housing to the small community of Española, New Mexico — until an "
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "award.BEST ACTRESS · COMEDY SERIES",
+   "ok": true,
+   "expected": "BEST ACTRESS · COMEDY SERIES",
+   "actual": "BEST ACTRESS · COMEDY SERIES"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "awardWinner.SATELLITE AWARDS",
+   "ok": true,
+   "expected": "SATELLITE AWARDS",
+   "actual": "SATELLITE AWARDS"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "The Curse",
+   "actual": "THE CURSE DIRECTED BY Nathan Fielder, Benny Safdie WRITTEN BY Nathan Fielder, Benny Safdie, Carrie Kemper STARRING Emma Stone, Nathan Fielder, Benny Safdie YEAR"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I curse you",
+   "actual": "THE CURSE DIRECTED BY Nathan Fielder, Benny Safdie WRITTEN BY Nathan Fielder, Benny Safdie, Carrie Kemper STARRING Emma Stone, Nathan Fielder, Benny Safdie YEAR"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Whitney and Asher Siegel, a newlywed couple, struggle to bring their vision for eco-conscious housing to the small community of Española, New Mexico — until an ",
+   "actual": "THE CURSE DIRECTED BY Nathan Fielder, Benny Safdie WRITTEN BY Nathan Fielder, Benny Safdie, Carrie Kemper STARRING Emma Stone, Nathan Fielder, Benny Safdie YEAR"
+  },
+  {
+   "route": "/production/the-curse",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Such Brave Girls",
+   "actual": "Such BraveGirls"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "title",
+   "ok": true,
+   "expected": "Such Brave Girls",
+   "actual": "Such Brave Girls"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Kat Sadler",
+   "actual": "Kat Sadler"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Kat Sadler",
+   "actual": "Kat Sadler"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "starring",
+   "ok": true,
+   "expected": "Kat Sadler, Lizzie Davidson, Louise Brealey",
+   "actual": "Kat Sadler, Lizzie Davidson, Louise Brealey"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "genre",
+   "ok": true,
+   "expected": "Sitcom, Comedy",
+   "actual": "Sitcom, Comedy"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "episodes",
+   "ok": true,
+   "expected": "12",
+   "actual": "12"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Trauma's all we've got",
+   "actual": "Trauma's all we've got"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Josie, her sister Billie and their mother Deb risk everything they have for a single scrap of love and adoration, still desperately trying to escape the reality",
+   "actual": "Josie, her sister Billie and their mother Deb risk everything they have for a single scrap of love and adoration, still desperately trying to escape the reality"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "award.BEST SCRIPTED COMEDY",
+   "ok": true,
+   "expected": "BEST SCRIPTED COMEDY",
+   "actual": "BEST SCRIPTED COMEDY | WRITER – COMEDY"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "awardWinner.BAFTA TV AWARDS",
+   "ok": true,
+   "expected": "BAFTA TV AWARDS",
+   "actual": "BAFTA TV AWARDS | ROYAL TELEVISION SOCIETY"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "award.WRITER – COMEDY",
+   "ok": true,
+   "expected": "WRITER – COMEDY",
+   "actual": "BEST SCRIPTED COMEDY | WRITER – COMEDY"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "awardWinner.ROYAL TELEVISION SOCIETY",
+   "ok": true,
+   "expected": "ROYAL TELEVISION SOCIETY",
+   "actual": "BAFTA TV AWARDS | ROYAL TELEVISION SOCIETY"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Such Brave Girls",
+   "actual": "SUCH BRAVE GIRLS DIRECTED BY Kat Sadler WRITTEN BY Kat Sadler STARRING Kat Sadler, Lizzie Davidson, Louise Brealey YEAR 2023– GENRE Sitcom, Comedy LANGUAGES Eng"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Trauma's all we've got",
+   "actual": "SUCH BRAVE GIRLS DIRECTED BY Kat Sadler WRITTEN BY Kat Sadler STARRING Kat Sadler, Lizzie Davidson, Louise Brealey YEAR 2023– GENRE Sitcom, Comedy LANGUAGES Eng"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Josie, her sister Billie and their mother Deb risk everything they have for a single scrap of love and adoration, still desperately trying to escape the reality",
+   "actual": "SUCH BRAVE GIRLS DIRECTED BY Kat Sadler WRITTEN BY Kat Sadler STARRING Kat Sadler, Lizzie Davidson, Louise Brealey YEAR 2023– GENRE Sitcom, Comedy LANGUAGES Eng"
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Irma Vep",
+   "actual": "IrmaVep"
+  },
+  {
+   "route": "/production/beef",
+   "field": "title",
+   "ok": true,
+   "expected": "Beef",
+   "actual": "Beef"
+  },
+  {
+   "route": "/production/beef",
+   "field": "year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/production/beef",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Lee Sung Jin",
+   "actual": "Lee Sung Jin"
+  },
+  {
+   "route": "/production/beef",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Lee Sung Jin",
+   "actual": "Lee Sung Jin"
+  },
+  {
+   "route": "/production/beef",
+   "field": "starring",
+   "ok": true,
+   "expected": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake",
+   "actual": "Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake"
+  },
+  {
+   "route": "/production/beef",
+   "field": "genre",
+   "ok": true,
+   "expected": "Black Comedy, Comedy Drama, Psychological Thriller",
+   "actual": "Black Comedy, Comedy Drama, Psychological Thriller"
+  },
+  {
+   "route": "/production/beef",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Korean",
+   "actual": "English, Korean"
+  },
+  {
+   "route": "/production/beef",
+   "field": "episodes",
+   "ok": true,
+   "expected": "18",
+   "actual": "18"
+  },
+  {
+   "route": "/production/beef",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I'm so sick of smiling",
+   "actual": "I'm so sick of smiling"
+  },
+  {
+   "route": "/production/beef",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A road rage incident between two strangers — Danny Cho, a failing contractor with a chip on his shoulder, and Amy Lau, a self-made entrepreneur with a picturesq",
+   "actual": "A road rage incident between two strangers — Danny Cho, a failing contractor with a chip on his shoulder, and Amy Lau, a self-made entrepreneur with a picturesq"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "ok": true,
+   "expected": "BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.PRIMETIME EMMY AWARDS",
+   "ok": true,
+   "expected": "PRIMETIME EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "ok": true,
+   "expected": "BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BEST ACTOR · BEST ACTRESS",
+   "ok": true,
+   "expected": "BEST ACTOR · BEST ACTRESS",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.SCREEN ACTORS GUILD AWARDS",
+   "ok": true,
+   "expected": "SCREEN ACTORS GUILD AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "ok": true,
+   "expected": "BEST LIMITED SERIES · ACTOR · ACTRESS",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.CRITICS CHOICE AWARDS",
+   "ok": true,
+   "expected": "CRITICS CHOICE AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BEST NEW SERIES · LEAD PERFORMANCE",
+   "ok": true,
+   "expected": "BEST NEW SERIES · LEAD PERFORMANCE",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.INDEPENDENT SPIRIT AWARDS",
+   "ok": true,
+   "expected": "INDEPENDENT SPIRIT AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "award.BREAKTHROUGH SERIES · PERFORMANCE",
+   "ok": true,
+   "expected": "BREAKTHROUGH SERIES · PERFORMANCE",
+   "actual": "BEST LIMITED SERIES · ACTOR · ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST ACTOR · BEST ACTRESS | BEST LIMITED SERIES · ACTOR · ACTRESS | BEST NEW SER"
+  },
+  {
+   "route": "/production/beef",
+   "field": "awardWinner.GOTHAM AWARDS",
+   "ok": true,
+   "expected": "GOTHAM AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | GOLDEN GLOBES | SCREEN ACTORS GUILD AWARDS | CRITICS CHOICE AWARDS | INDEPENDENT SPIRIT AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/beef",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Beef",
+   "actual": "BEEF DIRECTED BY Lee Sung Jin WRITTEN BY Lee Sung Jin STARRING Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake YEAR 2023– GENRE Black Comedy, Co"
+  },
+  {
+   "route": "/production/beef",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I'm so sick of smiling",
+   "actual": "BEEF DIRECTED BY Lee Sung Jin WRITTEN BY Lee Sung Jin STARRING Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake YEAR 2023– GENRE Black Comedy, Co"
+  },
+  {
+   "route": "/production/beef",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A road rage incident between two strangers — Danny Cho, a failing contractor with a chip on his shoulder, and Amy Lau, a self-made entrepreneur with a picturesq",
+   "actual": "BEEF DIRECTED BY Lee Sung Jin WRITTEN BY Lee Sung Jin STARRING Steven Yeun, Ali Wong, Joseph Lee, Young Mazino, Patti Yasutake YEAR 2023– GENRE Black Comedy, Co"
+  },
+  {
+   "route": "/production/beef",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "The Curse",
+   "actual": "TheCurse"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "title",
+   "ok": true,
+   "expected": "Irma Vep",
+   "actual": "Irma Vep"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "year",
+   "ok": true,
+   "expected": "2022",
+   "actual": "2022"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Olivier Assayas",
+   "actual": "Olivier Assayas"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Olivier Assayas",
+   "actual": "Olivier Assayas"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "starring",
+   "ok": true,
+   "expected": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael",
+   "actual": "Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy, Drama",
+   "actual": "Comedy, Drama"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, French",
+   "actual": "English, French"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "episodes",
+   "ok": true,
+   "expected": "8",
+   "actual": "8"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "There is no plan",
+   "actual": "There is no plan"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Mira, an American movie star disillusioned by her career and a recent breakup, comes to France to star as Irma Vep in a remake of the silent film classic Les Va",
+   "actual": "Mira, an American movie star disillusioned by her career and a recent breakup, comes to France to star as Irma Vep in a remake of the silent film classic Les Va"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Irma Vep",
+   "actual": "IRMA VEP DIRECTED BY Olivier Assayas WRITTEN BY Olivier Assayas STARRING Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael YEAR 2022 GENRE Com"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "There is no plan",
+   "actual": "IRMA VEP DIRECTED BY Olivier Assayas WRITTEN BY Olivier Assayas STARRING Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael YEAR 2022 GENRE Com"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Mira, an American movie star disillusioned by her career and a recent breakup, comes to France to star as Irma Vep in a remake of the silent film classic Les Va",
+   "actual": "IRMA VEP DIRECTED BY Olivier Assayas WRITTEN BY Olivier Assayas STARRING Alicia Vikander, Adria Arjona, Carrie Brownstein, Jerrod Carmichael YEAR 2022 GENRE Com"
+  },
+  {
+   "route": "/production/irma-vep",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Mo",
+   "actual": "Mo"
+  },
+  {
+   "route": "/production/mo",
+   "field": "title",
+   "ok": true,
+   "expected": "Mo",
+   "actual": "Mo"
+  },
+  {
+   "route": "/production/mo",
+   "field": "year",
+   "ok": true,
+   "expected": "2022–2025",
+   "actual": "2022–2025"
+  },
+  {
+   "route": "/production/mo",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Mohammed Amer, Ramy Youssef",
+   "actual": "Mohammed Amer, Ramy Youssef"
+  },
+  {
+   "route": "/production/mo",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Mohammed Amer, Ramy Youssef",
+   "actual": "Mohammed Amer, Ramy Youssef"
+  },
+  {
+   "route": "/production/mo",
+   "field": "starring",
+   "ok": true,
+   "expected": "Mohammed Amer, Teresa Ruiz, Omar Elba",
+   "actual": "Mohammed Amer, Teresa Ruiz, Omar Elba"
+  },
+  {
+   "route": "/production/mo",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy Drama",
+   "actual": "Comedy Drama"
+  },
+  {
+   "route": "/production/mo",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Arabic, Spanish",
+   "actual": "English, Arabic, Spanish"
+  },
+  {
+   "route": "/production/mo",
+   "field": "episodes",
+   "ok": true,
+   "expected": "16",
+   "actual": "16"
+  },
+  {
+   "route": "/production/mo",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "We carry on!",
+   "actual": "We carry on!"
+  },
+  {
+   "route": "/production/mo",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Mohammed \"Mo\" Najjar, a Palestinian refugee living in Houston, Texas, seeks asylum and US citizenship while supporting his family and straddling the cultures, l",
+   "actual": "Mohammed \"Mo\" Najjar, a Palestinian refugee living in Houston, Texas, seeks asylum and US citizenship while supporting his family and straddling the cultures, l"
+  },
+  {
+   "route": "/production/mo",
+   "field": "award.ENTERTAINMENT",
+   "ok": true,
+   "expected": "ENTERTAINMENT",
+   "actual": "ENTERTAINMENT | BREAKTHROUGH SERIES"
+  },
+  {
+   "route": "/production/mo",
+   "field": "awardWinner.PEABODY AWARDS",
+   "ok": true,
+   "expected": "PEABODY AWARDS",
+   "actual": "PEABODY AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/mo",
+   "field": "award.BREAKTHROUGH SERIES",
+   "ok": true,
+   "expected": "BREAKTHROUGH SERIES",
+   "actual": "ENTERTAINMENT | BREAKTHROUGH SERIES"
+  },
+  {
+   "route": "/production/mo",
+   "field": "awardWinner.GOTHAM AWARDS",
+   "ok": true,
+   "expected": "GOTHAM AWARDS",
+   "actual": "PEABODY AWARDS | GOTHAM AWARDS"
+  },
+  {
+   "route": "/production/mo",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Mo",
+   "actual": "MO DIRECTED BY Mohammed Amer, Ramy Youssef WRITTEN BY Mohammed Amer, Ramy Youssef STARRING Mohammed Amer, Teresa Ruiz, Omar Elba YEAR 2022–2025 GENRE Comedy Dra"
+  },
+  {
+   "route": "/production/mo",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "We carry on!",
+   "actual": "MO DIRECTED BY Mohammed Amer, Ramy Youssef WRITTEN BY Mohammed Amer, Ramy Youssef STARRING Mohammed Amer, Teresa Ruiz, Omar Elba YEAR 2022–2025 GENRE Comedy Dra"
+  },
+  {
+   "route": "/production/mo",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Mohammed \"Mo\" Najjar, a Palestinian refugee living in Houston, Texas, seeks asylum and US citizenship while supporting his family and straddling the cultures, l",
+   "actual": "MO DIRECTED BY Mohammed Amer, Ramy Youssef WRITTEN BY Mohammed Amer, Ramy Youssef STARRING Mohammed Amer, Teresa Ruiz, Omar Elba YEAR 2022–2025 GENRE Comedy Dra"
+  },
+  {
+   "route": "/production/mo",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Dreaming Whilst Black",
+   "actual": "DreamingWhilst Black"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "title",
+   "ok": true,
+   "expected": "Dreaming Whilst Black",
+   "actual": "Dreaming Whilst Black"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "year",
+   "ok": true,
+   "expected": "2023–",
+   "actual": "2023–"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas",
+   "actual": "Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Adjani Salmon, Ali Hughes",
+   "actual": "Adjani Salmon, Ali Hughes"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "starring",
+   "ok": true,
+   "expected": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa",
+   "actual": "Adjani Salmon, Dani Moseley, Rachel Adedeji, Babirye Bukilwa"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy",
+   "actual": "Comedy"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "episodes",
+   "ok": true,
+   "expected": "12",
+   "actual": "12"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I've been Googling Black Oscar films",
+   "actual": "I've been Googling Black Oscar films"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Kwabena, a Black Londoner stuck in a recruitment job, tries to break into filmmaking with his producer friend Amy while navigating the gig economy, workplace di",
+   "actual": "Kwabena, a Black Londoner stuck in a recruitment job, tries to break into filmmaking with his producer friend Amy while navigating the gig economy, workplace di"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "award.EMERGING TALENT",
+   "ok": true,
+   "expected": "EMERGING TALENT",
+   "actual": "EMERGING TALENT | BREAKTHROUGH AWARD | INTERNATIONAL PROGRAMME"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "awardWinner.BAFTA CRAFT AWARDS",
+   "ok": true,
+   "expected": "BAFTA CRAFT AWARDS",
+   "actual": "BAFTA CRAFT AWARDS | ROYAL TELEVISION SOCIETY | BROADCAST AWARDS"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "award.BREAKTHROUGH AWARD",
+   "ok": true,
+   "expected": "BREAKTHROUGH AWARD",
+   "actual": "EMERGING TALENT | BREAKTHROUGH AWARD | INTERNATIONAL PROGRAMME"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "awardWinner.ROYAL TELEVISION SOCIETY",
+   "ok": true,
+   "expected": "ROYAL TELEVISION SOCIETY",
+   "actual": "BAFTA CRAFT AWARDS | ROYAL TELEVISION SOCIETY | BROADCAST AWARDS"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "award.INTERNATIONAL PROGRAMME",
+   "ok": true,
+   "expected": "INTERNATIONAL PROGRAMME",
+   "actual": "EMERGING TALENT | BREAKTHROUGH AWARD | INTERNATIONAL PROGRAMME"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "awardWinner.BROADCAST AWARDS",
+   "ok": true,
+   "expected": "BROADCAST AWARDS",
+   "actual": "BAFTA CRAFT AWARDS | ROYAL TELEVISION SOCIETY | BROADCAST AWARDS"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Dreaming Whilst Black",
+   "actual": "DREAMING WHILST BLACK DIRECTED BY Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas WRITTEN BY Adjani Salmon, Ali Hughes STARRING Adjani Salmon, Da"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I've been Googling Black Oscar films",
+   "actual": "DREAMING WHILST BLACK DIRECTED BY Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas WRITTEN BY Adjani Salmon, Ali Hughes STARRING Adjani Salmon, Da"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Kwabena, a Black Londoner stuck in a recruitment job, tries to break into filmmaking with his producer friend Amy while navigating the gig economy, workplace di",
+   "actual": "DREAMING WHILST BLACK DIRECTED BY Adjani Salmon, Maximilian Evans, Natasha Jatania, Laura Seixas WRITTEN BY Adjani Salmon, Ali Hughes STARRING Adjani Salmon, Da"
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Euphoria",
+   "actual": "Euphoria"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "title",
+   "ok": true,
+   "expected": "Euphoria",
+   "actual": "Euphoria"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "year",
+   "ok": true,
+   "expected": "2019–2026",
+   "actual": "2019–2026"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Sam Levinson",
+   "actual": "Sam Levinson"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Sam Levinson",
+   "actual": "Sam Levinson"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "starring",
+   "ok": true,
+   "expected": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow",
+   "actual": "Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "genre",
+   "ok": true,
+   "expected": "Teen Drama, Psychological Drama",
+   "actual": "Teen Drama, Psychological Drama"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "episodes",
+   "ok": true,
+   "expected": "26",
+   "actual": "26"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "I have never, ever been happier!",
+   "actual": "I have never, ever been happier!"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "Euphoria follows a group of high school students as they navigate love and friendships in a world of drugs, sex, trauma, and social media.",
+   "actual": "Euphoria follows a group of high school students as they navigate love and friendships in a world of drugs, sex, trauma, and social media."
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "award.OUTSTANDING LEAD ACTRESS",
+   "ok": true,
+   "expected": "OUTSTANDING LEAD ACTRESS",
+   "actual": "OUTSTANDING LEAD ACTRESS | OUTSTANDING GUEST ACTOR | ORIGINAL MUSIC AND LYRICS | CINEMATOGRAPHY · PICTURE EDITING | MAKEUP · CHOREOGRAPHY | +1 more"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "awardWinner.PRIMETIME EMMY AWARDS",
+   "ok": true,
+   "expected": "PRIMETIME EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | PRIMETIME EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS |"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "award.OUTSTANDING GUEST ACTOR",
+   "ok": true,
+   "expected": "OUTSTANDING GUEST ACTOR",
+   "actual": "OUTSTANDING LEAD ACTRESS | OUTSTANDING GUEST ACTOR | ORIGINAL MUSIC AND LYRICS | CINEMATOGRAPHY · PICTURE EDITING | MAKEUP · CHOREOGRAPHY | +1 more"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "awardWinner.PRIMETIME EMMY AWARDS",
+   "ok": true,
+   "expected": "PRIMETIME EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | PRIMETIME EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS |"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "award.ORIGINAL MUSIC AND LYRICS",
+   "ok": true,
+   "expected": "ORIGINAL MUSIC AND LYRICS",
+   "actual": "OUTSTANDING LEAD ACTRESS | OUTSTANDING GUEST ACTOR | ORIGINAL MUSIC AND LYRICS | CINEMATOGRAPHY · PICTURE EDITING | MAKEUP · CHOREOGRAPHY | +1 more"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "awardWinner.CREATIVE ARTS EMMY AWARDS",
+   "ok": true,
+   "expected": "CREATIVE ARTS EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | PRIMETIME EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS |"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "award.CINEMATOGRAPHY · PICTURE EDITING",
+   "ok": true,
+   "expected": "CINEMATOGRAPHY · PICTURE EDITING",
+   "actual": "OUTSTANDING LEAD ACTRESS | OUTSTANDING GUEST ACTOR | ORIGINAL MUSIC AND LYRICS | CINEMATOGRAPHY · PICTURE EDITING | MAKEUP · CHOREOGRAPHY | +1 more"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "awardWinner.CREATIVE ARTS EMMY AWARDS",
+   "ok": true,
+   "expected": "CREATIVE ARTS EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | PRIMETIME EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS |"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "award.MAKEUP · CHOREOGRAPHY",
+   "ok": true,
+   "expected": "MAKEUP · CHOREOGRAPHY",
+   "actual": "OUTSTANDING LEAD ACTRESS | OUTSTANDING GUEST ACTOR | ORIGINAL MUSIC AND LYRICS | CINEMATOGRAPHY · PICTURE EDITING | MAKEUP · CHOREOGRAPHY | +1 more"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "awardWinner.CREATIVE ARTS EMMY AWARDS",
+   "ok": true,
+   "expected": "CREATIVE ARTS EMMY AWARDS",
+   "actual": "PRIMETIME EMMY AWARDS | PRIMETIME EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS | CREATIVE ARTS EMMY AWARDS |"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Euphoria",
+   "actual": "EUPHORIA DIRECTED BY Sam Levinson WRITTEN BY Sam Levinson STARRING Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow YEAR 2019–20"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "I have never, ever been happier!",
+   "actual": "EUPHORIA DIRECTED BY Sam Levinson WRITTEN BY Sam Levinson STARRING Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow YEAR 2019–20"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "Euphoria follows a group of high school students as they navigate love and friendships in a world of drugs, sex, trauma, and social media",
+   "actual": "EUPHORIA DIRECTED BY Sam Levinson WRITTEN BY Sam Levinson STARRING Zendaya, Hunter Schafer, Jacob Elordi, Sydney Sweeney, Alexa Demie, Maude Apatow YEAR 2019–20"
+  },
+  {
+   "route": "/production/euphoria",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Ramy",
+   "actual": "Ramy"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "title",
+   "ok": true,
+   "expected": "Ramy",
+   "actual": "Ramy"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "year",
+   "ok": true,
+   "expected": "2019–2022",
+   "actual": "2019–2022"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Ramy Youssef",
+   "actual": "Ramy Youssef"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Ramy Youssef",
+   "actual": "Ramy Youssef"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "starring",
+   "ok": true,
+   "expected": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass",
+   "actual": "Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "genre",
+   "ok": true,
+   "expected": "Comedy Drama",
+   "actual": "Comedy Drama"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "languages",
+   "ok": true,
+   "expected": "English, Arabic",
+   "actual": "English, Arabic"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "episodes",
+   "ok": true,
+   "expected": "30",
+   "actual": "30"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "God knows me",
+   "actual": "God knows me"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "First-generation Egyptian-American Ramy Hassan and his family navigate spirituality in their politically divided New Jersey neighborhood, caught between a relig",
+   "actual": "First-generation Egyptian-American Ramy Hassan and his family navigate spirituality in their politically divided New Jersey neighborhood, caught between a relig"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "award.BEST ACTOR · COMEDY SERIES",
+   "ok": true,
+   "expected": "BEST ACTOR · COMEDY SERIES",
+   "actual": "BEST ACTOR · COMEDY SERIES | ENTERTAINMENT | EPISODIC AUDIENCE AWARD"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "awardWinner.GOLDEN GLOBES",
+   "ok": true,
+   "expected": "GOLDEN GLOBES",
+   "actual": "GOLDEN GLOBES | PEABODY AWARDS | SXSW FILM FESTIVAL"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "award.ENTERTAINMENT",
+   "ok": true,
+   "expected": "ENTERTAINMENT",
+   "actual": "BEST ACTOR · COMEDY SERIES | ENTERTAINMENT | EPISODIC AUDIENCE AWARD"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "awardWinner.PEABODY AWARDS",
+   "ok": true,
+   "expected": "PEABODY AWARDS",
+   "actual": "GOLDEN GLOBES | PEABODY AWARDS | SXSW FILM FESTIVAL"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "award.EPISODIC AUDIENCE AWARD",
+   "ok": true,
+   "expected": "EPISODIC AUDIENCE AWARD",
+   "actual": "BEST ACTOR · COMEDY SERIES | ENTERTAINMENT | EPISODIC AUDIENCE AWARD"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "awardWinner.SXSW FILM FESTIVAL",
+   "ok": true,
+   "expected": "SXSW FILM FESTIVAL",
+   "actual": "GOLDEN GLOBES | PEABODY AWARDS | SXSW FILM FESTIVAL"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Ramy",
+   "actual": "RAMY DIRECTED BY Ramy Youssef WRITTEN BY Ramy Youssef STARRING Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass YEAR 2019–2022 GENRE Comedy Drama LANGUAGES E"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "God knows me",
+   "actual": "RAMY DIRECTED BY Ramy Youssef WRITTEN BY Ramy Youssef STARRING Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass YEAR 2019–2022 GENRE Comedy Drama LANGUAGES E"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "First-generation Egyptian-American Ramy Hassan and his family navigate spirituality in their politically divided New Jersey neighborhood, caught between a relig",
+   "actual": "RAMY DIRECTED BY Ramy Youssef WRITTEN BY Ramy Youssef STARRING Ramy Youssef, Amr Waked, Mohammed Amer, Hiam Abbass YEAR 2019–2022 GENRE Comedy Drama LANGUAGES E"
+  },
+  {
+   "route": "/production/ramy",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Random Acts of Flyness",
+   "actual": "Random Actsof Flyness"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "title",
+   "ok": true,
+   "expected": "Random Acts of Flyness",
+   "actual": "Random Acts of Flyness"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "year",
+   "ok": true,
+   "expected": "2018–2022",
+   "actual": "2018–2022"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "directedBy",
+   "ok": true,
+   "expected": "Terence Nance",
+   "actual": "Terence Nance"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "writtenBy",
+   "ok": true,
+   "expected": "Terence Nance",
+   "actual": "Terence Nance"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "starring",
+   "ok": true,
+   "expected": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield",
+   "actual": "Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "genre",
+   "ok": true,
+   "expected": "Surrealist, Anthology",
+   "actual": "Surrealist, Anthology"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "languages",
+   "ok": true,
+   "expected": "English",
+   "actual": "English"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "episodes",
+   "ok": true,
+   "expected": "12",
+   "actual": "12"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "trailerQuote",
+   "ok": true,
+   "expected": "Do you suffer from white thoughts?",
+   "actual": "Do you suffer from white thoughts?"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "synopsis",
+   "ok": true,
+   "expected": "A late-night stream-of-consciousness response to the contemporary American mediascape, built from interconnected vignettes blending verité documentary, musical ",
+   "actual": "A late-night stream-of-consciousness response to the contemporary American mediascape, built from interconnected vignettes blending verité documentary, musical "
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "award.ENTERTAINMENT",
+   "ok": true,
+   "expected": "ENTERTAINMENT",
+   "actual": "ENTERTAINMENT"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "awardWinner.PEABODY AWARDS",
+   "ok": true,
+   "expected": "PEABODY AWARDS",
+   "actual": "PEABODY AWARDS"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "rendered.title",
+   "ok": true,
+   "expected": "Random Acts of Flyness",
+   "actual": "RANDOM ACTS OF FLYNESS DIRECTED BY Terence Nance WRITTEN BY Terence Nance STARRING Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield YEAR 2018–2022 GE"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "rendered.trailerQuote",
+   "ok": true,
+   "expected": "Do you suffer from white thoughts?",
+   "actual": "RANDOM ACTS OF FLYNESS DIRECTED BY Terence Nance WRITTEN BY Terence Nance STARRING Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield YEAR 2018–2022 GE"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "rendered.synopsis",
+   "ok": true,
+   "expected": "A late-night stream-of-consciousness response to the contemporary American mediascape, built from interconnected vignettes blending verité documentary, musical ",
+   "actual": "RANDOM ACTS OF FLYNESS DIRECTED BY Terence Nance WRITTEN BY Terence Nance STARRING Terence Nance, Jon Hamm, Whoopi Goldberg, Lakeith Stanfield YEAR 2018–2022 GE"
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "field": "rendered.upNext",
+   "ok": true,
+   "expected": "Hazbin Hotel",
+   "actual": "HazbinHotel"
+  }
+ ],
+ "mismatches": []
+}

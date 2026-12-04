@@ -1,0 +1,4697 @@
+{
+ "generatedAt": "2026-12-02T20:29:09.732Z",
+ "summary": {
+  "grid": "26 routes × 11 viewports = 286 cells",
+  "screenshotAndGeometry": 110,
+  "screenshotOnly": 0,
+  "geometryOnly": 0,
+  "neither": 176,
+  "testAssertedCells": 46,
+  "interactionStateScreenshots": 14,
+  "contentRecords": 26,
+  "fullSweepViewports": [
+   "mobile-390x844",
+   "tablet-768x1024",
+   "desktop-1440x900"
+  ],
+  "sampleViewports": {
+   "mobile-320x720": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "mobile-430x932": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "tablet-650x900": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "tablet-820x1180": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "tablet-1024x768": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "desktop-1280x900": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "desktop-1600x900": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ],
+   "desktop-1920x1080": [
+    "/",
+    "/television",
+    "/production/tony",
+    "/production/hazbin-hotel"
+   ]
+  }
+ },
+ "viewports": [
+  "mobile-320x720",
+  "mobile-390x844",
+  "mobile-430x932",
+  "tablet-650x900",
+  "tablet-768x1024",
+  "tablet-820x1180",
+  "tablet-1024x768",
+  "desktop-1280x900",
+  "desktop-1440x900",
+  "desktop-1600x900",
+  "desktop-1920x1080"
+ ],
+ "routes": [
+  "/",
+  "/television",
+  "/production/tony",
+  "/production/hazbin-hotel",
+  "/production/backrooms",
+  "/production/the-invite",
+  "/production/marty-supreme",
+  "/production/the-smashing-machine",
+  "/production/the-brutalist",
+  "/production/the-zone-of-interest",
+  "/production/everything-everywhere-all-at-once",
+  "/production/uncut-gems",
+  "/production/hereditary",
+  "/production/lady-bird",
+  "/production/ex-machina",
+  "/production/the-sympathizer",
+  "/production/sunny",
+  "/production/beef",
+  "/production/the-curse",
+  "/production/such-brave-girls",
+  "/production/irma-vep",
+  "/production/mo",
+  "/production/dreaming-whilst-black",
+  "/production/euphoria",
+  "/production/ramy",
+  "/production/random-acts-of-flyness"
+ ],
+ "cells": [
+  {
+   "route": "/",
+   "viewport": "mobile-320x720",
+   "screenshot": "docs/parity-evidence/responsive/mobile-320x720__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-320x720.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport",
+    "responsive.spec › Index dropdown opens inside the viewport",
+    "visual.spec › approved baseline state(s)"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [
+    "nav-menu-closed-mobile"
+   ],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "mobile-430x932",
+   "screenshot": "docs/parity-evidence/responsive/mobile-430x932__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-430x932.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "tablet-650x900",
+   "screenshot": "docs/parity-evidence/responsive/tablet-650x900__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-650x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "tablet-820x1180",
+   "screenshot": "docs/parity-evidence/responsive/tablet-820x1180__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-820x1180.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport",
+    "responsive.spec › Index dropdown opens inside the viewport",
+    "visual.spec › approved baseline state(s)"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "tablet-1024x768",
+   "screenshot": "docs/parity-evidence/responsive/tablet-1024x768__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-1024x768.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "desktop-1280x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1280x900__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1280x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport",
+    "responsive.spec › Index dropdown opens inside the viewport",
+    "visual.spec › approved baseline state(s)",
+    "home.spec, accessibility.spec, reduced-motion.spec, navigation.spec"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [
+    "gallery-disc-flip-mid",
+    "gallery-arrow-select-second-film",
+    "nav-index-open",
+    "nav-index-select-jump",
+    "transition-detail-open-mid",
+    "transition-detail-open-done",
+    "gallery-disc-flip-settled"
+   ],
+   "missing": []
+  },
+  {
+   "route": "/",
+   "viewport": "desktop-1600x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1600x900__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1600x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/",
+   "viewport": "desktop-1920x1080",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1920x1080__home.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1920x1080.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › films gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/television",
+   "viewport": "mobile-320x720",
+   "screenshot": "docs/parity-evidence/responsive/mobile-320x720__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-320x720.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › television gallery fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/television",
+   "viewport": "mobile-430x932",
+   "screenshot": "docs/parity-evidence/responsive/mobile-430x932__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-430x932.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "tablet-650x900",
+   "screenshot": "docs/parity-evidence/responsive/tablet-650x900__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-650x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "tablet-820x1180",
+   "screenshot": "docs/parity-evidence/responsive/tablet-820x1180__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-820x1180.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › television gallery fits the viewport"
+   ],
+   "testResult": "pass — stabilised (one-off flake in the pre-fix full run 2026-12-02; readiness-wait fix verified by 15 repeat runs)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/television",
+   "viewport": "tablet-1024x768",
+   "screenshot": "docs/parity-evidence/responsive/tablet-1024x768__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-1024x768.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "desktop-1280x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1280x900__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1280x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "responsive.spec › television gallery fits the viewport",
+    "visual.spec › approved baseline state(s)",
+    "television.spec, accessibility.spec, navigation.spec"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/television",
+   "viewport": "desktop-1600x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1600x900__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1600x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/television",
+   "viewport": "desktop-1920x1080",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1920x1080__television.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1920x1080.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "mobile-320x720",
+   "screenshot": "docs/parity-evidence/responsive/mobile-320x720__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-320x720.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport",
+    "responsive.spec › trailer lightbox covers the viewport",
+    "visual.spec › approved baseline state(s)"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "mobile-430x932",
+   "screenshot": "docs/parity-evidence/responsive/mobile-430x932__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-430x932.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "tablet-650x900",
+   "screenshot": "docs/parity-evidence/responsive/tablet-650x900__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-650x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "tablet-820x1180",
+   "screenshot": "docs/parity-evidence/responsive/tablet-820x1180__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-820x1180.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport",
+    "responsive.spec › trailer lightbox covers the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "tablet-1024x768",
+   "screenshot": "docs/parity-evidence/responsive/tablet-1024x768__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-1024x768.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "desktop-1280x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1280x900__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1280x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport",
+    "responsive.spec › trailer lightbox covers the viewport",
+    "visual.spec › approved baseline state(s)",
+    "production-pages.spec › authoritative content + route smoke",
+    "trailer-lightbox.spec, trailer-controls.spec, accessibility.spec"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [
+    "production-trailer-poster-region",
+    "production-credits-metadata",
+    "production-up-next",
+    "trailer-lightbox-open-offline",
+    "trailer-lightbox-controls"
+   ],
+   "missing": []
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "desktop-1600x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1600x900__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1600x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/tony",
+   "viewport": "desktop-1920x1080",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1920x1080__production__tony.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1920x1080.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "responsive.spec › production page content fits the viewport"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "mobile-320x720",
+   "screenshot": "docs/parity-evidence/responsive/mobile-320x720__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-320x720.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "mobile-430x932",
+   "screenshot": "docs/parity-evidence/responsive/mobile-430x932__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-430x932.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "tablet-650x900",
+   "screenshot": "docs/parity-evidence/responsive/tablet-650x900__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-650x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "tablet-820x1180",
+   "screenshot": "docs/parity-evidence/responsive/tablet-820x1180__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-820x1180.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "tablet-1024x768",
+   "screenshot": "docs/parity-evidence/responsive/tablet-1024x768__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-1024x768.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "desktop-1280x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1280x900__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1280x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "desktop-1600x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1600x900__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1600x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hazbin-hotel",
+   "viewport": "desktop-1920x1080",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1920x1080__production__hazbin-hotel.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1920x1080.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__backrooms.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__backrooms.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__backrooms.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/backrooms",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-invite.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-invite.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-invite.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-invite",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__marty-supreme.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__marty-supreme.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__marty-supreme.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/marty-supreme",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-smashing-machine.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-smashing-machine.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-smashing-machine.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-smashing-machine",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-brutalist.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-brutalist.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-brutalist.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-brutalist",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-zone-of-interest.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-zone-of-interest.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-zone-of-interest.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-zone-of-interest",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__everything-everywhere-all-at-once.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__everything-everywhere-all-at-once.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__everything-everywhere-all-at-once.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/everything-everywhere-all-at-once",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__uncut-gems.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__uncut-gems.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__uncut-gems.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/uncut-gems",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__hereditary.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__hereditary.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__hereditary.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/hereditary",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__lady-bird.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__lady-bird.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__lady-bird.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/lady-bird",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__ex-machina.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__ex-machina.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__ex-machina.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 3
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ex-machina",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-sympathizer.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-sympathizer.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-sympathizer.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-sympathizer",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__sunny.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__sunny.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__sunny.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/sunny",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__beef.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__beef.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__beef.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/beef",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__the-curse.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__the-curse.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__the-curse.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/the-curse",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__such-brave-girls.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__such-brave-girls.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__such-brave-girls.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/such-brave-girls",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__irma-vep.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__irma-vep.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__irma-vep.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/irma-vep",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__mo.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__mo.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__mo.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/mo",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__dreaming-whilst-black.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__dreaming-whilst-black.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__dreaming-whilst-black.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/dreaming-whilst-black",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__euphoria.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__euphoria.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__euphoria.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/euphoria",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__ramy.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__ramy.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__ramy.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/ramy",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "mobile-320x720",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "mobile-390x844",
+   "screenshot": "docs/parity-evidence/responsive/mobile-390x844__production__random-acts-of-flyness.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/mobile-390x844.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "mobile-430x932",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "tablet-650x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "tablet-768x1024",
+   "screenshot": "docs/parity-evidence/responsive/tablet-768x1024__production__random-acts-of-flyness.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/tablet-768x1024.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "tablet-820x1180",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "tablet-1024x768",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "desktop-1280x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "desktop-1440x900",
+   "screenshot": "docs/parity-evidence/desktop/desktop-1440x900__production__random-acts-of-flyness.png",
+   "geometry": {
+    "file": "docs/parity-evidence/metrics/desktop-1440x900.json",
+    "status": 200,
+    "horizontalScroll": 0,
+    "escapees": 0,
+    "brokenImages": 0,
+    "clippedTextFlags": 2
+   },
+   "tests": [
+    "production-pages.spec › authoritative content + route smoke"
+   ],
+   "testResult": "pass (closure runs 2026-12-02)",
+   "interactionEvidence": [],
+   "missing": []
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "desktop-1600x900",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  },
+  {
+   "route": "/production/random-acts-of-flyness",
+   "viewport": "desktop-1920x1080",
+   "screenshot": null,
+   "geometry": null,
+   "tests": [],
+   "testResult": null,
+   "interactionEvidence": [],
+   "missing": [
+    "no screenshot",
+    "no geometry measurement",
+    "no route×viewport-specific test assertion"
+   ]
+  }
+ ]
+}
