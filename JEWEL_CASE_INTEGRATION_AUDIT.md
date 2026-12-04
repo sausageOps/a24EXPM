@@ -367,3 +367,49 @@ repository, its visual baselines, and the 24-record dataset are untouched. No PR
 
 **Status:** visual experiment complete and committed in `a24EXPM` only. Preview provided for
 appearance evaluation. **Awaiting the user's approval of the appearance before any further features.**
+
+---
+
+## Terminal spacing & visibility improvement (follow-up, approved)
+
+The first pass left the case partly off-frame on desktop and a sliver on tablet/mobile. The rail
+now gains **one extra terminal scroll slot** so the case can be brought fully into frame, Films-only.
+
+### What changed
+- **`src/runtime/jewelCase.ts`** — exposes `reach: 1` (extra terminal scroll slots). The case is
+  positioned a touch beyond the terminal slot (`TERMINAL_CLEARANCE = 0.13`) so it keeps a comfortable
+  gap from the final CD (which remains the active disc at full scale). It fades in only as the rail
+  nears its end (`VISIBILITY_WINDOW = 3.5`) and slides into frame. Proportions, transparent materials
+  and curved perspective are unchanged.
+- **`src/runtime/experienceCore.js`** — a single Films-only `__jewelReach` value (read from the
+  extension; `0` when no case, e.g. Television) is added to the **position/scroll** clamps only:
+  the per-frame rail clamp, drag, wheel, flick, `goTo` (`mr`) and the `End` key. The **index** clamps
+  (`yr`, `ur`, `fr`, nav-disabled, pool) stay at `m.length - 1`, so the active film, metadata, the
+  12-item nav count and the Index dropdown are unchanged. The rail rests cleanly at the integer slot
+  `count` (12) and snaps/parks there; the case is stationary at the final scroll position.
+- SHA pin + contract inventory regenerated. No new DOM/data tokens.
+
+### Why this preserves everything
+- The 12 discs' layout/spacing/animation are a function of the rail position and are **unchanged**;
+  they simply scroll normally as the user advances into the new terminal slot.
+- Television gets `__jewelReach = 0` → every clamp identical to before (verified: TV e2e green,
+  geometries/textures identical to baseline).
+- No production record: the active index stays `11` (Ex Machina) at the terminal; `data-active-film-index`
+  remains `11`, so the existing "End clamps at the last film" contract holds.
+- The case stays non-pickable (not in the raycast list) and decorative.
+
+### Verification (all green)
+- `typecheck`, `typecheck:tests`, `test:runtime`, `validate:content`, `test:content` (139),
+  `test:assets`, `test:render` (30), `build`, `test:unit` (60), `test:components` (163).
+- **`test:visual` — 9/9 baselines PASS UNCHANGED.**
+- **`home.spec` (11)** — ArrowRight / Home / End / Space / Enter, drag-scrub, disc-spin, neighbour
+  click, wheel: all pass. **`television.spec` + `reduced-motion.spec` (11)** — all pass.
+- Live Chromium QA at **1440×900, 820×1180, 390×844**: the **complete case is fully framed** with a
+  comfortable gap after the final CD and no clipping/overlap; it appears naturally on approach and is
+  stationary at the final scroll position.
+- **Barba Films→TV→Films ×3 round-trips:** geometries stable (11 films / 7 TV every visit), the case
+  texture freed on every leave; the only texture growth is the **pre-existing core cache** (Television
+  grows identically with no case present). No console/page errors.
+
+**Status:** spacing/visibility improvement committed in `a24EXPM` only. Preview updated for appearance
+evaluation. **Awaiting approval before any further features.**

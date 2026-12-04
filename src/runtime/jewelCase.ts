@@ -23,8 +23,19 @@ import { mergeGeometries } from 'three/examples/jsm/utils/BufferGeometryUtils.js
 const MM = 1 / 60;
 /** Case size relative to a disc radius. A real case is 142 mm wide vs a 120 mm disc. */
 const CASE_SCALE = 0.78;
-/** Extra push along the rail so the case clears the final CD. */
-const END_GAP = 1.08;
+/** Extra push along the rail so the case clears the final CD while approaching. */
+const END_GAP = 1.04;
+/**
+ * Extra scroll slots the Films rail gains so the case can be brought fully into
+ * frame. The core rests at the integer slot `count` (12); the case is positioned
+ * a touch beyond centre (TERMINAL_CLEARANCE) so it keeps a comfortable gap from
+ * the final CD, which remains the active disc at full scale.
+ */
+const REACH = 1;
+/** Small terminal offset (in rail slots) that frames the case just past centre. */
+const TERMINAL_CLEARANCE = 0.13;
+/** The case fades in only as the rail nears its end (distance in rail slots). */
+const VISIBILITY_WINDOW = 3.5;
 /** Cover artwork canvas resolution. */
 const COVER_SIZE = 1024;
 
@@ -65,6 +76,8 @@ export interface JewelCaseInstance {
     immediate: boolean
   ): number;
   dispose(): void;
+  /** Extra terminal scroll slots this extension adds to the rail (0 = none). */
+  reach: number;
 }
 
 declare global {
@@ -194,7 +207,6 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   const depthGap = num(settings.depthGap, 1);
   const discThickness = num(settings.discThickness, 0.01);
   const inactiveScale = num(settings.inactiveScale, 0.8);
-  const renderRadius = num(settings.renderRadius, 5);
   const followBase = num(settings.followBase, 11);
   const followFalloff = num(settings.followFalloff, 1.15);
   const followMin = num(settings.followMin, 6.5);
@@ -276,15 +288,20 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   ): number {
     if (disposed) return 0;
     try {
-      const offset = count - position;
-      const distance = Math.abs(offset);
-      const visible = distance <= renderRadius + 0.5;
+      const rawOffset = count - position;
+      const distance = Math.abs(rawOffset);
+      // The case only appears as the rail nears its end, then slides into frame.
+      const visible = distance <= VISIBILITY_WINDOW;
       group.visible = visible;
       if (!visible) {
         placed = false;
         return 0;
       }
 
+      // Position a touch beyond the terminal slot so the case keeps a comfortable
+      // gap from the final CD (which stays the active disc at full scale).
+      const offset = rawOffset + TERMINAL_CLEARANCE;
+      const adist = Math.abs(offset);
       const touch = touchQuery.matches;
       let x: number;
       let y: number;
@@ -292,19 +309,19 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       let rotY: number;
       let scale: number;
       if (touch) {
-        const o = Math.min(distance, 2.5);
+        const o = Math.min(adist, 2.5);
         x = offset * touchGap;
         y = -o * touchDropY;
         z = -o * touchDepth;
         rotY = clamp(-offset, 0, 1) * -2 * THREE.MathUtils.degToRad(galleryRotY);
-        scale = Math.max(touchInactiveScale, 1 - distance * (1 - touchInactiveScale));
+        scale = Math.max(touchInactiveScale, 1 - adist * (1 - touchInactiveScale));
       } else {
         const angle = offset * 0.35;
         x = Math.sin(angle) * hGap * 2.4;
         y = 0;
         z = depth * (1 - Math.cos(angle));
         rotY = -angle;
-        scale = Math.max(inactiveScale, 1 - distance * (1 - inactiveScale) * 0.6);
+        scale = Math.max(inactiveScale, 1 - adist * (1 - inactiveScale) * 0.6);
       }
       // Small visual clearance after the final CD.
       x *= END_GAP;
@@ -367,7 +384,7 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
     }
   }
 
-  return { update, dispose };
+  return { update, dispose, reach: REACH };
 }
 
 if (typeof window !== 'undefined') {
