@@ -9,6 +9,9 @@ import { RectAreaLightUniformsLib } from 'three/examples/jsm/lights/RectAreaLigh
 import { installLocalRouteResponder, installUnknownRouteFallback } from '../lib/localRouteResponder';
 import { resolveRoute, syncDocumentMetadata } from '../lib/router';
 import { startExperienceCore } from './experienceCore.js';
+// Registers window.siteJewelCaseExtension (Films-rail decorative jewel case).
+// Side-effect import so the extension is available before the core initialises.
+import './jewelCase';
 import { getRuntimeConfiguration } from './runtimeConfiguration';
 import { inspectRuntimeContract } from './runtimeDiagnostics';
 

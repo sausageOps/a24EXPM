@@ -1,6 +1,6 @@
 {
   "note": "Lexical index, not a list of required inputs. Excerpts include reads, writes and generated state.",
-  "sha256": "080f17ea6c7bcd548488c02e40203f5eb04dd8187cf38243ded310b28ff4b9eb",
+  "sha256": "6e0e845faee47dc0906c689871acd4d602bfee394540d9166c7ac8d805251094",
   "tokens": [
     {
       "token": "data-active-film-index",
@@ -45,6 +45,7 @@
         ".getAttribute(`data-disc-flight`)!==`true`}function de(){let t=e.closest(`[data-barba=\"container\"]`);if(!t)return!0;let n=getComputedStyle(t);return n.visibility!==`hidden`&&Number.pars",
         "/\\s+/g,` `).replace(/\\s*,\\s*$/,``).trim()}function Ue(e){let t=e.closest(`[data-barba-container], [data-barba='container']`)||document,n=[],r=t.querySelector(`.production__credits`);if(",
         "B=null,V=0,H=0,Ne=0,Fe=0,Ie=0,Re=0,Be=1/0,Ve=1/0,He=1/0,U=0,Ue=e.closest(`[data-barba=\"container\"]`);function We(){if(!Ue)return!0;let e=getComputedStyle(Ue);return e.visibility!==`hidd",
+        "artwork||``,namespace:e.closest('[data-barba=\"container\"]')?.getAttribute('data-barba-namespace')||``})||null}catch{__jewel=null}let Pi=new i.Vector3,Fi=new i.Vector3,Ii=new i.Vector3,L",
         "erychange`,e=>{ve(e.detail)});function ye(){let e=document.querySelector(`[data-barba=\"container\"]`)?.querySelector(`[data-disc-gallery]`)||document.querySelector(`[data-disc-gallery]`)",
         "le`),n=t?[]:Ue(e);if(!n.length){let n=(e.closest(`[data-barba-container], [data-barba='container']`)||document).querySelector(`h1`),r=t||U(n?.textContent)||U(document.title),i=document.",
         "let R=[`films`,`television`];function Oe(){return document.querySelector(`[data-barba=\"container\"]`)?.getAttribute(`data-barba-namespace`)||``}let ke=Oe();function Ae(){i.setAttribute(`",
@@ -54,6 +55,7 @@
         "ribute(`data-trailer-title`),n=t?[]:Ue(e);if(!n.length){let n=(e.closest(`[data-barba-container], [data-barba='container']`)||document).querySelector(`h1`),r=t||U(n?.textContent)||U(doc",
         "tion__cta`);n&&r&&r.parentElement!==n&&n.appendChild(r);let a=(t.closest(`[data-barba=\"container\"]`)||e).querySelector(`.description__synopsis`),o=i?Array.from(i.querySelectorAll(`:scop",
         "umentElement;if(window.sitePreloader)return;let t=document.querySelector(`[data-barba=\"container\"]`),n=t?.querySelector(`[data-disc-gallery]`)||null,r=window.siteState?.reducedMotion??w",
+        "w,count:m.length,coverArt:m[m.length-1]?.artwork||``,namespace:e.closest('[data-barba=\"container\"]')?.getAttribute('data-barba-namespace')||``})||null}catch{__jewel=null}let Pi=new i.Ve",
         "||e.shiftKey||e.altKey||e.button!==0)return;let a=document.querySelector(`[data-barba=\"container\"]`)?.querySelector(`[data-disc-gallery]`)||document.querySelector(`[data-disc-gallery]`)"
       ]
     },
@@ -68,6 +70,7 @@
       "token": "data-barba-namespace",
       "excerpts": [
         "){return document.querySelector(`[data-barba=\"container\"]`)?.getAttribute(`data-barba-namespace`)||``}let ke=Oe();function Ae(){i.setAttribute(`data-nav-index-owned`,`true`);let e=R.includes(ke);",
+        "artwork||``,namespace:e.closest('[data-barba=\"container\"]')?.getAttribute('data-barba-namespace')||``})||null}catch{__jewel=null}let Pi=new i.Vector3,Fi=new i.Vector3,Ii=new i.Vector3,Li=new i.Ve",
         "r!==e.pos%10&&ie(e,r,0,J.yearRoll)})}function me(e){let n=t?.getAttribute(`data-barba-namespace`)||``,r=t?.getAttribute(`data-gallery-caption`)||(/tele/i.test(n)?`Television`:`Films`),i=t=>t.repl"
       ]
     },
