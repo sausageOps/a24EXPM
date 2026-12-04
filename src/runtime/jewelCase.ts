@@ -1,17 +1,19 @@
 /**
- * A24 Films rail — ONE decorative jewel case at the end of the rail.
+ * A24 Films rail — ONE jewel case at the end of the rail, interactive like a CD.
  *
- * Visual experiment (approved). Independently implemented with Three.js primitives:
- * no Discography source, shaders, textures or artwork are copied. The case is a
- * non-pickable, non-production decoration that rides the existing gallery group,
- * so it inherits the A24 renderer, camera, lights, PMREM environment, fog and the
- * on-demand render loop. It contributes layout residual only while it is settling,
- * so the gallery still parks when idle.
+ * Visual + interaction experiment. Independently implemented with Three.js
+ * primitives: no Discography source, shaders, textures or artwork are copied.
+ * The case rides the existing gallery group, so it inherits the A24 renderer,
+ * camera, lights, PMREM environment, fog and the on-demand render loop.
  *
- * Integration contract (see the minimal hook in experienceCore.js):
+ * Interaction is delegated from the gallery's own pointer/raycast/keyboard
+ * pipeline (see the minimal hooks in experienceCore.js), so the case shares the
+ * discs' sensitivity, smoothing and motion constants while keeping its own
+ * identity: it is never in the disc pick list, never selects a film and never
+ * triggers Barba navigation.
+ *
  *   window.siteJewelCaseExtension.create({ scene, gallery, camera, renderer,
- *                                          settings, count, coverArt, namespace })
- *     -> { update(dt, position, flight, preload, immediate): number, dispose(): void } | null
+ *       settings, count, coverArt, title, year, namespace })
  *
  * Only the Films rail (namespace "films") gets a case. Television returns null.
  * All resources are owned here and disposed in the gallery's Barba cleanup.
@@ -25,12 +27,7 @@ const MM = 1 / 60;
 const CASE_SCALE = 0.78;
 /** Extra push along the rail so the case clears the final CD while approaching. */
 const END_GAP = 1.04;
-/**
- * Extra scroll slots the Films rail gains so the case can be brought fully into
- * frame. The core rests at the integer slot `count` (12); the case is positioned
- * a touch beyond centre (TERMINAL_CLEARANCE) so it keeps a comfortable gap from
- * the final CD, which remains the active disc at full scale.
- */
+/** Extra terminal scroll slots the Films rail gains (approved framing). */
 const REACH = 1;
 /** Small terminal offset (in rail slots) that frames the case just past centre. */
 const TERMINAL_CLEARANCE = 0.13;
@@ -38,6 +35,17 @@ const TERMINAL_CLEARANCE = 0.13;
 const VISIBILITY_WINDOW = 3.5;
 /** Cover artwork canvas resolution. */
 const COVER_SIZE = 1024;
+/** Case outer dimensions in millimetres (a standard 142 x 125 x 10.4 mm case). */
+const CASE_W = 142;
+const CASE_H = 125;
+const CASE_D = 10.4;
+/** Pitch is limited so the case can be inspected without flipping upside down. */
+const PITCH_LIMIT = THREE.MathUtils.degToRad(75);
+/** Ceiling for release inertia (rad/s) so a fast flick stays controlled. */
+const SPIN_SPEED_MAX = 14;
+/** Keyboard nudge impulse (rad/s) — glides with the same damping as a release. */
+const KEY_IMPULSE = 2.6;
+const TAU = Math.PI * 2;
 
 interface RailSettings {
   hGap?: number;
@@ -54,6 +62,18 @@ interface RailSettings {
   touchDepth?: number;
   touchInactiveScale?: number;
   galleryRotY?: number;
+  hoverTiltStrength?: number;
+  dragSensitivity?: number;
+  dragVelocitySmoothing?: number;
+  pushDamping?: number;
+  pushReturn?: number;
+  pressDepth?: number;
+  pressTilt?: number;
+  wipePush?: number;
+  wipePushMax?: number;
+  wipeSpin?: number;
+  wipeSpinMax?: number;
+  wipeMinSpeed?: number;
 }
 
 export interface JewelCaseCreateOptions {
@@ -64,7 +84,23 @@ export interface JewelCaseCreateOptions {
   settings: RailSettings;
   count: number;
   coverArt: string;
+  title?: string;
+  year?: string;
   namespace: string;
+}
+
+/** Pointer state handed over by the gallery each frame. */
+export interface JewelCasePointer {
+  /** The gallery ray hit the case (and no disc). */
+  hit: boolean;
+  /** The case owns the current drag. */
+  grab: boolean;
+  /** Pointer position in canvas NDC, exactly as the discs use it. */
+  nx: number;
+  ny: number;
+  /** Pointer velocity in px/frame, exactly as the discs use it. */
+  vx: number;
+  vy: number;
 }
 
 export interface JewelCaseInstance {
@@ -73,11 +109,24 @@ export interface JewelCaseInstance {
     position: number,
     flight: { others: number; active: number; inbound: boolean },
     preload: { active: boolean; rise: number },
-    immediate: boolean
+    immediate: boolean,
+    pointer?: JewelCasePointer
   ): number;
   dispose(): void;
   /** Extra terminal scroll slots this extension adds to the rail (0 = none). */
   reach: number;
+  /** Raycast the case with the gallery's own raycaster. Records the hit point. */
+  hitTest(raycaster: THREE.Raycaster): boolean;
+  /** Claim a press that landed on the case. */
+  pointerDown(): boolean;
+  /** A drag on the case has begun. */
+  dragStart(): void;
+  /** Drag delta in CSS pixels and the elapsed milliseconds. */
+  drag(dx: number, dy: number, dtMs: number): void;
+  /** Pointer released — keep the momentum, never snap back. */
+  release(): void;
+  /** Keyboard rotation. Returns true when the case consumed the key. */
+  key(event: KeyboardEvent): boolean;
 }
 
 declare global {
@@ -149,6 +198,16 @@ function makeTrayMaterial() {
   });
 }
 
+/** Printed paper insert stock. */
+function makePaperMaterial(map: THREE.Texture) {
+  return new THREE.MeshStandardMaterial({
+    map,
+    roughness: 0.62,
+    metalness: 0,
+    envMapIntensity: 0.5,
+  });
+}
+
 /** Clear base: back plate, four walls and two hinge knuckles on the left. */
 function makeBaseGeometry() {
   const back = -5.2;
@@ -182,17 +241,56 @@ function makeTrayGeometry() {
   ]);
 }
 
-/** Draw the cover image into a square canvas (cover-fit, no hole punch). */
-function drawCover(ctx: CanvasRenderingContext2D, image: HTMLImageElement) {
-  const size = COVER_SIZE;
-  ctx.fillStyle = '#0c0c0e';
-  ctx.fillRect(0, 0, size, size);
-  const width = image.naturalWidth || size;
-  const height = image.naturalHeight || size;
-  const ratio = Math.max(size / width, size / height);
-  const w = width * ratio;
-  const h = height * ratio;
-  ctx.drawImage(image, (size - w) / 2, (size - h) / 2, w, h);
+/** Draw an image cover-fit into a rectangle. */
+function drawCoverFit(
+  ctx: CanvasRenderingContext2D,
+  image: HTMLImageElement,
+  x: number,
+  y: number,
+  w: number,
+  h: number
+) {
+  const iw = image.naturalWidth || w;
+  const ih = image.naturalHeight || h;
+  const ratio = Math.max(w / iw, h / ih);
+  const dw = iw * ratio;
+  const dh = ih * ratio;
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(x, y, w, h);
+  ctx.clip();
+  ctx.drawImage(image, x + (w - dw) / 2, y + (h - dh) / 2, dw, dh);
+  ctx.restore();
+}
+
+/**
+ * Blit the existing A24 title wordmark (black on transparency) as light ink.
+ * Uses the asset's own alpha via `source-in`; no new artwork is authored.
+ */
+function drawWordmark(
+  ctx: CanvasRenderingContext2D,
+  image: HTMLImageElement,
+  cx: number,
+  cy: number,
+  maxW: number,
+  maxH: number,
+  ink = '#f3f1ec'
+) {
+  const iw = image.naturalWidth || maxW;
+  const ih = image.naturalHeight || maxH;
+  const ratio = Math.min(maxW / iw, maxH / ih);
+  const w = Math.max(1, Math.round(iw * ratio));
+  const h = Math.max(1, Math.round(ih * ratio));
+  const scratch = document.createElement('canvas');
+  scratch.width = w;
+  scratch.height = h;
+  const sctx = scratch.getContext('2d');
+  if (!sctx) return;
+  sctx.drawImage(image, 0, 0, w, h);
+  sctx.globalCompositeOperation = 'source-in';
+  sctx.fillStyle = ink;
+  sctx.fillRect(0, 0, w, h);
+  ctx.drawImage(scratch, Math.round(cx - w / 2), Math.round(cy - h / 2));
 }
 
 function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
@@ -200,6 +298,7 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   if (options.namespace !== 'films' || !options.count) return null;
 
   const { gallery, renderer, settings, count, coverArt } = options;
+  const year = (options.year || '').trim();
   const num = (value: number | undefined, fallback: number) =>
     Number.isFinite(value) ? (value as number) : fallback;
 
@@ -218,6 +317,23 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   const galleryRotY = num(settings.galleryRotY, -30);
   const depth = Math.max(discThickness * 3, 0.12, depthGap) * 2.4;
 
+  // Interaction constants are read from the gallery's own configuration, so the
+  // case matches the discs' sensitivity, smoothing and motion intensity exactly.
+  const hoverTiltStrength = num(settings.hoverTiltStrength, 0.21);
+  const dragSensitivity = num(settings.dragSensitivity, 0.95);
+  const dragVelocitySmoothing = num(settings.dragVelocitySmoothing, 0.32);
+  const pushDamping = num(settings.pushDamping, 4.5);
+  const pushReturn = num(settings.pushReturn, 3.4);
+  const pressDepth = num(settings.pressDepth, 0.55);
+  const pressTilt = num(settings.pressTilt, 1.5);
+  const wipePush = num(settings.wipePush, 0.012);
+  const wipePushMax = num(settings.wipePushMax, 0.5);
+  const wipeSpin = num(settings.wipeSpin, 0.009);
+  const wipeSpinMax = num(settings.wipeSpinMax, 0.4);
+  const wipeMinSpeed = num(settings.wipeMinSpeed, 9);
+  /** Same per-pixel rotation factor the discs use when dragged. */
+  const dragFactor = dragSensitivity * 0.0045;
+
   const touchQuery = window.matchMedia('(max-width: 991px)');
   const reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -228,78 +344,310 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   const lidGeometry = makeLidGeometry();
   const trayGeometry = makeTrayGeometry();
   const coverGeometry = new THREE.PlaneGeometry(130 * MM, 118 * MM);
+  const rearGeometry = new THREE.PlaneGeometry(130 * MM, 118 * MM);
+  const spineGeometry = new THREE.PlaneGeometry(9.4 * MM, 118 * MM);
+  const pickGeometry = new THREE.BoxGeometry(CASE_W * MM, CASE_H * MM, CASE_D * MM);
 
   const plastic = makePlastic();
   const trayMaterial = makeTrayMaterial();
+  const pickMaterial = new THREE.MeshBasicMaterial();
 
-  const coverCanvas = document.createElement('canvas');
-  coverCanvas.width = coverCanvas.height = COVER_SIZE;
-  const coverCtx = coverCanvas.getContext('2d');
-  if (coverCtx) {
-    coverCtx.fillStyle = '#0c0c0e';
-    coverCtx.fillRect(0, 0, COVER_SIZE, COVER_SIZE);
-  }
-  const coverTexture = new THREE.CanvasTexture(coverCanvas);
-  coverTexture.colorSpace = THREE.SRGBColorSpace;
-  coverTexture.anisotropy = renderer.capabilities.getMaxAnisotropy();
-  const coverMaterial = new THREE.MeshStandardMaterial({
-    map: coverTexture,
-    roughness: 0.5,
-    metalness: 0,
-    envMapIntensity: 0.6,
-  });
+  const anisotropy = renderer.capabilities.getMaxAnisotropy();
+  const makeCanvasTexture = (w: number, h: number, fill: string) => {
+    const canvas = document.createElement('canvas');
+    canvas.width = w;
+    canvas.height = h;
+    const ctx = canvas.getContext('2d');
+    if (ctx) {
+      ctx.fillStyle = fill;
+      ctx.fillRect(0, 0, w, h);
+    }
+    const texture = new THREE.CanvasTexture(canvas);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    texture.anisotropy = anisotropy;
+    return { canvas, ctx, texture };
+  };
+
+  const front = makeCanvasTexture(COVER_SIZE, COVER_SIZE, '#0c0c0e');
+  const rear = makeCanvasTexture(COVER_SIZE, 928, '#0e0e11');
+  const spine = makeCanvasTexture(128, 1536, '#0e0e11');
+
+  const coverMaterial = makePaperMaterial(front.texture);
+  coverMaterial.roughness = 0.5;
+  coverMaterial.envMapIntensity = 0.6;
+  const rearMaterial = makePaperMaterial(rear.texture);
+  const spineMaterial = makePaperMaterial(spine.texture);
 
   const baseMesh = new THREE.Mesh(baseGeometry, plastic);
   const lidMesh = new THREE.Mesh(lidGeometry, plastic);
   const trayMesh = new THREE.Mesh(trayGeometry, trayMaterial);
   const coverMesh = new THREE.Mesh(coverGeometry, coverMaterial);
   coverMesh.position.z = 3.0 * MM;
+  // Rear insert sits behind the tray, read through the clear back plate.
+  const rearMesh = new THREE.Mesh(rearGeometry, rearMaterial);
+  rearMesh.position.z = -4.18 * MM;
+  rearMesh.rotation.y = Math.PI;
+  // Spine label on the hinge edge, facing out of the left side.
+  const spineMesh = new THREE.Mesh(spineGeometry, spineMaterial);
+  spineMesh.position.set(-70.06 * MM, 0, -0.2 * MM);
+  spineMesh.rotation.y = -Math.PI / 2;
+
+  // Invisible volume proxy: one cheap box for the gallery's raycaster. It is
+  // never added to the disc pick list, so the case can never select a film.
+  const pickMesh = new THREE.Mesh(pickGeometry, pickMaterial);
+  pickMesh.visible = false;
+
+  /** User rotation lives on its own node, exactly like a disc's `spin` group. */
+  const spin = new THREE.Group();
+  spin.add(trayMesh, coverMesh, rearMesh, spineMesh, baseMesh, lidMesh, pickMesh);
 
   const group = new THREE.Group();
-  group.add(trayMesh, coverMesh, baseMesh, lidMesh);
+  group.add(spin);
   group.visible = false;
   gallery.add(group);
-  const meshes = [trayMesh, coverMesh, baseMesh, lidMesh];
+  const meshes = [trayMesh, coverMesh, rearMesh, spineMesh, baseMesh, lidMesh];
 
-  // Load the existing A24 cover artwork asynchronously; the browser cache already
-  // holds it from the rail. Guard against disposal while in flight.
-  let image: HTMLImageElement | null = null;
-  if (coverArt) {
-    image = new Image();
+  // ---------------------------------------------------------------- artwork
+  // Existing A24 assets only. Each film ships disc/trailer/vector.webp; the
+  // wordmark and a trailer still are reused for a restrained rear insert.
+  const images: HTMLImageElement[] = [];
+  let discImage: HTMLImageElement | null = null;
+  let stillImage: HTMLImageElement | null = null;
+  let markImage: HTMLImageElement | null = null;
+
+  const sibling = (name: string) =>
+    coverArt ? coverArt.replace(/[^/]*$/, name) : '';
+
+  const load = (url: string, done: (image: HTMLImageElement) => void) => {
+    if (!url) return;
+    const image = new Image();
     image.crossOrigin = 'anonymous';
     image.decoding = 'async';
     image.onload = () => {
-      if (disposed || !coverCtx || !image) return;
-      drawCover(coverCtx, image);
-      coverTexture.needsUpdate = true;
+      if (disposed) return;
+      done(image);
     };
     image.onerror = () => {
-      /* keep the placeholder */
+      /* keep the placeholder — the case still reads as a physical object */
     };
-    image.src = coverArt;
-  }
+    images.push(image);
+    image.src = url;
+  };
+
+  const paintFront = () => {
+    if (!front.ctx || !discImage) return;
+    drawCoverFit(front.ctx, discImage, 0, 0, COVER_SIZE, COVER_SIZE);
+    front.texture.needsUpdate = true;
+  };
+
+  const paintRear = () => {
+    const ctx = rear.ctx;
+    if (!ctx) return;
+    const w = rear.canvas.width;
+    const h = rear.canvas.height;
+    ctx.fillStyle = '#0e0e11';
+    ctx.fillRect(0, 0, w, h);
+    // Printed border rule.
+    ctx.strokeStyle = 'rgba(243,241,236,0.16)';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(w * 0.055, h * 0.05, w * 0.89, h * 0.9);
+    if (markImage) drawWordmark(ctx, markImage, w / 2, h * 0.155, w * 0.74, h * 0.1);
+    if (stillImage) {
+      drawCoverFit(ctx, stillImage, w * 0.12, h * 0.245, w * 0.76, h * 0.46);
+      ctx.strokeStyle = 'rgba(243,241,236,0.2)';
+      ctx.lineWidth = 2;
+      ctx.strokeRect(w * 0.12, h * 0.245, w * 0.76, h * 0.46);
+    }
+    ctx.fillStyle = 'rgba(243,241,236,0.72)';
+    ctx.font = `500 ${Math.round(h * 0.032)}px ui-sans-serif, system-ui, sans-serif`;
+    ctx.textBaseline = 'middle';
+    ctx.textAlign = 'left';
+    if (year) ctx.fillText(year, w * 0.12, h * 0.8);
+    ctx.textAlign = 'right';
+    ctx.fillText('A24', w * 0.88, h * 0.8);
+    ctx.textAlign = 'left';
+    ctx.strokeStyle = 'rgba(243,241,236,0.14)';
+    ctx.beginPath();
+    ctx.moveTo(w * 0.12, h * 0.755);
+    ctx.lineTo(w * 0.88, h * 0.755);
+    ctx.stroke();
+    rear.texture.needsUpdate = true;
+  };
+
+  const paintSpine = () => {
+    const ctx = spine.ctx;
+    if (!ctx) return;
+    const w = spine.canvas.width;
+    const h = spine.canvas.height;
+    ctx.fillStyle = '#0e0e11';
+    ctx.fillRect(0, 0, w, h);
+    if (markImage) {
+      ctx.save();
+      ctx.translate(w / 2, h * 0.46);
+      ctx.rotate(Math.PI / 2);
+      drawWordmark(ctx, markImage, 0, 0, h * 0.74, w * 0.56);
+      ctx.restore();
+    }
+    if (year) {
+      ctx.save();
+      ctx.translate(w / 2, h * 0.925);
+      ctx.rotate(Math.PI / 2);
+      ctx.fillStyle = 'rgba(243,241,236,0.7)';
+      ctx.font = `500 ${Math.round(w * 0.3)}px ui-sans-serif, system-ui, sans-serif`;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(year, 0, 0);
+      ctx.restore();
+    }
+    spine.texture.needsUpdate = true;
+  };
+
+  load(coverArt, (image) => {
+    discImage = image;
+    paintFront();
+  });
+  load(sibling('trailer.webp'), (image) => {
+    stillImage = image;
+    paintRear();
+  });
+  load(sibling('vector.webp'), (image) => {
+    markImage = image;
+    paintRear();
+    paintSpine();
+  });
+  paintRear();
+  paintSpine();
+
+  // ------------------------------------------------------- rail + interaction
+  let railX = 0;
+  let railY = 0;
+  let railZ = 0;
+  let railYaw = 0;
+  let railScale = CASE_SCALE;
+  let hover = 0;
+  let wasHit = false;
+  let grabbing = false;
+  let homing = false;
+  let spinX = 0;
+  let spinY = 0;
+  let spinVX = 0;
+  let spinVY = 0;
+  let hitX = 0;
+  let hitY = 0;
+  let pushZ = 0;
+  let pushVZ = 0;
+  let pushRotX = 0;
+  let pushRotY = 0;
+  let pushRotVX = 0;
+  let pushRotVY = 0;
+
+  const hitTest = (raycaster: THREE.Raycaster) => {
+    if (disposed || !group.visible) return false;
+    group.updateWorldMatrix(true, true);
+    const hits = raycaster.intersectObject(pickMesh, false);
+    if (!hits.length) return false;
+    const local = pickMesh.worldToLocal(hits[0].point.clone());
+    hitX = clamp(local.x / ((CASE_W * MM) / 2), -1, 1);
+    hitY = clamp(local.y / ((CASE_H * MM) / 2), -1, 1);
+    return true;
+  };
+
+  const pointerDown = () => {
+    if (disposed || !group.visible) return false;
+    // Grabbing arrests any glide, exactly like grabbing a spinning disc.
+    spinVX = 0;
+    spinVY = 0;
+    homing = false;
+    return true;
+  };
+
+  const dragStart = () => {
+    if (disposed) return;
+    grabbing = true;
+    homing = false;
+    if (reducedQuery.matches) return;
+    // Press feedback: the same depth + tilt impulse the discs receive.
+    pushVZ -= pressDepth;
+    pushRotVY += hitX * pressTilt;
+    pushRotVX -= hitY * pressTilt;
+  };
+
+  const drag = (dx: number, dy: number, dtMs: number) => {
+    if (disposed || !grabbing) return;
+    const beforeX = spinX;
+    const beforeY = spinY;
+    // Yaw is unbounded so the case can be turned right around to its back.
+    spinY += dx * dragFactor;
+    spinX = clamp(spinX + dy * dragFactor, -PITCH_LIMIT, PITCH_LIMIT);
+    const seconds = Math.max(8, dtMs) / 1000;
+    const vy = clamp((spinY - beforeY) / seconds, -SPIN_SPEED_MAX, SPIN_SPEED_MAX);
+    const vx = clamp((spinX - beforeX) / seconds, -SPIN_SPEED_MAX, SPIN_SPEED_MAX);
+    spinVY += (vy - spinVY) * dragVelocitySmoothing;
+    spinVX += (vx - spinVX) * dragVelocitySmoothing;
+  };
+
+  const release = () => {
+    if (disposed) return;
+    grabbing = false;
+    if (reducedQuery.matches) {
+      spinVX = 0;
+      spinVY = 0;
+    }
+    // Momentum is kept: the update loop glides it down with exponential damping.
+  };
+
+  const key = (event: KeyboardEvent) => {
+    if (disposed || !group.visible || event.altKey || event.metaKey || event.ctrlKey) return false;
+    const k = event.key;
+    if (event.shiftKey && (k === 'ArrowLeft' || k === 'ArrowRight')) {
+      homing = false;
+      spinVY += k === 'ArrowRight' ? KEY_IMPULSE : -KEY_IMPULSE;
+      spinVY = clamp(spinVY, -SPIN_SPEED_MAX, SPIN_SPEED_MAX);
+      return true;
+    }
+    if (!event.shiftKey && (k === 'ArrowUp' || k === 'ArrowDown')) {
+      homing = false;
+      spinVX += k === 'ArrowDown' ? KEY_IMPULSE : -KEY_IMPULSE;
+      spinVX = clamp(spinVX, -SPIN_SPEED_MAX, SPIN_SPEED_MAX);
+      return true;
+    }
+    if (k === 'Backspace') {
+      homing = true;
+      spinVX = 0;
+      spinVY = 0;
+      return true;
+    }
+    return false;
+  };
 
   function update(
     dt: number,
     position: number,
     flight: { others: number; active: number; inbound: boolean },
     _preload: { active: boolean; rise: number },
-    immediate: boolean
+    immediate: boolean,
+    pointer?: JewelCasePointer
   ): number {
     if (disposed) return 0;
     try {
       const rawOffset = count - position;
       const distance = Math.abs(rawOffset);
-      // The case only appears as the rail nears its end, then slides into frame.
       const visible = distance <= VISIBILITY_WINDOW;
       group.visible = visible;
       if (!visible) {
         placed = false;
+        // Nothing off-rail may keep the render loop awake.
+        hover = 0;
+        wasHit = false;
+        grabbing = false;
+        homing = false;
+        spinVX = 0;
+        spinVY = 0;
+        pushZ = pushVZ = pushRotX = pushRotY = pushRotVX = pushRotVY = 0;
         return 0;
       }
 
-      // Position a touch beyond the terminal slot so the case keeps a comfortable
-      // gap from the final CD (which stays the active disc at full scale).
+      const reduced = reducedQuery.matches;
       const offset = rawOffset + TERMINAL_CLEARANCE;
       const adist = Math.abs(offset);
       const touch = touchQuery.matches;
@@ -323,39 +671,116 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
         rotY = -angle;
         scale = Math.max(inactiveScale, 1 - adist * (1 - inactiveScale) * 0.6);
       }
-      // Small visual clearance after the final CD.
       x *= END_GAP;
-      // The case is a non-active "other": recede with the flight envelope.
       scale *= clamp(flight.others, 0, 1);
       const targetScale = scale * CASE_SCALE;
 
-      const snap = immediate || reducedQuery.matches || !placed;
-      const k = clamp(followBase - distance * followFalloff, followMin, followTight);
-      const amount = snap ? 1 : Math.min(1, dt * k);
+      const snap = immediate || reduced || !placed;
+      const follow = clamp(followBase - distance * followFalloff, followMin, followTight);
+      const amount = snap ? 1 : Math.min(1, dt * follow);
 
-      const p = group.position;
-      const r = group.rotation;
-      const s = group.scale.x || targetScale;
-      const residual =
-        Math.abs(x - p.x) + Math.abs(y - p.y) + Math.abs(z - p.z) +
-        Math.abs(targetScale - s) + Math.abs(rotY - r.y);
+      // Rail state is tracked separately so hover tilt and press push are pure
+      // offsets and can never feed back into the approved rail positioning.
+      const railResidual =
+        Math.abs(x - railX) + Math.abs(y - railY) + Math.abs(z - railZ) +
+        Math.abs(targetScale - railScale) + Math.abs(rotY - railYaw);
 
-      if (snap || residual < 1e-4) {
-        p.set(x, y, z);
-        r.set(0, rotY, 0);
-        group.scale.setScalar(targetScale);
+      if (snap || railResidual < 1e-4) {
+        railX = x;
+        railY = y;
+        railZ = z;
+        railYaw = rotY;
+        railScale = targetScale;
         placed = true;
       } else {
-        p.x += (x - p.x) * amount;
-        p.y += (y - p.y) * amount;
-        p.z += (z - p.z) * amount;
-        r.y += (rotY - r.y) * amount;
-        group.scale.setScalar(s + (targetScale - s) * amount);
+        railX += (x - railX) * amount;
+        railY += (y - railY) * amount;
+        railZ += (z - railZ) * amount;
+        railYaw += (rotY - railYaw) * amount;
+        railScale += (targetScale - railScale) * amount;
       }
 
-      const order = Math.round(500 + z * 10 - count * 0.01);
+      // ---- hover: identical tilt law and smoothing to the discs ----
+      const isGrab = pointer?.grab === true || grabbing;
+      const isHit = pointer?.hit === true && !isGrab;
+      const px = num(pointer?.nx, 0);
+      const py = num(pointer?.ny, 0);
+      if (isHit && !wasHit && !reduced) {
+        // Fast pointer entry nudges the case, like the discs' wipe impulse.
+        const vx = num(pointer?.vx, 0);
+        const vy = num(pointer?.vy, 0);
+        if (Math.hypot(vx, vy) >= wipeMinSpeed) {
+          pushVZ -= clamp(vy * wipePush, -wipePushMax, wipePushMax);
+          pushRotVY += clamp(vx * wipeSpin, -wipeSpinMax, wipeSpinMax);
+          pushRotVX -= clamp(vy * wipeSpin, -wipeSpinMax, wipeSpinMax);
+        }
+      }
+      wasHit = isHit;
+      const hoverTarget = isHit ? 1 : 0;
+      const hoverDelta = hoverTarget - hover;
+      hover += hoverDelta * (reduced ? 1 : Math.min(1, dt * 10));
+
+      // ---- spin: free yaw, limited pitch, inertial release ----
+      if (homing) {
+        const targetY = Math.round(spinY / TAU) * TAU;
+        const k = reduced ? 1 : Math.min(1, dt * 4);
+        spinY += (targetY - spinY) * k;
+        spinX += (0 - spinX) * k;
+        if (Math.abs(targetY - spinY) < 1e-3 && Math.abs(spinX) < 1e-3) {
+          spinY = targetY;
+          spinX = 0;
+          homing = false;
+        }
+      } else if (!isGrab) {
+        if (reduced) {
+          spinVX = 0;
+          spinVY = 0;
+        } else {
+          spinY += spinVY * dt;
+          spinX = clamp(spinX + spinVX * dt, -PITCH_LIMIT, PITCH_LIMIT);
+          const damp = Math.exp(-pushDamping * dt);
+          spinVY *= damp;
+          spinVX *= damp;
+          if (Math.abs(spinVY) < 1e-3) spinVY = 0;
+          if (Math.abs(spinVX) < 1e-3) spinVX = 0;
+        }
+      }
+
+      // ---- press / wipe spring: same damping and return as the discs ----
+      let pushSum =
+        Math.abs(pushZ) + Math.abs(pushVZ) +
+        Math.abs(pushRotX) + Math.abs(pushRotY) +
+        Math.abs(pushRotVX) + Math.abs(pushRotVY);
+      if (pushSum > 8e-4 && !reduced) {
+        const damp = Math.exp(-pushDamping * dt);
+        const back = Math.min(1, dt * pushReturn);
+        pushZ += pushVZ * dt;
+        pushVZ *= damp;
+        pushRotX += pushRotVX * dt;
+        pushRotVX *= damp;
+        pushRotY += pushRotVY * dt;
+        pushRotVY *= damp;
+        pushZ -= pushZ * back;
+        pushRotX -= pushRotX * back;
+        pushRotY -= pushRotY * back;
+      } else if (pushSum > 0) {
+        pushZ = pushVZ = pushRotX = pushRotY = pushRotVX = pushRotVY = 0;
+        pushSum = 0;
+      }
+
+      group.position.set(railX, railY, railZ + pushZ);
+      group.rotation.set(hover * hoverTiltStrength * py, railYaw + hover * hoverTiltStrength * px, 0);
+      group.scale.setScalar(railScale);
+      spin.rotation.x = spinX + pushRotX;
+      spin.rotation.y = spinY + pushRotY;
+
+      const order = Math.round(500 + railZ * 10 - count * 0.01);
       for (const mesh of meshes) mesh.renderOrder = order;
-      return snap ? 0 : residual;
+
+      const motion =
+        pushSum + Math.abs(spinVX) + Math.abs(spinVY) +
+        Math.abs(hoverTarget - hover) + (homing ? 1 : 0);
+      return (snap ? 0 : railResidual) + motion;
     } catch {
       return 0;
     }
@@ -365,26 +790,35 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
     if (disposed) return;
     disposed = true;
     try {
-      if (image) {
+      for (const image of images) {
         image.onload = null;
         image.onerror = null;
-        image = null;
       }
+      images.length = 0;
+      discImage = stillImage = markImage = null;
       gallery.remove(group);
       baseGeometry.dispose();
       lidGeometry.dispose();
       trayGeometry.dispose();
       coverGeometry.dispose();
+      rearGeometry.dispose();
+      spineGeometry.dispose();
+      pickGeometry.dispose();
       plastic.dispose();
       trayMaterial.dispose();
       coverMaterial.dispose();
-      coverTexture.dispose();
+      rearMaterial.dispose();
+      spineMaterial.dispose();
+      pickMaterial.dispose();
+      front.texture.dispose();
+      rear.texture.dispose();
+      spine.texture.dispose();
     } catch {
       /* cleanup must never throw into the gallery's Barba teardown */
     }
   }
 
-  return { update, dispose, reach: REACH };
+  return { update, dispose, reach: REACH, hitTest, pointerDown, dragStart, drag, release, key };
 }
 
 if (typeof window !== 'undefined') {

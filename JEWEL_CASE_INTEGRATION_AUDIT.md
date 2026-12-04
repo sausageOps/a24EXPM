@@ -413,3 +413,78 @@ now gains **one extra terminal scroll slot** so the case can be brought fully in
 
 **Status:** spacing/visibility improvement committed in `a24EXPM` only. Preview updated for appearance
 evaluation. **Awaiting approval before any further features.**
+
+---
+
+## Full CD-rail interaction (follow-up, approved)
+
+The approved position, scale and spacing are unchanged. The case is now a physical object in the
+rail: it hovers, can be picked up and rotated right around, and glides to a stop on release.
+
+### Behavioural reference — the discs' own constants
+Rather than inventing motion, the case reads the gallery's live configuration and reuses the exact
+values the CDs use: `hoverTiltStrength .21`, `dragSensitivity .95` (per-pixel factor `.95 × .0045`),
+`dragVelocitySmoothing .32`, `pushDamping 4.5`, `pushReturn 3.4`, `pressDepth .55`, `pressTilt 1.5`,
+and the wipe constants. Hover uses the discs' law verbatim — `rotX = hover × strength × ndcY`,
+`rotY = railYaw + hover × strength × ndcX`, with `hover` eased at `min(1, dt × 10)`.
+
+### Interaction identity without a production record
+The case is **never** added to the disc pick list `jn`. The gallery's raycaster tests discs first;
+only on a miss does it ask the case (`hitTest`), which raycasts one invisible volume proxy box.
+A press on the case sets a private `__jewelPress` claim, so:
+- dragging rotates the case instead of scrubbing the rail;
+- release never runs the disc reset, flick or `goTo` paths;
+- `Tr()` still returns `-1`, so the click handler cannot select a film or start Barba;
+- the release also sets the discs' click-suppression window, so a drag ending over a disc is inert.
+Touch follows the discs' rule exactly: a horizontal-dominant drag start releases the claim and
+scrubs the rail; once claimed, all movement rotates the case. Pointer capture, `pointercancel`
+and window blur are handled by the gallery's existing pipeline.
+
+### Rotation model
+User rotation lives on its own `spin` node under the rail-transformed group, mirroring a disc's
+`group`/`spin` split. Rail state is tracked separately so hover tilt and press push are pure offsets
+and cannot feed back into the approved framing.
+- **Yaw is unbounded** — the case can be turned right around to its back and back again.
+- **Pitch is limited to ±75°** so it can be inspected without flipping upside down.
+- **Release keeps momentum**: velocity is low-passed with the discs' smoothing, then integrated with
+  `exp(-pushDamping × dt)` — a glide, never a snap back.
+- Press feedback and fast-hover nudges use the discs' damped return spring.
+
+### Backside, spine and coherence
+Asset audit: every film ships exactly `disc.webp`, `trailer.webp`, `vector.webp` — there is **no**
+rear-cover asset. `vector.webp` is the film's title wordmark (1270×167, alpha). So a restrained rear
+insert is composed from existing assets only: the wordmark blitted as light ink via its own alpha,
+one trailer still, the existing release year, and the A24 studio mark — no barcode, no invented
+production information, no external assets. A matching spine label carries the wordmark and year.
+The rear insert sits behind the tray and is read through the clear back plate; the spine label faces
+out of the hinge edge. Front, spine, clear lid, tray and back read as one physical case.
+
+### Keyboard accessibility
+Additive only — the gallery's `role`, `aria-label`, `aria-roledescription` and `aria-keyshortcuts`
+are untouched. When the case is in view and the gallery is engaged:
+`Shift+←/→` yaw, `↑/↓` pitch, `Backspace` glides back to the nearest front orientation. The hook wakes
+the on-demand loop, so a keypress works even from a parked state.
+
+### Verification (all green)
+- `typecheck`, `typecheck:tests`, `test:runtime`, `validate:content`, `test:content` (139),
+  `test:render` (30), `build`, `test:unit` (60), `test:components` (163). **No new DOM/data tokens.**
+- **`test:visual` — 9/9 baselines PASS UNCHANGED.**
+- **`home.spec` + `television.spec` + `reduced-motion.spec` — 22/22 pass**, including disc drag-spin,
+  neighbour click, active-disc open, wheel scrub, ArrowRight/Home/End/Space/Enter and the TV roster.
+- Live Chromium QA at **1440×900, 820×1180, 390×844**, reading the case's real rotation from the scene:
+  - Hover tilt responds immediately and matches the disc law; rest framing unchanged (rail yaw −2.61°).
+  - A 760 px drag produced **185.2°** of yaw — exactly the discs' per-pixel sensitivity — showing the
+    rear insert; dragging back returned it to the front.
+  - Release **glided ~28° with decaying per-frame increments** (exponential damping), never snapping.
+  - Touch drag rotated the case on both mobile (66.6° → 71.3° glide) and tablet; a swipe elsewhere
+    still scrubbed the rail.
+  - Keyboard yaw advanced 120.7° → 202.6°; `Backspace` homed to 360° (≡ front).
+  - Throughout every case interaction the URL stayed `/` and the active index stayed `11` — no
+    accidental selection or navigation. Normal CD navigation worked afterwards (11 → 10 → 11).
+  - **Barba Films→TV→Films ×3:** case node count 2 → **0** on Television and back to 2; geometries
+    stable at **13 films / 7 TV** every visit; shader programs stable at 19/13. Texture growth is the
+    pre-existing core cache (Television grows identically with zero case nodes).
+  - **Idle parking:** after touch interaction settled, the mobile gallery reached `running = false` —
+    the case adds no continuous idle rendering. No console or page errors in any run.
+
+**Status:** interaction work committed in `a24EXPM` only. Preview updated for hands-on evaluation.
