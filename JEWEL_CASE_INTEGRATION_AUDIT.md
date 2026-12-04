@@ -488,3 +488,104 @@ the on-demand loop, so a keypress works even from a parked state.
     the case adds no continuous idle rendering. No console or page errors in any run.
 
 **Status:** interaction work committed in `a24EXPM` only. Preview updated for hands-on evaluation.
+
+---
+
+## Matching the existing CD interaction system (Task 7, approved)
+
+Three gaps were reported against the CDs: no scroll-wave, the case was not selectable as its own
+rail object, and orientation appeared to ease back toward the front after release. Each was traced
+to a specific state transition in `experienceCore.js` rather than patched with new motion.
+
+### 1. Scroll-wave — the rail's own flow law, not a new oscillation
+
+The discs' wave lives in `br(e, t = false)` and is driven by one shared, already-smoothed rail
+velocity `Ce`:
+
+```
+r    = !y && !dt                                   // off under reduced motion / disc flight
+lean = r ? clamp(sign(Ce) * sqrt(|Ce|) * flowLean, ±flowLeanMax) : 0
+dip  = r ? min(flowDipMax, |Ce| * flowDip) : 0
+bank = -lean * flowBank
+follow = Ie ? followTight : clamp(followBase - |offset| * followFalloff, followMin, followTight)
+```
+
+`Ce` itself is smoothed by the rail (`|e| > |Ce| ? 14 : 6` attack/decay, snapped to 0 below `.01`),
+which is why the wave settles on its own when scrolling stops. The case now receives that exact
+state — `{ flow: Ce, flowOn: !y && !dt, railDrag: Ie }` — through the existing sixth argument of
+`__jewel.update()`, and applies the identical formula with the discs' **non-active** multipliers
+(lean ×1.12, dip ×1, bank ×1). Constants are read from the gallery's live settings
+(`flowLean .055`, `flowLeanMax .3`, `flowBank .32`, `flowDip .014`, `flowDipMax .09`), never hardcoded
+copies. Lean joins the existing curved-rail yaw, dip joins the rail's Y, bank is the rail's Z roll.
+
+All three are **pure rail offsets** accumulated in `railX/railY/railYaw/railBank`, so they can never
+feed back into user rotation (`spinX/spinY`) — rail positioning, scroll-wave and user rotation stay
+independent. `railBank` is part of the residual that keeps the on-demand loop alive, so the wave
+decays to exactly zero before the gallery parks. No new oscillator, timer or idle animation.
+
+### 2. Selection — a special rail object, with the discs' press/click split
+
+Reading the pointer pipeline corrected two assumptions:
+
+- Discs are only grabbable near the active slot (`Le = n` requires `|n − L| < .6`). The case has **no
+  such gate**: `__jewelHit` is independent of the active index, so it stays interactive at its
+  terminal slot even though the rail's active *film* is 11.
+- The press impulse `Dr` (`pressDepth`, `pressTilt`) is applied on **click**, never on drag start.
+  It had been wired into `dragStart`, which injected a decaying rotation offset into every drag —
+  the residual "easing back" that was reported. It now lives in `tap()` only.
+
+`tap()` selects the case (`data-jewel-case="selected"` on the gallery mount), focuses the mount, and
+returns `true` so the rail travels to the case's terminal slot via the existing `mr()` — the same
+call a neighbour disc click makes, including its `Ce` kick. It never calls a production route.
+Selection clears itself when the rail moves away (`distance > .5`) and on disposal, exactly as a
+disc's active state follows the rail.
+
+The click-suppression window was also corrected: the discs set `Re = now + 140` **only when a drag
+actually started** (`Ie`), because `Ie` is set in `Hr` after `dragStartDistance` is exceeded — not on
+pointerdown. The jewel branch had set it unconditionally, which swallowed every tap. It is now
+`n && (Re = …)`, so a tap reaches the click handler and a drag still cannot fire a stray click.
+
+### 3. Rotation persistence — no homing rule was added
+
+Instrumented sampling showed yaw was already retained (90°/180°/360° held stable across driven
+frames, and a second drag continued from the retained angle). The only post-release motion was the
+misplaced press impulse. With it moved to `tap()`, release now produces **momentum only**: the
+discs' exponential glide (`exp(-pushDamping · dt)`), decaying to a stop at the chosen orientation.
+`homing` remains reachable solely through the explicit `Backspace` key. Notably the discs *do* tween
+back to front on drag release (`jr` → `resetDuration`); the case deliberately does not, per the
+requirement to preserve the chosen orientation.
+
+### Verification (all green)
+
+- `typecheck`, `typecheck:tests`, `test:runtime` (27 routes / 24 records), `validate:content`,
+  `test:content` (139), `test:render` (30), `test:unit` (60), `test:components` (163), `build`.
+  **No new DOM/data tokens.**
+- **`test:visual` — 9/9 baselines PASS UNCHANGED** (appearance, geometry, spacing preserved).
+- **`home.spec` + `television.spec` + `reduced-motion.spec` — 22/22 pass.**
+- Live Chromium QA at **1440×900, 820×1180, 390×844**, sampling the rail's `flowVelocity` and every
+  visible disc on the *same frame* as the case:
+  - **Wave:** slow and fast wheel scrub both produce lean/dip/bank; peak case bank 3.36–4.99° against
+    disc peaks 4.98–5.28°, and dip reaches exactly `flowDipMax` (0.09). The case's smaller peak is the
+    discs' own `followFalloff` — it is the furthest item from the active slot. After scrolling stops,
+    bank → **0**, `Ce` → **0**, `running` → **false** at all three viewports.
+  - **Selection:** hover tilt returns exactly to the rest angle on leave; tap selects with the URL
+    staying `/` at every viewport; a non-active neighbour disc still travels the rail (6 → 7) and the
+    active disc still opens its production page.
+  - **Persistence:** 90° → 90.44°, 180° → 294.06°, 360° → 680.73° held stable; second drag continued
+    to 111.79° / 317.22° / 701.63°. Rail yaw stayed constant throughout, proving independence.
+  - **Reduced motion:** `Ce` and case bank both remain **0** through wheel scrub; tap still selects.
+  - **Barba Films→TV→Films ×3:** case nodes 2 → **0** → 2; geometries stable 13/7, programs 19/13;
+    selection flag cleared on every return. Texture growth is the pre-existing core cache.
+  - **Parking:** after interaction, every `busy` flag returns false and `running` is false.
+  - No console or page errors in any run.
+
+### Known limitation
+
+The approved end-of-rail placement (`END_GAP 1.04`) puts the case off-viewport as soon as the rail
+scrolls to an integer slot below its terminal slot (at 1440×900: slot 12 → x 790 px, slot 11 → x
+1477 px). The rail's settle spring snaps to integers, so the case is interactable at its terminal
+slot — where it is a non-active rail object — and during the scroll while it is still on-screen.
+This is the same visibility rule the discs follow; changing it would mean redesigning the approved
+spacing, which was explicitly out of scope.
+
+**Status:** Task 7 committed in `a24EXPM` only, on the same experimental branch. Preview updated.

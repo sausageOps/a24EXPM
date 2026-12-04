@@ -74,6 +74,11 @@ interface RailSettings {
   wipeSpin?: number;
   wipeSpinMax?: number;
   wipeMinSpeed?: number;
+  flowLean?: number;
+  flowLeanMax?: number;
+  flowBank?: number;
+  flowDip?: number;
+  flowDipMax?: number;
 }
 
 export interface JewelCaseCreateOptions {
@@ -87,9 +92,11 @@ export interface JewelCaseCreateOptions {
   title?: string;
   year?: string;
   namespace: string;
+  /** The gallery mount element, used only for focus + selection identity. */
+  mount?: HTMLElement;
 }
 
-/** Pointer state handed over by the gallery each frame. */
+/** Live gallery state handed over by the rail each frame. */
 export interface JewelCasePointer {
   /** The gallery ray hit the case (and no disc). */
   hit: boolean;
@@ -101,6 +108,12 @@ export interface JewelCasePointer {
   /** Pointer velocity in px/frame, exactly as the discs use it. */
   vx: number;
   vy: number;
+  /** The rail's own smoothed scroll velocity (`Ce`) — drives the scroll wave. */
+  flow: number;
+  /** False while reduced-motion or a disc flight suppresses the wave. */
+  flowOn: boolean;
+  /** The rail is dragging, so the discs use their tight follow rate. */
+  railDrag: boolean;
 }
 
 export interface JewelCaseInstance {
@@ -125,6 +138,11 @@ export interface JewelCaseInstance {
   drag(dx: number, dy: number, dtMs: number): void;
   /** Pointer released — keep the momentum, never snap back. */
   release(): void;
+  /**
+   * Click/tap on the case: select it as its own rail object and give it the
+   * discs' press feedback. Returns true when the rail should travel to the case.
+   */
+  tap(): boolean;
   /** Keyboard rotation. Returns true when the case consumed the key. */
   key(event: KeyboardEvent): boolean;
 }
@@ -331,8 +349,15 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   const wipeSpin = num(settings.wipeSpin, 0.009);
   const wipeSpinMax = num(settings.wipeSpinMax, 0.4);
   const wipeMinSpeed = num(settings.wipeMinSpeed, 9);
+  // Scroll-wave constants: the discs' own flow lean / dip / bank.
+  const flowLean = num(settings.flowLean, 0.055);
+  const flowLeanMax = num(settings.flowLeanMax, 0.3);
+  const flowBank = num(settings.flowBank, 0.32);
+  const flowDip = num(settings.flowDip, 0.014);
+  const flowDipMax = num(settings.flowDipMax, 0.09);
   /** Same per-pixel rotation factor the discs use when dragged. */
   const dragFactor = dragSensitivity * 0.0045;
+  const mount = options.mount;
 
   const touchQuery = window.matchMedia('(max-width: 991px)');
   const reducedQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -523,7 +548,9 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
   let railY = 0;
   let railZ = 0;
   let railYaw = 0;
+  let railBank = 0;
   let railScale = CASE_SCALE;
+  let selected = false;
   let hover = 0;
   let wasHit = false;
   let grabbing = false;
@@ -561,15 +588,44 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
     return true;
   };
 
+  const setSelected = (value: boolean) => {
+    if (selected === value) return;
+    selected = value;
+    if (!mount) return;
+    if (value) mount.setAttribute('data-jewel-case', 'selected');
+    else mount.removeAttribute('data-jewel-case');
+  };
+
   const dragStart = () => {
     if (disposed) return;
     grabbing = true;
     homing = false;
-    if (reducedQuery.matches) return;
-    // Press feedback: the same depth + tilt impulse the discs receive.
-    pushVZ -= pressDepth;
-    pushRotVY += hitX * pressTilt;
-    pushRotVX -= hitY * pressTilt;
+    setSelected(true);
+    // No press impulse here: the discs apply `Dr` on click, never on drag.
+    // Injecting one into a drag left a decaying rotation offset that read as
+    // the case "easing back" after release.
+  };
+
+  /**
+   * Click/tap: the discs' `Dr` press feedback, then selection. A disc click
+   * either travels the rail (neighbour) or opens the film (active). The case has
+   * no production record, so it travels the rail and keeps focus instead.
+   */
+  const tap = () => {
+    if (disposed || !group.visible) return false;
+    setSelected(true);
+    if (!reducedQuery.matches) {
+      pushVZ -= pressDepth;
+      pushRotVY += hitX * pressTilt;
+      pushRotVX -= hitY * pressTilt;
+    }
+    try {
+      mount?.focus({ preventScroll: true });
+    } catch {
+      /* focus is a convenience, never a requirement */
+    }
+    // Ask the rail to bring the case to its terminal slot when it is off-centre.
+    return true;
   };
 
   const drag = (dx: number, dy: number, dtMs: number) => {
@@ -636,13 +692,17 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       group.visible = visible;
       if (!visible) {
         placed = false;
-        // Nothing off-rail may keep the render loop awake.
+        // Nothing off-rail may keep the render loop awake. User rotation is
+        // deliberately NOT cleared: the chosen orientation is retained.
+        setSelected(false);
         hover = 0;
         wasHit = false;
         grabbing = false;
         homing = false;
         spinVX = 0;
         spinVY = 0;
+        railBank = 0;
+        group.rotation.z = 0;
         pushZ = pushVZ = pushRotX = pushRotY = pushRotVX = pushRotVY = 0;
         return 0;
       }
@@ -651,6 +711,18 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       const offset = rawOffset + TERMINAL_CLEARANCE;
       const adist = Math.abs(offset);
       const touch = touchQuery.matches;
+
+      // ---- scroll wave: the discs' own flow lean / dip / bank, driven by the
+      // rail's shared smoothed velocity `Ce`. The case is a non-active item, so
+      // it takes the discs' "other" multipliers (lean x1.12, dip x1, bank x1).
+      const flow = num(pointer?.flow, 0);
+      const flowOn = pointer?.flowOn === true && !reduced;
+      const lean = flowOn
+        ? clamp(Math.sign(flow) * Math.sqrt(Math.abs(flow)) * flowLean, -flowLeanMax, flowLeanMax)
+        : 0;
+      const dip = flowOn ? Math.min(flowDipMax, Math.abs(flow) * flowDip) : 0;
+      const bank = -lean * flowBank;
+
       let x: number;
       let y: number;
       let z: number;
@@ -659,16 +731,16 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       if (touch) {
         const o = Math.min(adist, 2.5);
         x = offset * touchGap;
-        y = -o * touchDropY;
+        y = -o * touchDropY - dip;
         z = -o * touchDepth;
-        rotY = clamp(-offset, 0, 1) * -2 * THREE.MathUtils.degToRad(galleryRotY);
+        rotY = clamp(-offset, 0, 1) * -2 * THREE.MathUtils.degToRad(galleryRotY) + lean * 1.12;
         scale = Math.max(touchInactiveScale, 1 - adist * (1 - touchInactiveScale));
       } else {
         const angle = offset * 0.35;
         x = Math.sin(angle) * hGap * 2.4;
-        y = 0;
+        y = -dip;
         z = depth * (1 - Math.cos(angle));
-        rotY = -angle;
+        rotY = -angle + lean * 1.12;
         scale = Math.max(inactiveScale, 1 - adist * (1 - inactiveScale) * 0.6);
       }
       x *= END_GAP;
@@ -676,20 +748,25 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       const targetScale = scale * CASE_SCALE;
 
       const snap = immediate || reduced || !placed;
-      const follow = clamp(followBase - distance * followFalloff, followMin, followTight);
+      // The discs use followTight while the rail is being dragged.
+      const follow = pointer?.railDrag
+        ? followTight
+        : clamp(followBase - distance * followFalloff, followMin, followTight);
       const amount = snap ? 1 : Math.min(1, dt * follow);
 
       // Rail state is tracked separately so hover tilt and press push are pure
       // offsets and can never feed back into the approved rail positioning.
       const railResidual =
         Math.abs(x - railX) + Math.abs(y - railY) + Math.abs(z - railZ) +
-        Math.abs(targetScale - railScale) + Math.abs(rotY - railYaw);
+        Math.abs(targetScale - railScale) + Math.abs(rotY - railYaw) +
+        Math.abs(bank - railBank);
 
       if (snap || railResidual < 1e-4) {
         railX = x;
         railY = y;
         railZ = z;
         railYaw = rotY;
+        railBank = bank;
         railScale = targetScale;
         placed = true;
       } else {
@@ -697,8 +774,12 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
         railY += (y - railY) * amount;
         railZ += (z - railZ) * amount;
         railYaw += (rotY - railYaw) * amount;
+        railBank += (bank - railBank) * amount;
         railScale += (targetScale - railScale) * amount;
       }
+
+      // Selection follows the rail, exactly as a disc's active state does.
+      if (distance > 0.5) setSelected(false);
 
       // ---- hover: identical tilt law and smoothing to the discs ----
       const isGrab = pointer?.grab === true || grabbing;
@@ -769,7 +850,11 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       }
 
       group.position.set(railX, railY, railZ + pushZ);
-      group.rotation.set(hover * hoverTiltStrength * py, railYaw + hover * hoverTiltStrength * px, 0);
+      group.rotation.set(
+        hover * hoverTiltStrength * py,
+        railYaw + hover * hoverTiltStrength * px,
+        railBank
+      );
       group.scale.setScalar(railScale);
       spin.rotation.x = spinX + pushRotX;
       spin.rotation.y = spinY + pushRotY;
@@ -796,6 +881,7 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
       }
       images.length = 0;
       discImage = stillImage = markImage = null;
+      mount?.removeAttribute('data-jewel-case');
       gallery.remove(group);
       baseGeometry.dispose();
       lidGeometry.dispose();
@@ -818,7 +904,7 @@ function create(options: JewelCaseCreateOptions): JewelCaseInstance | null {
     }
   }
 
-  return { update, dispose, reach: REACH, hitTest, pointerDown, dragStart, drag, release, key };
+  return { update, dispose, reach: REACH, hitTest, pointerDown, dragStart, drag, release, tap, key };
 }
 
 if (typeof window !== 'undefined') {
