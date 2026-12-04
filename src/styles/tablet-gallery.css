@@ -226,36 +226,4 @@
     inset: 0% 0% auto;
   }
 
-  .testimonial_wrap {
-    padding-bottom: 6em;
-  }
-
-  @media screen and (min-width: 992px) {
-    .testimonial_wrap {
-      padding-bottom: 3em;
-    }
-  }
-
-  .testimonial__stars {
-    font-size: 1.1rem;
-  }
-
-  .testimonial__text [data-film-target="review-publication"] {
-    font-size: 1.55rem;
-    line-height: 1.25;
-  }
-
-  .testimonial__text [data-film-target="review-testimonial"] {
-    font-size: 1.7rem;
-    line-height: 1.08;
-  }
-}
-
-/* Keep longer review quotes within the two-column measure on portrait tablets. */
-@media screen and (min-width: 768px) and (max-width: 991px) {
-  .testimonial {
-    width: min(20rem, calc((100vw - 2.5em) / 2));
-    min-width: 0 !important;
-    flex: 0 1 20rem;
-  }
 }

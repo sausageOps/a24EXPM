@@ -124,15 +124,6 @@ test.describe('tablet gallery uses desktop web composition', () => {
             infoVisibility: getComputedStyle(document.querySelector('.experience_info')!).visibility,
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
-            testimonialCards: Array.from(document.querySelectorAll('.testimonial')).map((element) => {
-              const box = element.getBoundingClientRect();
-              return { left: box.left, right: box.right, top: box.top, bottom: box.bottom };
-            }),
-            reviewType: {
-              star: Number.parseFloat(getComputedStyle(document.querySelector('.testimonial__stars')!).fontSize),
-              publication: Number.parseFloat(getComputedStyle(document.querySelector('[data-film-target="review-publication"]')!).fontSize),
-              quotation: Number.parseFloat(getComputedStyle(document.querySelector('[data-film-target="review-testimonial"]')!).fontSize),
-            },
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -186,14 +177,8 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews).not.toBeNull();
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
-          expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(viewport.width >= 992 ? 24 : 48);
+          expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(48);
           expect(geometry.reviewContent.every((content) => content.top > geometry.nav!.bottom)).toBe(true);
-          expect(geometry.testimonialCards).toHaveLength(2);
-          expect(geometry.testimonialCards[0].right).toBeLessThanOrEqual(geometry.testimonialCards[1].left + 1);
-          expect(geometry.testimonialCards.every((card) => card.left >= -1 && card.right <= viewport.width + 1)).toBe(true);
-          expect(geometry.reviewType.star).toBeGreaterThanOrEqual(17);
-          expect(geometry.reviewType.publication).toBeGreaterThan(24.5);
-          expect(geometry.reviewType.quotation).toBeGreaterThan(27);
         } else if (viewport.width >= 1025) {
           // Desktop retains its original top navigation and desktop gallery composition.
           expect(geometry.nav!.top).toBeLessThanOrEqual(1);
