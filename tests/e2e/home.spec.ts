@@ -127,13 +127,13 @@ test.describe('gallery keyboard navigation', () => {
     await waitForLeadTitle(page, 'Backrooms');
   });
 
-  test('End clamps at the last film and ArrowRight cannot go past it', async ({ page }) => {
+  test('End selects the last film and ArrowRight wraps back to the first film', async ({ page }) => {
     await page.keyboard.press('End');
     await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(11);
     await waitForLeadTitle(page, 'Ex Machina');
     await page.keyboard.press('ArrowRight');
-    await page.waitForTimeout(700);
-    expect(await activeGalleryIndex(page)).toBe(11);
+    await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(0);
+    await waitForLeadTitle(page, 'Backrooms');
   });
 
   test('Space is handled as the flip command only while the gallery has focus', async ({
