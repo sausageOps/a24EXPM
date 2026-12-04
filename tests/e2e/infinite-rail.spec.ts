@@ -241,9 +241,6 @@ test.describe('experimental infinite rail touch input', () => {
         const gallery = element as HTMLElement & { discGalleryDebug: { state: () => { logicalActiveIndex: number } } };
         return gallery.discGalleryDebug.state().logicalActiveIndex;
       }), { timeout: 30_000 }).toBeGreaterThan(12);
-      // Let the rail's touch-release flow and lazy GPU cleanup settle before
-      // comparing resource counts; the drag may still be unwinding its inertial wave.
-      await page.waitForTimeout(2_000);
 
       const final = await page.locator('[data-disc-gallery]').evaluate((element) => {
         const gallery = element as HTMLElement & { discGalleryNav: { index: () => number }; discGalleryDebug: { renderer: { info: { memory: { textures: number; geometries: number } } }; state: () => { logicalActiveIndex: number; visibleDiscs: number; poolSize: number } } };
