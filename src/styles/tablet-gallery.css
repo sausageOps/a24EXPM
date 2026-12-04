@@ -1,11 +1,8 @@
-/* Tablet gallery only: keep the desktop composition without touching mobile or desktop. */
-@media screen and (min-width: 768px) and (max-width: 991px) {
-  .page-wrapper:has(main[data-barba-namespace="films"]) .experience_info,
-  .page-wrapper:has(main[data-barba-namespace="television"]) .experience_info {
-    max-width: 20.8333%;
-  }
-
-  /* Navigation and review spacing intentionally inherit their original tablet rules from site.css. */
+/* Gallery presentation details are retained in page data, but omitted from all gallery views. */
+.page-wrapper:has(main[data-barba-namespace="films"]) .experience_info,
+.page-wrapper:has(main[data-barba-namespace="television"]) .experience_info {
+  visibility: hidden !important;
+  pointer-events: none !important;
 }
 
 /* The original compact tablet dock is also used at the requested 1024px landscape size. */
@@ -202,5 +199,63 @@
 
   .testimonial_wrap {
     padding-bottom: 6em;
+  }
+}
+
+/* Tablets keep the compact dock, repositioned to the top so it stays clear of the review rail. */
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  .nav {
+    padding-top: var(--nav-dock-inset, 1em);
+    padding-bottom: 0;
+    top: 0;
+    bottom: auto;
+  }
+
+  .nav-bg {
+    inset: 0% auto auto 50%;
+    transform: translate(-50%);
+  }
+
+  .nav-dropdown {
+    padding-top: var(--nav-dock-list-gap, 2.25em);
+    padding-bottom: 0;
+    inset: 100% auto auto 50%;
+  }
+
+  .page-bg {
+    inset: 0% 0% auto;
+  }
+
+  .testimonial_wrap {
+    padding-bottom: 6em;
+  }
+
+  @media screen and (min-width: 992px) {
+    .testimonial_wrap {
+      padding-bottom: 3em;
+    }
+  }
+
+  .testimonial__stars {
+    font-size: 1.1rem;
+  }
+
+  .testimonial__text [data-film-target="review-publication"] {
+    font-size: 1.55rem;
+    line-height: 1.25;
+  }
+
+  .testimonial__text [data-film-target="review-testimonial"] {
+    font-size: 1.7rem;
+    line-height: 1.08;
+  }
+}
+
+/* Keep longer review quotes within the two-column measure on portrait tablets. */
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .testimonial {
+    width: min(20rem, calc((100vw - 2.5em) / 2));
+    min-width: 0 !important;
+    flex: 0 1 20rem;
   }
 }

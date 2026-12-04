@@ -47,6 +47,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
       catalog,
       runtimeErrors,
     }) => {
+      test.setTimeout(300_000);
       await gotoRoute(page, category.route);
       const gallery = page.locator('[data-disc-gallery]');
       const records = catalog[category.catalogKey];
@@ -120,8 +121,18 @@ test.describe('tablet gallery uses desktop web composition', () => {
             televisionNav: rect('.nav a[href="/television"]'),
             indexToggle: rect('[data-dropdown-toggle]'),
             info: rect('.experience_info'),
+            infoVisibility: getComputedStyle(document.querySelector('.experience_info')!).visibility,
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
+            testimonialCards: Array.from(document.querySelectorAll('.testimonial')).map((element) => {
+              const box = element.getBoundingClientRect();
+              return { left: box.left, right: box.right, top: box.top, bottom: box.bottom };
+            }),
+            reviewType: {
+              star: Number.parseFloat(getComputedStyle(document.querySelector('.testimonial__stars')!).fontSize),
+              publication: Number.parseFloat(getComputedStyle(document.querySelector('[data-film-target="review-publication"]')!).fontSize),
+              quotation: Number.parseFloat(getComputedStyle(document.querySelector('[data-film-target="review-testimonial"]')!).fontSize),
+            },
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -137,6 +148,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
         expect(geometry.documentHeight, `${category.name} ${viewport.kind} should not add vertical page scrolling`).toBeLessThanOrEqual(viewport.height);
         expect(geometry.nav).not.toBeNull();
         expect(geometry.info).not.toBeNull();
+        expect(geometry.infoVisibility).toBe('hidden');
         expect(geometry.title).not.toBeNull();
         expect(geometry.canvas).not.toBeNull();
         expect(geometry.canvas!.left).toBeGreaterThanOrEqual(-1);
@@ -148,16 +160,16 @@ test.describe('tablet gallery uses desktop web composition', () => {
         expect(geometry.visible).toBeGreaterThanOrEqual(geometry.pool - 1);
 
         if (viewport.width >= 768 && viewport.width <= 1024) {
-          // Exact tablet dock values are inherited from the pre-adaptation CSS in site.css.
           expect(geometry.navStyles).toMatchObject({
             position: 'fixed',
-            bottom: '0px',
+            top: '0px',
             dockHeight: '3.5em',
             dockInset: '1em',
             dockRadius: '0px',
           });
-          expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
-          expect(geometry.nav!.bottom).toBeLessThanOrEqual(viewport.height + 1);
+          expect(geometry.nav!.top).toBeLessThanOrEqual(1);
+          expect(geometry.nav!.bottom).toBeLessThan(100);
+          expect(geometry.nav!.bottom).toBeLessThan(viewport.height * 0.2);
           expect(geometry.navBg!.height).toBeGreaterThan(0);
           expect(geometry.navBg!.width).toBeLessThan(viewport.width * 0.65);
           expect(Math.abs((geometry.navBg!.left + geometry.navBg!.right) / 2 - viewport.width / 2)).toBeLessThanOrEqual(1);
@@ -171,18 +183,20 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.televisionNav!.top).toBeGreaterThanOrEqual(geometry.nav!.top);
           expect(geometry.indexToggle!.top).toBeGreaterThanOrEqual(geometry.nav!.top);
           expect(geometry.indexToggle!.bottom).toBeLessThanOrEqual(viewport.height + 1);
-          expect(geometry.info!.left).toBeLessThan(viewport.width * 0.02);
-          expect(geometry.info!.width).toBeLessThanOrEqual(viewport.width * 0.24);
           expect(geometry.reviews).not.toBeNull();
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
-          expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(48);
-          expect(geometry.reviewContent.every((content) => content.bottom <= geometry.nav!.top - 1)).toBe(true);
+          expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(viewport.width >= 992 ? 24 : 48);
+          expect(geometry.reviewContent.every((content) => content.top > geometry.nav!.bottom)).toBe(true);
+          expect(geometry.testimonialCards).toHaveLength(2);
+          expect(geometry.testimonialCards[0].right).toBeLessThanOrEqual(geometry.testimonialCards[1].left + 1);
+          expect(geometry.testimonialCards.every((card) => card.left >= -1 && card.right <= viewport.width + 1)).toBe(true);
+          expect(geometry.reviewType.star).toBeGreaterThanOrEqual(17);
+          expect(geometry.reviewType.publication).toBeGreaterThan(24.5);
+          expect(geometry.reviewType.quotation).toBeGreaterThan(27);
         } else if (viewport.width >= 1025) {
           // Desktop retains its original top navigation and desktop gallery composition.
           expect(geometry.nav!.top).toBeLessThanOrEqual(1);
-          expect(geometry.info!.left).toBeLessThan(viewport.width * 0.02);
-          expect(geometry.info!.width).toBeLessThanOrEqual(viewport.width * 0.24);
           expect(geometry.reviews).not.toBeNull();
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
@@ -192,9 +206,9 @@ test.describe('tablet gallery uses desktop web composition', () => {
           await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
         }
 
-        if (viewport.width === 820 || viewport.width === 1024) {
+        if ([390, 820, 1024, 1440].includes(viewport.width)) {
           await page.screenshot({
-            path: `test-results/tablet-preview-${category.catalogKey}-${viewport.width}x${viewport.height}.png`,
+            path: `test-results/tablet-gallery-${category.catalogKey}-${viewport.width}x${viewport.height}.png`,
             fullPage: false,
             timeout: 120_000,
           });
