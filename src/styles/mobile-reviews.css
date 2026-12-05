@@ -1,0 +1,55 @@
+/* Mobile reuses the gallery's native two-review Web/Tablet structure and flow. */
+@media screen and (max-width: 767px) {
+  /* The review is the bottom flex child; trim ~30% of the measured 122–139px rail-to-review gap in flow. */
+  .hero {
+    height: 100svh;
+  }
+
+  .experience_wrap {
+    height: calc(100% - 4.5svh);
+    min-height: calc(100svh - 4.5svh);
+  }
+
+  .testimonial_wrap {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5em;
+    padding-bottom: 6em;
+  }
+
+  .testimonial {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    align-items: center;
+  }
+
+  .testimonial__text {
+    width: 100%;
+    min-width: 0;
+    align-items: center;
+  }
+
+  .testimonial__text > p {
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* Give long, fixed two-line quotes a little of the native inter-column gap. */
+  .testimonial__text > div:has(> [data-film-target='review-testimonial']) > [data-film-target='review-testimonial'] {
+    width: calc(100% + 0.25em);
+    max-width: none;
+    margin-inline: -0.125em;
+  }
+
+  /* Keep the shared runtime's two balanced, intentional quote lines intact. */
+  .testimonial__text [data-review-line] {
+    white-space: nowrap;
+  }
+
+  [data-disc-gallery][data-has-reviews='false'] .testimonial_wrap {
+    display: none;
+  }
+}

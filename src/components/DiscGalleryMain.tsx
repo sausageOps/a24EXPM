@@ -39,7 +39,17 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
 
   return (
     <main data-gallery-caption={caption} data-barba-namespace={namespace} data-barba="container" className="main-wrapper">
-      <section id="section_hero" data-theme-change="nav:dark" data-disc-gallery="" className="hero theme-base">
+      <section
+        id="section_hero"
+        data-theme-change="nav:dark"
+        data-disc-gallery=""
+        data-disc-infinite="true"
+        data-disc-touch-peek="1.405"
+        data-disc-touch-active="1"
+        data-disc-touch-inactive="0.8"
+        data-disc-touch-lead-max-height="0.9"
+        className="hero theme-base"
+      >
         <div className="container">
           <div className="experience_wrap">
             <h1 className="sr-only">{srTitle}</h1>

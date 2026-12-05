@@ -22,7 +22,7 @@ describe('DiscGalleryMain — films', () => {
     const main = container.querySelector('main[data-barba-namespace="films"]');
     expect(main).not.toBeNull();
     expect(main).toHaveAttribute('data-barba', 'container');
-    expect(container.querySelector('[data-disc-gallery]')).not.toBeNull();
+    expect(container.querySelector('[data-disc-gallery]')).toHaveAttribute('data-disc-infinite', 'true');
     expect(container.querySelector('[data-disc-canvas]')).not.toBeNull();
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       SITE_CONFIG.categories[0].heading
@@ -118,10 +118,14 @@ describe('DiscGalleryMain — television', () => {
       'data-barba-namespace',
       'television'
     );
+    expect(container.querySelector('[data-disc-gallery]')).toHaveAttribute('data-disc-infinite', 'true');
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       SITE_CONFIG.categories[1].heading
     );
     expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent(tvLead.title);
+    const records = Array.from(container.querySelectorAll('[data-film-field="title"]')).map((el) => el.textContent);
+    expect(records).toEqual(TELEVISION.map((show) => show.title));
+    expect(new Set(records).size).toBe(TELEVISION.length);
     expect(container.querySelectorAll('[data-film-item]')).toHaveLength(12);
     expect(container.querySelector('[data-film-target="year"]')).toHaveTextContent(
       tvLead.releaseYear
