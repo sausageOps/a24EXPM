@@ -118,13 +118,35 @@ test.describe('mobile swipeable production reviews', () => {
       const firstQuote = reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__quotation');
       await expect(firstQuote).toBeVisible();
       const geometry = await page.evaluate(() => {
-        const quote = document.querySelector('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation')!.getBoundingClientRect();
-        const nav = document.querySelector('.nav-bg')!.getBoundingClientRect();
+        const quoteElement = document.querySelector<HTMLElement>('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation')!;
+        const rail = document.querySelector<HTMLElement>('[data-mobile-review-rail]')!;
+        const nav = document.querySelector<HTMLElement>('.nav-bg')!;
+        const quote = quoteElement.getBoundingClientRect();
+        const navRect = nav.getBoundingClientRect();
+        const quoteStyle = getComputedStyle(quoteElement);
+        const railStyle = getComputedStyle(rail);
+        const clippedBy: string[] = [];
+        for (let ancestor = quoteElement.parentElement; ancestor; ancestor = ancestor.parentElement) {
+          const style = getComputedStyle(ancestor);
+          if (!['hidden', 'clip'].includes(style.overflowX) && !['hidden', 'clip'].includes(style.overflowY)) continue;
+          const bounds = ancestor.getBoundingClientRect();
+          if (quote.left < bounds.left || quote.right > bounds.right || quote.top < bounds.top || quote.bottom > bounds.bottom) {
+            clippedBy.push(`${ancestor.tagName}.${String(ancestor.className)}`);
+          }
+        }
+        const hit = document.elementFromPoint((quote.left + quote.right) / 2, (quote.top + quote.bottom) / 2);
         return {
           height: innerHeight,
           quoteTop: quote.top,
           quoteBottom: quote.bottom,
-          navTop: nav.top,
+          navTop: navRect.top,
+          railDisplay: railStyle.display,
+          railVisibility: railStyle.visibility,
+          quoteDisplay: quoteStyle.display,
+          quoteVisibility: quoteStyle.visibility,
+          quoteOpacity: Number(quoteStyle.opacity),
+          quoteReceivesHit: hit === quoteElement || quoteElement.contains(hit),
+          clippedBy,
           scrollWidth: document.documentElement.scrollWidth,
           clientWidth: document.documentElement.clientWidth,
           scrollHeight: document.documentElement.scrollHeight,
@@ -133,6 +155,13 @@ test.describe('mobile swipeable production reviews', () => {
       expect(geometry.quoteTop).toBeGreaterThan(geometry.height * 0.55);
       expect(geometry.quoteBottom).toBeLessThan(geometry.navTop);
       expect(geometry.navTop).toBeGreaterThan(geometry.height * 0.8);
+      expect(geometry.railDisplay).toBe('flex');
+      expect(geometry.railVisibility).toBe('visible');
+      expect(geometry.quoteDisplay).not.toBe('none');
+      expect(geometry.quoteVisibility).toBe('visible');
+      expect(geometry.quoteOpacity).toBeGreaterThan(0);
+      expect(geometry.quoteReceivesHit).toBe(true);
+      expect(geometry.clippedBy).toEqual([]);
       expect(geometry.scrollWidth).toBe(geometry.clientWidth);
       expect(geometry.scrollHeight).toBeGreaterThanOrEqual(geometry.height);
       await page.waitForTimeout(300);
