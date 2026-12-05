@@ -6,6 +6,7 @@
     justify-content: center;
     align-items: center;
     gap: 0.5em;
+    margin-top: -4svh;
     padding-bottom: 6em;
   }
 
