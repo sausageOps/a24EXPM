@@ -44,7 +44,7 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
         data-theme-change="nav:dark"
         data-disc-gallery=""
         data-disc-infinite="true"
-        data-disc-touch-peek="1.05"
+        data-disc-touch-peek="1.405"
         data-disc-touch-active="1"
         data-disc-touch-inactive="0.8"
         data-disc-touch-lead-max-height="0.9"
