@@ -9,6 +9,11 @@ const VIEWPORTS = [
 const reviews = '.testimonial_wrap > .testimonial';
 const publicationTarget = '[data-film-target="review-publication"]';
 const quoteTarget = '[data-film-target="review-testimonial"]';
+const ORIGINAL_REVIEW_TOP: Record<number, number> = {
+  375: 645.59375,
+  390: 670.96875,
+  430: 741.203125,
+};
 
 async function addReviewFlowProbe(page: import('@playwright/test').Page) {
   await page.addInitScript(() => {
@@ -127,6 +132,9 @@ test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
           documentWidth: document.documentElement.scrollWidth,
           documentHeight: document.documentElement.scrollHeight,
           wrap: box(wrap),
+          heroFrame: box(document.querySelector<HTMLElement>('.hero')!),
+          experienceFrame: box(document.querySelector<HTMLElement>('.experience_wrap')!),
+          canvasFrame: box(document.querySelector<HTMLElement>('[data-disc-canvas]')!),
           wrapPosition: getComputedStyle(wrap).position,
           wrapTransform: getComputedStyle(wrap).transform,
           columnBoxes: columns.map(box),
@@ -155,6 +163,10 @@ test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
 
       expect(geometry.wrapPosition).toBe('static');
       expect(geometry.wrapTransform).toBe('none');
+      expect(geometry.heroFrame.height).toBe(viewport.height);
+      expect(geometry.canvasFrame.height).toBe(viewport.height);
+      expect(geometry.experienceFrame.height).toBeCloseTo(viewport.height * 0.955, 0);
+      expect(geometry.wrap.top).toBeCloseTo(ORIGINAL_REVIEW_TOP[viewport.width] - viewport.height * 0.045, 0);
       expect(geometry.documentWidth).toBe(viewport.width);
       expect(geometry.documentHeight).toBeGreaterThanOrEqual(viewport.height);
       expect(geometry.columnBoxes[0].right).toBeLessThan(geometry.columnBoxes[1].left);

@@ -1,12 +1,21 @@
 /* Mobile reuses the gallery's native two-review Web/Tablet structure and flow. */
 @media screen and (max-width: 767px) {
+  /* The review is the bottom flex child; trim ~30% of the measured 122–139px rail-to-review gap in flow. */
+  .hero {
+    height: 100svh;
+  }
+
+  .experience_wrap {
+    height: calc(100% - 4.5svh);
+    min-height: calc(100svh - 4.5svh);
+  }
+
   .testimonial_wrap {
     display: flex;
     width: 100%;
     justify-content: center;
     align-items: center;
     gap: 0.5em;
-    margin-top: -4svh;
     padding-bottom: 6em;
   }
 
