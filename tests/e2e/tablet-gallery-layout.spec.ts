@@ -125,7 +125,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
             mobileReviews: rect('[data-mobile-review-rail]'),
-            mobileReviewQuote: rect('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation'),
+            mobileReviewQuote: rect('[data-mobile-review] .mobile-review__quotation'),
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -197,11 +197,12 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
         } else {
-          // Mobile keeps its bottom dock; legacy two-column reviews stay hidden
-          // while the new single-column rail flows beneath the full-height gallery.
+          // Mobile keeps its bottom dock and shows the two compact review columns below the CD rail.
           expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
           await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
           await expect(page.locator('[data-mobile-review-rail]')).toBeVisible();
+          await expect(page.locator('[data-mobile-review]')).toHaveCount(2);
+          await expect(page.locator('[data-mobile-review-position], [data-mobile-review-index]')).toHaveCount(0);
         }
 
         if ([390, 820, 1024, 1440].includes(viewport.width)) {

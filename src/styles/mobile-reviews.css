@@ -1,4 +1,4 @@
-/* New swipeable review rail is strictly mobile-only; legacy review columns stay intact. */
+/* Mobile-only two-column review rail; desktop and tablet use the legacy review layout. */
 .mobile-review-rail {
   display: none;
 }
@@ -18,44 +18,29 @@
     pointer-events: none;
   }
 
-  .mobile-review__inner {
+  .mobile-review__columns {
     display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: clamp(0.625rem, 3vw, 1rem);
     width: min(100%, 31rem);
-    justify-items: center;
-    gap: 0.7rem;
     margin-inline: auto;
-    text-align: center;
-    touch-action: pan-y;
     pointer-events: auto;
   }
 
-  .mobile-review__slides {
-    display: grid;
-    width: 100%;
-    min-height: 6.5rem;
-    align-items: center;
-  }
-
-  .mobile-review__slide {
-    grid-area: 1 / 1;
+  .mobile-review__column {
     display: flex;
-    width: 100%;
+    min-width: 0;
     flex-direction: column;
     align-items: center;
-    gap: 0.55rem;
-  }
-
-  .mobile-review__slide[data-active] {
-    animation: mobile-review-arrive 240ms ease-out both;
-  }
-
-  .mobile-review__slide[hidden] {
-    display: none;
+    gap: 0.4rem;
+    text-align: center;
   }
 
   .mobile-review__stars {
     display: flex;
     height: 0.9em;
+    flex: none;
     align-items: center;
     justify-content: center;
     gap: 0.16em;
@@ -80,8 +65,10 @@
 
   .mobile-review__publication,
   .mobile-review__quotation {
+    width: 100%;
     max-width: 100%;
     margin: 0;
+    overflow-wrap: anywhere;
   }
 
   .mobile-review__publication {
@@ -89,90 +76,7 @@
   }
 
   .mobile-review__quotation {
-    max-width: 31ch;
     line-height: 1.35;
-    text-wrap: balance;
-  }
-
-  .mobile-review__pagination {
-    display: flex;
-    min-height: 1.75rem;
-    align-items: center;
-    justify-content: center;
-    gap: 0.85rem;
-  }
-
-  .mobile-review__position {
-    font-size: 0.68rem;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: 0.08em;
-    white-space: nowrap;
-    opacity: 0.72;
-  }
-
-  .mobile-review__dots {
-    display: flex;
-    max-width: min(52vw, 18rem);
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.2rem;
-  }
-
-  .mobile-review__dot {
-    display: grid;
-    width: 1.65rem;
-    height: 2.25rem;
-    flex: 0 0 1.65rem;
-    place-items: center;
-    padding: 0;
-    border: 0;
-    border-radius: 0;
-    color: inherit;
-    background: transparent;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  .mobile-review__dot::before {
-    width: 0.28rem;
-    height: 0.28rem;
-    border: 1px solid currentColor;
-    border-radius: 50%;
-    content: '';
-    opacity: 0.48;
-    transition: transform 180ms ease, opacity 180ms ease, background-color 180ms ease;
-  }
-
-  .mobile-review__dot[aria-current='true']::before {
-    transform: scale(1.22);
-    background: currentColor;
-    opacity: 1;
-  }
-
-  .mobile-review__dot:focus-visible {
-    outline: 1px solid currentColor;
-    outline-offset: -0.25rem;
-  }
-}
-
-@keyframes mobile-review-arrive {
-  from {
-    transform: translateY(0.35rem);
-    opacity: 0;
-  }
-
-  to {
-    transform: translateY(0);
-    opacity: 1;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .mobile-review__slide,
-  .mobile-review__dot::before {
-    animation: none;
-    transition: none;
+    text-wrap: pretty;
   }
 }

@@ -6,10 +6,12 @@ const VIEWPORTS = [
   { width: 430, height: 932 },
 ] as const;
 
-test.describe('mobile swipeable production reviews', () => {
+const reviewColumns = '[data-mobile-review]';
+
+test.describe('mobile two-column production reviews', () => {
   test.use({ viewport: VIEWPORTS[0], isMobile: true, hasTouch: true });
 
-  test('shows source reviews, swipes both directions, follows selection, and hides empty reviews', async ({ page, catalog, runtimeErrors }) => {
+  test('shows both source reviews together, ignores horizontal swipes, follows selection, and hides empty reviews', async ({ page, catalog, runtimeErrors }) => {
     test.setTimeout(360_000);
     await gotoRoute(page, '/');
     await waitForAppReady(page);
@@ -17,45 +19,21 @@ test.describe('mobile swipeable production reviews', () => {
 
     const firstFilm = catalog.films[0];
     const reviewRail = page.locator('[data-mobile-review-rail]');
+    const columns = reviewRail.locator(reviewColumns);
     await expect(reviewRail).toBeVisible();
-    await expect(reviewRail.locator('[data-mobile-review-slide]')).toHaveCount(firstFilm.reviews.length);
-    await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__publication')).toHaveText(firstFilm.reviews[0].publication);
-    await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__quotation')).toHaveText(`“${firstFilm.reviews[0].testimonial}”`);
-    await expect(reviewRail.locator('[data-mobile-review-position]')).toHaveText(`01 / ${String(firstFilm.reviews.length).padStart(2, '0')}`);
+    await expect(columns).toHaveCount(2);
+    for (const [index, review] of firstFilm.reviews.slice(0, 2).entries()) {
+      const column = columns.nth(index);
+      await expect(column.locator('.mobile-review__stars')).toHaveAttribute('aria-label', `${review.stars} out of 5 stars`);
+      await expect(column.locator('.mobile-review__publication')).toHaveText(review.publication);
+      await expect(column.locator('.mobile-review__quotation')).toHaveText(`“${review.testimonial}”`);
+    }
+    await expect(reviewRail.locator('[data-mobile-review-position], [data-mobile-review-index], .mobile-review__pagination, .mobile-review__dots')).toHaveCount(0);
 
-    const bounds = await reviewRail.boundingBox();
-    expect(bounds).not.toBeNull();
-    if (!bounds) return;
-    await reviewRail.evaluate((element, rect) => {
-      element.dispatchEvent(new PointerEvent('pointerdown', {
-        pointerId: 81, pointerType: 'touch', isPrimary: true, button: 0,
-        clientX: rect.x + rect.width * 0.8, clientY: rect.y + 40, bubbles: true,
-      }));
-    }, bounds);
-    await page.evaluate((rect) => {
-      document.dispatchEvent(new PointerEvent('pointerup', {
-        pointerId: 81, pointerType: 'touch', isPrimary: true, button: 0,
-        clientX: rect.x + rect.width * 0.2, clientY: rect.y + 40, bubbles: true,
-      }));
-    }, bounds);
-    await expect(reviewRail.locator('[data-mobile-review-position]')).toHaveText(`02 / ${String(firstFilm.reviews.length).padStart(2, '0')}`);
-    await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__publication')).toHaveText(firstFilm.reviews[1].publication);
-
-    await reviewRail.locator('[data-mobile-review-index="0"]').click();
-    await expect(reviewRail.locator('[data-mobile-review-position]')).toHaveText(`01 / ${String(firstFilm.reviews.length).padStart(2, '0')}`);
-    await reviewRail.evaluate((element, rect) => {
-      element.dispatchEvent(new PointerEvent('pointerdown', {
-        pointerId: 82, pointerType: 'touch', isPrimary: true, button: 0,
-        clientX: rect.x + rect.width * 0.2, clientY: rect.y + 40, bubbles: true,
-      }));
-    }, bounds);
-    await page.evaluate((rect) => {
-      document.dispatchEvent(new PointerEvent('pointerup', {
-        pointerId: 82, pointerType: 'touch', isPrimary: true, button: 0,
-        clientX: rect.x + rect.width * 0.8, clientY: rect.y + 40, bubbles: true,
-      }));
-    }, bounds);
-    await expect(reviewRail.locator('[data-mobile-review-position]')).toHaveText(`02 / ${String(firstFilm.reviews.length).padStart(2, '0')}`);
+    const originalText = await columns.locator('.mobile-review__quotation').allTextContents();
+    await reviewRail.dispatchEvent('pointerdown', { pointerId: 91, pointerType: 'touch', isPrimary: true, button: 0, clientX: 320, clientY: 640 });
+    await reviewRail.dispatchEvent('pointerup', { pointerId: 91, pointerType: 'touch', isPrimary: true, button: 0, clientX: 60, clientY: 640 });
+    await expect(columns.locator('.mobile-review__quotation')).toHaveText(originalText);
 
     const gallery = page.locator('[data-disc-gallery]');
     await gallery.evaluate((element) => (element as HTMLElement & { discGalleryNav: { goTo: (index: number) => void } }).discGalleryNav.goTo(1));
@@ -63,15 +41,14 @@ test.describe('mobile swipeable production reviews', () => {
     const nextFilm = catalog.films[1];
     if (nextFilm.reviews.length) {
       await expect(reviewRail).toBeVisible();
-      await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__publication')).toHaveText(nextFilm.reviews[0].publication);
-      await expect(reviewRail.locator('[data-mobile-review-position]')).toHaveText(`01 / ${String(nextFilm.reviews.length).padStart(2, '0')}`);
+      await expect(columns).toHaveCount(Math.min(2, nextFilm.reviews.length));
+      await expect(columns.nth(0).locator('.mobile-review__publication')).toHaveText(nextFilm.reviews[0].publication);
+      if (nextFilm.reviews[1]) await expect(columns.nth(1).locator('.mobile-review__publication')).toHaveText(nextFilm.reviews[1].publication);
     } else {
       await expect(reviewRail).toBeHidden();
     }
 
-    // Exercise the empty-review path even if the current catalog happens to
-    // provide a quote for every production; this is an event-only fixture and
-    // never mutates source content.
+    // Empty-review data is sent as a test event only; source production data is untouched.
     await gallery.evaluate((element) => element.dispatchEvent(new CustomEvent('discgallerychange', {
       bubbles: true,
       detail: { index: 1, film: { reviews: [] } },
@@ -82,95 +59,85 @@ test.describe('mobile swipeable production reviews', () => {
     const nextAgain = catalog.films[2];
     if (nextAgain.reviews.length) {
       await expect(reviewRail).toBeVisible();
-      await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__publication')).toHaveText(nextAgain.reviews[0].publication);
+      await expect(columns).toHaveCount(Math.min(2, nextAgain.reviews.length));
+      await expect(columns.nth(0).locator('.mobile-review__publication')).toHaveText(nextAgain.reviews[0].publication);
     }
 
     await page.locator('.nav a[href="/television"]').first().click();
     await expect(page).toHaveURL(/\/television\/?$/);
     await waitForAppReady(page);
+    const televisionReviews = catalog.television[0].reviews.slice(0, 2);
     await expect(reviewRail).toBeVisible();
-    await expect(reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__publication')).toHaveText(catalog.television[0].reviews[0].publication);
+    await expect(columns).toHaveCount(televisionReviews.length);
+    for (const [index, review] of televisionReviews.entries()) {
+      await expect(columns.nth(index).locator('.mobile-review__publication')).toHaveText(review.publication);
+      await expect(columns.nth(index).locator('.mobile-review__quotation')).toHaveText(`“${review.testimonial}”`);
+    }
 
-    const horizontalOverflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
-    expect(horizontalOverflow).toBe(0);
-    await reviewRail.scrollIntoViewIfNeeded();
-    await expect(page.locator('.nav-bg')).toBeVisible();
-    const navAndReview = await page.evaluate(() => ({
-      height: innerHeight,
-      navBottom: document.querySelector('.nav-bg')!.getBoundingClientRect().bottom,
-      navTop: document.querySelector('.nav-bg')!.getBoundingClientRect().top,
-      reviewBottom: document.querySelector('[data-mobile-review-rail]')!.getBoundingClientRect().bottom,
-    }));
-    expect(navAndReview.navBottom).toBeLessThanOrEqual(navAndReview.height);
-    expect(navAndReview.navTop).toBeGreaterThan(navAndReview.height * 0.8);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBe(0);
     expect(runtimeErrors.pageErrors).toEqual([]);
     expect(runtimeErrors.consoleErrors).toEqual([]);
   });
 
-  test('captures the review section at the three approved phone sizes', async ({ page, catalog }) => {
+  test('captures both reviews at the three approved phone sizes with unchanged mobile typography', async ({ page, catalog }) => {
     test.setTimeout(300_000);
     for (const viewport of VIEWPORTS) {
       await page.setViewportSize(viewport);
       await gotoRoute(page, '/');
       await waitForAppReady(page);
-      const reviewRail = page.locator('[data-mobile-review-rail]');
-      await expect(reviewRail).toBeVisible();
-      const firstQuote = reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__quotation');
-      await expect(firstQuote).toBeVisible();
+      const rail = page.locator('[data-mobile-review-rail]');
+      const columns = rail.locator(reviewColumns);
+      await expect(rail).toBeVisible();
+      await expect(columns).toHaveCount(2);
+      await expect(columns.locator('.mobile-review__publication')).toHaveCount(2);
+      await expect(columns.locator('.mobile-review__quotation')).toHaveCount(2);
+
       const geometry = await page.evaluate(() => {
-        const quoteElement = document.querySelector<HTMLElement>('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation')!;
         const rail = document.querySelector<HTMLElement>('[data-mobile-review-rail]')!;
+        const columns = Array.from(document.querySelectorAll<HTMLElement>('[data-mobile-review]'));
+        const quotes = columns.map((column) => column.querySelector<HTMLElement>('.mobile-review__quotation')!);
         const nav = document.querySelector<HTMLElement>('.nav-bg')!;
-        const quote = quoteElement.getBoundingClientRect();
-        const navRect = nav.getBoundingClientRect();
-        const quoteStyle = getComputedStyle(quoteElement);
-        const railStyle = getComputedStyle(rail);
-        const clippedBy: string[] = [];
-        for (let ancestor = quoteElement.parentElement; ancestor; ancestor = ancestor.parentElement) {
-          const style = getComputedStyle(ancestor);
-          if (!['hidden', 'clip'].includes(style.overflowX) && !['hidden', 'clip'].includes(style.overflowY)) continue;
-          const bounds = ancestor.getBoundingClientRect();
-          if (quote.left < bounds.left || quote.right > bounds.right || quote.top < bounds.top || quote.bottom > bounds.bottom) {
-            clippedBy.push(`${ancestor.tagName}.${String(ancestor.className)}`);
-          }
-        }
-        const hit = document.elementFromPoint((quote.left + quote.right) / 2, (quote.top + quote.bottom) / 2);
+        const rect = (element: Element) => {
+          const box = element.getBoundingClientRect();
+          return { top: box.top, bottom: box.bottom, left: box.left, right: box.right, width: box.width, height: box.height };
+        };
         return {
           height: innerHeight,
-          quoteTop: quote.top,
-          quoteBottom: quote.bottom,
-          navTop: navRect.top,
-          railDisplay: railStyle.display,
-          railVisibility: railStyle.visibility,
-          quoteDisplay: quoteStyle.display,
-          quoteVisibility: quoteStyle.visibility,
-          quoteOpacity: Number(quoteStyle.opacity),
-          quoteReceivesHit: hit === quoteElement || quoteElement.contains(hit),
-          clippedBy,
+          documentHeight: document.documentElement.scrollHeight,
           scrollWidth: document.documentElement.scrollWidth,
           clientWidth: document.documentElement.clientWidth,
-          scrollHeight: document.documentElement.scrollHeight,
+          rail: rect(rail),
+          columns: columns.map(rect),
+          quotes: quotes.map((quote) => ({ ...rect(quote), fontSize: getComputedStyle(quote).fontSize, lineHeight: getComputedStyle(quote).lineHeight })),
+          legacyQuoteFontSize: getComputedStyle(document.querySelector<HTMLElement>('[data-film-target="review-testimonial"]')!).fontSize,
+          nav: rect(nav),
+          controls: document.querySelectorAll('[data-mobile-review-position], [data-mobile-review-index], .mobile-review__pagination, .mobile-review__dots').length,
+          animations: columns.map((column) => getComputedStyle(column).animationName),
         };
       });
-      expect(geometry.quoteTop).toBeGreaterThan(geometry.height * 0.55);
-      expect(geometry.quoteBottom).toBeLessThan(geometry.navTop);
-      expect(geometry.navTop).toBeGreaterThan(geometry.height * 0.8);
-      expect(geometry.railDisplay).toBe('flex');
-      expect(geometry.railVisibility).toBe('visible');
-      expect(geometry.quoteDisplay).not.toBe('none');
-      expect(geometry.quoteVisibility).toBe('visible');
-      expect(geometry.quoteOpacity).toBeGreaterThan(0);
-      expect(geometry.quoteReceivesHit).toBe(true);
-      expect(geometry.clippedBy).toEqual([]);
+
+      expect(geometry.documentHeight).toBeGreaterThanOrEqual(viewport.height);
       expect(geometry.scrollWidth).toBe(geometry.clientWidth);
-      expect(geometry.scrollHeight).toBeGreaterThanOrEqual(geometry.height);
-      await page.waitForTimeout(300);
+      expect(geometry.rail.height).toBeGreaterThan(0);
+      expect(geometry.columns[0].width).toBeGreaterThan(0);
+      expect(geometry.columns[1].width).toBeGreaterThan(0);
+      expect(geometry.columns[0].right).toBeLessThan(geometry.columns[1].left);
+      expect(geometry.columns[0].left).toBeGreaterThanOrEqual(0);
+      expect(geometry.columns[1].right).toBeLessThanOrEqual(viewport.width);
+      for (const quote of geometry.quotes) {
+        expect(quote.top).toBeGreaterThan(viewport.height * 0.5);
+        expect(quote.bottom).toBeLessThan(geometry.nav.top);
+        expect(quote.height).toBeGreaterThanOrEqual(Number.parseFloat(quote.lineHeight) * 1.9);
+      }
+      expect(geometry.controls).toBe(0);
+      expect(geometry.animations.every((animation) => animation === 'none')).toBe(true);
+      expect(geometry.quotes.map((quote) => quote.fontSize)).toEqual([
+        geometry.legacyQuoteFontSize,
+        geometry.legacyQuoteFontSize,
+      ]);
+
       await page.screenshot({ path: `test-results/mobile-reviews-${viewport.width}x${viewport.height}.png` });
-      await page.screenshot({
-        path: `test-results/mobile-reviews-full-${viewport.width}x${viewport.height}.png`,
-        fullPage: true,
-      });
-      expect(catalog.films[0].reviews.length).toBeGreaterThan(0);
+      expect(catalog.films[0].reviews.length).toBeGreaterThanOrEqual(2);
     }
   });
 });

@@ -55,61 +55,27 @@ function MobileReviewStars({ stars }: { stars: number }) {
   );
 }
 
-function formatReviewPosition(index: number, total: number) {
-  return `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
-}
-
 function MobileReviewRail({ items }: { items: ProductionRecord[] }) {
-  const reviews: ReviewItem[] = items[0]?.reviews ?? [];
+  const reviews: ReviewItem[] = (items[0]?.reviews ?? []).slice(0, 2);
   return (
     <section
       data-mobile-review-rail=""
       data-review-count={reviews.length}
-      data-active-review-index="0"
       aria-label="Production reviews"
       hidden={!reviews.length}
       className="mobile-review-rail"
     >
-      <div className="mobile-review__inner">
-        <div className="mobile-review__slides" aria-live="polite" aria-atomic="true">
-          {reviews.map((review, index) => {
-            const text = review.testimonial.trim().replace(/^[“”\"'‘’]+/, '').replace(/[“”\"'‘’]+$/, '');
-            return (
-              <article
-                key={`${review.publication}-${index}`}
-                data-mobile-review-slide=""
-                data-review-index={index}
-                data-active={index === 0 ? '' : undefined}
-                aria-label={`Review ${index + 1} of ${reviews.length}`}
-                hidden={index !== 0}
-                className="mobile-review__slide"
-              >
-                <MobileReviewStars stars={review.stars} />
-                <p className="mobile-review__publication subheading-xs text-align-center">{review.publication}</p>
-                <p className="mobile-review__quotation heading-xs text-align-center">“{text}”</p>
-              </article>
-            );
-          })}
-        </div>
-        <div className="mobile-review__pagination" role="group" aria-label="Review pagination">
-          <span data-mobile-review-position="" aria-live="polite" className="mobile-review__position">
-            {formatReviewPosition(0, reviews.length)}
-          </span>
-          {reviews.length > 1 && (
-            <div className="mobile-review__dots" role="group" aria-label="Choose a review">
-              {reviews.map((review, index) => (
-                <button
-                  key={`${review.publication}-${index}`}
-                  type="button"
-                  data-mobile-review-index={index}
-                  aria-label={`Show review ${index + 1} of ${reviews.length}`}
-                  aria-current={index === 0 ? 'true' : undefined}
-                  className="mobile-review__dot"
-                />
-              ))}
-            </div>
-          )}
-        </div>
+      <div className="mobile-review__columns">
+        {reviews.map((review, index) => {
+          const text = review.testimonial.trim().replace(/^[“”\"'‘’]+/, '').replace(/[“”\"'‘’]+$/, '');
+          return (
+            <article key={`${review.publication}-${index}`} data-mobile-review="" className="mobile-review__column">
+              <MobileReviewStars stars={review.stars} />
+              <p className="mobile-review__publication subheading-xs text-align-center">{review.publication}</p>
+              <p className="mobile-review__quotation heading-xs text-align-center">“{text}”</p>
+            </article>
+          );
+        })}
       </div>
     </section>
   );

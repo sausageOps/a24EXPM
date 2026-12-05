@@ -13,9 +13,6 @@ interface GalleryChangeDetail {
 }
 
 const rootSelector = '[data-mobile-review-rail]';
-const slideSelector = '[data-mobile-review-slide]';
-const indexSelector = '[data-mobile-review-index]';
-const starts = new Map<number, { root: HTMLElement; x: number; y: number }>();
 let installed = false;
 
 function createElement<K extends keyof HTMLElementTagNameMap>(tag: K, className: string): HTMLElementTagNameMap[K] {
@@ -49,13 +46,10 @@ function createStars(rating: number): HTMLDivElement {
   return stars;
 }
 
-function createSlide(review: MobileReview, index: number, total: number): HTMLElement {
-  const slide = createElement('article', 'mobile-review__slide');
-  slide.dataset.mobileReviewSlide = '';
-  slide.dataset.reviewIndex = String(index);
-  if (index === 0) slide.setAttribute('data-active', '');
-  slide.hidden = index !== 0;
-  slide.setAttribute('aria-label', `Review ${index + 1} of ${total}`);
+function createReview(review: MobileReview, index: number): HTMLElement {
+  const column = createElement('article', 'mobile-review__column');
+  column.dataset.mobileReview = '';
+  column.dataset.reviewIndex = String(index);
 
   const publication = createElement('p', 'mobile-review__publication subheading-xs text-align-center');
   publication.textContent = review.publication;
@@ -63,82 +57,23 @@ function createSlide(review: MobileReview, index: number, total: number): HTMLEl
   const text = review.testimonial.trim().replace(/^[“”"'‘’]+/, '').replace(/[“”"'‘’]+$/, '');
   quotation.textContent = `“${text}”`;
 
-  slide.append(createStars(review.rating), publication, quotation);
-  return slide;
+  column.append(createStars(review.rating), publication, quotation);
+  return column;
 }
 
-function formatPosition(index: number, total: number): string {
-  return `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
-}
-
-function buildReviewContent(root: HTMLElement, reviews: MobileReview[]): void {
+function renderReviews(root: HTMLElement, reviews: MobileReview[]): void {
+  const visibleReviews = reviews.slice(0, 2);
   root.replaceChildren();
-  root.dataset.reviewCount = String(reviews.length);
-  root.dataset.activeReviewIndex = '0';
-  root.hidden = reviews.length === 0;
-  if (!reviews.length) return;
+  root.dataset.reviewCount = String(visibleReviews.length);
+  root.hidden = visibleReviews.length === 0;
+  if (!visibleReviews.length) return;
 
-  const inner = createElement('div', 'mobile-review__inner');
-  const slides = createElement('div', 'mobile-review__slides');
-  slides.setAttribute('aria-live', 'polite');
-  slides.setAttribute('aria-atomic', 'true');
-  reviews.forEach((review, index) => slides.append(createSlide(review, index, reviews.length)));
-
-  const pagination = createElement('div', 'mobile-review__pagination');
-  pagination.setAttribute('role', 'group');
-  pagination.setAttribute('aria-label', 'Review pagination');
-  const position = createElement('span', 'mobile-review__position');
-  position.dataset.mobileReviewPosition = '';
-  position.setAttribute('aria-live', 'polite');
-  position.textContent = formatPosition(0, reviews.length);
-  pagination.append(position);
-
-  if (reviews.length > 1) {
-    const dots = createElement('div', 'mobile-review__dots');
-    dots.setAttribute('role', 'group');
-    dots.setAttribute('aria-label', 'Choose a review');
-    reviews.forEach((_, index) => {
-      const dot = createElement('button', 'mobile-review__dot');
-      dot.type = 'button';
-      dot.dataset.mobileReviewIndex = String(index);
-      dot.setAttribute('aria-label', `Show review ${index + 1} of ${reviews.length}`);
-      if (index === 0) dot.setAttribute('aria-current', 'true');
-      dots.append(dot);
-    });
-    pagination.append(dots);
-  }
-
-  inner.append(slides, pagination);
-  root.append(inner);
+  const columns = createElement('div', 'mobile-review__columns');
+  visibleReviews.forEach((review, index) => columns.append(createReview(review, index)));
+  root.append(columns);
 }
 
-function setActiveReview(root: HTMLElement, index: number): void {
-  const slides = Array.from(root.querySelectorAll<HTMLElement>(slideSelector));
-  if (!slides.length) return;
-  const activeIndex = ((index % slides.length) + slides.length) % slides.length;
-  root.dataset.activeReviewIndex = String(activeIndex);
-
-  slides.forEach((slide, slideIndex) => {
-    slide.hidden = slideIndex !== activeIndex;
-    slide.toggleAttribute('data-active', slideIndex === activeIndex);
-  });
-  root.querySelectorAll<HTMLButtonElement>(indexSelector).forEach((button) => {
-    if (Number(button.dataset.mobileReviewIndex) === activeIndex) button.setAttribute('aria-current', 'true');
-    else button.removeAttribute('aria-current');
-  });
-  const position = root.querySelector<HTMLElement>('[data-mobile-review-position]');
-  if (position) position.textContent = formatPosition(activeIndex, slides.length);
-}
-
-function rootForTarget(target: EventTarget | null): HTMLElement | null {
-  return target instanceof Element ? target.closest<HTMLElement>(rootSelector) : null;
-}
-
-/**
- * Install one delegated bridge so review updates survive Barba replacing a
- * gallery container. Input is handled only inside the review section, never
- * on the full-screen CD canvas.
- */
+/** Keep the two mobile review columns in sync when the gallery changes production. */
 export function installMobileReviewRail(): void {
   if (installed || typeof document === 'undefined') return;
   installed = true;
@@ -155,35 +90,6 @@ export function installMobileReviewRail(): void {
       testimonial: String(review.testimonial ?? ''),
       rating: Number(review.rating) || 0,
     }));
-    buildReviewContent(root, reviews);
+    renderReviews(root, reviews);
   });
-
-  document.addEventListener('click', (event) => {
-    if (!(event.target instanceof Element)) return;
-    const button = event.target.closest<HTMLButtonElement>(indexSelector);
-    const root = button?.closest<HTMLElement>(rootSelector);
-    const index = Number(button?.dataset.mobileReviewIndex);
-    if (root && Number.isInteger(index)) setActiveReview(root, index);
-  });
-
-  document.addEventListener('pointerdown', (event) => {
-    const root = rootForTarget(event.target);
-    if (!root || !(event instanceof PointerEvent) || !event.isPrimary || event.button !== 0) return;
-    if ((event.target as Element).closest(indexSelector)) return;
-    starts.set(event.pointerId, { root, x: event.clientX, y: event.clientY });
-  }, { passive: true });
-
-  document.addEventListener('pointerup', (event) => {
-    const start = starts.get(event.pointerId);
-    starts.delete(event.pointerId);
-    if (!start || !start.root.isConnected) return;
-    const deltaX = event.clientX - start.x;
-    const deltaY = event.clientY - start.y;
-    if (Math.abs(deltaX) < 44 || Math.abs(deltaX) < Math.abs(deltaY) * 1.2) return;
-    const activeIndex = Number(start.root.dataset.activeReviewIndex) || 0;
-    setActiveReview(start.root, activeIndex + (deltaX < 0 ? 1 : -1));
-  }, { passive: true });
-
-  document.addEventListener('pointercancel', (event) => starts.delete(event.pointerId), { passive: true });
-  window.addEventListener('blur', () => starts.clear());
 }
