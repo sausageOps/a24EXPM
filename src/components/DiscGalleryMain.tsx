@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import type { ProductionRecord, ReviewItem } from '../types/production';
+import type { ProductionRecord } from '../types/production';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { formatReviewStars, getGalleryCast, productionPath } from '../lib/productions';
 
@@ -26,58 +26,6 @@ function StarIcons() {
         </svg>
       ))}
     </>
-  );
-}
-
-function MobileReviewStars({ stars }: { stars: number }) {
-  const rating = Math.max(0, Math.min(5, stars));
-  const accessibleRating = Number.isInteger(rating) ? rating : rating.toFixed(1);
-  return (
-    <div className="mobile-review__stars" role="img" aria-label={`${accessibleRating} out of 5 stars`}>
-      {[0, 1, 2, 3, 4].map((idx) => {
-        const remaining = rating - idx;
-        const status = remaining >= 1 ? 'full' : remaining >= 0.5 ? 'half' : 'empty';
-        return (
-          <svg
-            key={idx}
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 11 10"
-            aria-hidden="true"
-            focusable="false"
-            data-star-status={status}
-            className="mobile-review__star"
-          >
-            <path d={SITE_CONFIG.svg.starPath} fill="currentColor" />
-          </svg>
-        );
-      })}
-    </div>
-  );
-}
-
-function MobileReviewRail({ items }: { items: ProductionRecord[] }) {
-  const reviews: ReviewItem[] = (items[0]?.reviews ?? []).slice(0, 2);
-  return (
-    <section
-      data-mobile-review-rail=""
-      data-review-count={reviews.length}
-      aria-label="Production reviews"
-      hidden={!reviews.length}
-      className="mobile-review-rail"
-    >
-      <div className="mobile-review__columns">
-        {reviews.map((review, index) => {
-          const text = review.testimonial.trim().replace(/^[“”\"'‘’]+/, '').replace(/[“”\"'‘’]+$/, '');
-          return (
-            <article key={`${review.publication}-${index}`} data-mobile-review="" className="mobile-review__column">
-              <MobileReviewStars stars={review.stars} />
-              <p className="mobile-review__publication subheading-xs text-align-center">{review.publication}</p>
-              <p className="mobile-review__quotation heading-xs text-align-center">“{text}”</p>
-            </article>
-          );
-        })}
-      </div>
-    </section>
   );
 }
 
@@ -330,7 +278,6 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
           </div>
         </div>
       </section>
-      <MobileReviewRail items={items} />
     </main>
   );
 }

@@ -124,8 +124,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
             infoVisibility: getComputedStyle(document.querySelector('.experience_info')!).visibility,
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
-            mobileReviews: rect('[data-mobile-review-rail]'),
-            mobileReviewQuote: rect('[data-mobile-review] .mobile-review__quotation'),
+            mobileReviewQuote: rect('.testimonial_wrap [data-film-target="review-testimonial"]'),
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -140,10 +139,10 @@ test.describe('tablet gallery uses desktop web composition', () => {
 
         if (viewport.width < 768) {
           expect(geometry.documentHeight, `${category.name} mobile document should remain scroll-safe`).toBeGreaterThanOrEqual(viewport.height);
-          expect(geometry.mobileReviews).not.toBeNull();
-          expect(geometry.mobileReviews!.height).toBeGreaterThan(0);
+          expect(geometry.reviews).not.toBeNull();
+          expect(geometry.reviews!.height).toBeGreaterThan(0);
           expect(geometry.mobileReviewQuote).not.toBeNull();
-          expect(geometry.mobileReviewQuote!.top).toBeGreaterThan(viewport.height * 0.55);
+          expect(geometry.reviews!.top).toBeGreaterThan(viewport.height * 0.55);
           expect(geometry.mobileReviewQuote!.bottom).toBeLessThan(geometry.nav!.top);
         } else {
           expect(geometry.documentHeight, `${category.name} ${viewport.kind} should retain its approved no-scroll layout`).toBeLessThanOrEqual(viewport.height);
@@ -197,12 +196,11 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
         } else {
-          // Mobile keeps its bottom dock and shows the two compact review columns below the CD rail.
+          // Mobile uses the same native two-column review flow; only its column sizing is mobile-specific.
           expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
-          await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
-          await expect(page.locator('[data-mobile-review-rail]')).toBeVisible();
-          await expect(page.locator('[data-mobile-review]')).toHaveCount(2);
-          await expect(page.locator('[data-mobile-review-position], [data-mobile-review-index]')).toHaveCount(0);
+          await expect(page.locator('.testimonial_wrap')).toBeVisible();
+          await expect(page.locator('.testimonial_wrap > .testimonial')).toHaveCount(2);
+          await expect(page.locator('[data-mobile-review-rail]')).toHaveCount(0);
         }
 
         if ([390, 820, 1024, 1440].includes(viewport.width)) {

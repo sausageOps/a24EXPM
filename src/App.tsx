@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { PageShell } from './components/PageShell';
 import { resolveRoute, syncDocumentMetadata } from './lib/router';
 import { bootstrapExperience } from './runtime/bootstrapEngine';
-import { installMobileReviewRail } from './runtime/mobileReviewRail';
+import { installMobileGalleryPanelFlow } from './runtime/mobileGalleryPanelFlow';
 
 export default function App() {
   const initialRouteRef = useRef(
@@ -11,8 +11,8 @@ export default function App() {
 
   useEffect(() => {
     syncDocumentMetadata(initialRouteRef.current);
-    installMobileReviewRail();
     bootstrapExperience();
+    installMobileGalleryPanelFlow();
   }, []);
 
   return <PageShell route={initialRouteRef.current} />;

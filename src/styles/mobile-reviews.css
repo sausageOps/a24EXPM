@@ -1,82 +1,45 @@
-/* Mobile-only two-column review rail; desktop and tablet use the legacy review layout. */
-.mobile-review-rail {
-  display: none;
-}
-
-@media (max-width: 767px) {
-  .mobile-review-rail:not([hidden]) {
-    position: relative;
-    z-index: 3;
+/* Mobile reuses the gallery's native two-review Web/Tablet structure and flow. */
+@media screen and (max-width: 767px) {
+  .testimonial_wrap {
     display: flex;
     width: 100%;
     justify-content: center;
-    margin-top: -37svh;
-    padding-block: 0.75rem calc(6.25rem + env(safe-area-inset-bottom, 0px));
-    padding-inline: max(1.5rem, env(safe-area-inset-left, 0px)) max(1.5rem, env(safe-area-inset-right, 0px));
-    color: inherit;
-    background: transparent;
-    pointer-events: none;
+    align-items: center;
+    gap: 0.5em;
+    padding-bottom: 6em;
   }
 
-  .mobile-review__columns {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    align-items: start;
-    gap: clamp(0.625rem, 3vw, 1rem);
-    width: min(100%, 31rem);
-    margin-inline: auto;
-    pointer-events: auto;
-  }
-
-  .mobile-review__column {
-    display: flex;
+  .testimonial {
+    flex: 1 1 0;
+    width: auto;
     min-width: 0;
-    flex-direction: column;
     align-items: center;
-    gap: 0.4rem;
-    text-align: center;
   }
 
-  .mobile-review__stars {
-    display: flex;
-    height: 0.9em;
-    flex: none;
-    align-items: center;
-    justify-content: center;
-    gap: 0.16em;
-    color: currentColor;
-  }
-
-  .mobile-review__star {
-    display: block;
-    width: 0.9em;
-    height: 0.9em;
-    overflow: visible;
-  }
-
-  .mobile-review__star[data-star-status='half'] {
-    clip-path: inset(0 50% 0 0);
-    margin-right: -0.45em;
-  }
-
-  .mobile-review__star[data-star-status='empty'] {
-    opacity: 0.22;
-  }
-
-  .mobile-review__publication,
-  .mobile-review__quotation {
+  .testimonial__text {
     width: 100%;
-    max-width: 100%;
-    margin: 0;
-    overflow-wrap: anywhere;
+    min-width: 0;
+    align-items: center;
   }
 
-  .mobile-review__publication {
-    opacity: 0.72;
+  .testimonial__text > p {
+    width: 100%;
+    min-width: 0;
   }
 
-  .mobile-review__quotation {
-    line-height: 1.35;
-    text-wrap: pretty;
+  /* Give long, fixed two-line quotes a little of the native inter-column gap. */
+  .testimonial__text > div:has(> [data-film-target='review-testimonial']) > [data-film-target='review-testimonial'] {
+    width: calc(100% + 0.25em);
+    max-width: none;
+    margin-inline: -0.125em;
+  }
+
+  /* Keep the shared runtime's two balanced, intentional quote lines intact. */
+  .testimonial__text [data-review-line] {
+    white-space: nowrap;
+  }
+
+  [data-disc-gallery][data-has-reviews='false'] .testimonial_wrap {
+    display: none;
   }
 }
