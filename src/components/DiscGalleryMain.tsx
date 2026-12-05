@@ -1,5 +1,5 @@
 import { Fragment } from 'react';
-import type { ProductionRecord } from '../types/production';
+import type { ProductionRecord, ReviewItem } from '../types/production';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { formatReviewStars, getGalleryCast, productionPath } from '../lib/productions';
 
@@ -26,6 +26,92 @@ function StarIcons() {
         </svg>
       ))}
     </>
+  );
+}
+
+function MobileReviewStars({ stars }: { stars: number }) {
+  const rating = Math.max(0, Math.min(5, stars));
+  const accessibleRating = Number.isInteger(rating) ? rating : rating.toFixed(1);
+  return (
+    <div className="mobile-review__stars" role="img" aria-label={`${accessibleRating} out of 5 stars`}>
+      {[0, 1, 2, 3, 4].map((idx) => {
+        const remaining = rating - idx;
+        const status = remaining >= 1 ? 'full' : remaining >= 0.5 ? 'half' : 'empty';
+        return (
+          <svg
+            key={idx}
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 11 10"
+            aria-hidden="true"
+            focusable="false"
+            data-star-status={status}
+            className="mobile-review__star"
+          >
+            <path d={SITE_CONFIG.svg.starPath} fill="currentColor" />
+          </svg>
+        );
+      })}
+    </div>
+  );
+}
+
+function formatReviewPosition(index: number, total: number) {
+  return `${String(index + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+}
+
+function MobileReviewRail({ items }: { items: ProductionRecord[] }) {
+  const reviews: ReviewItem[] = items[0]?.reviews ?? [];
+  return (
+    <section
+      data-mobile-review-rail=""
+      data-review-count={reviews.length}
+      data-active-review-index="0"
+      aria-label="Production reviews"
+      hidden={!reviews.length}
+      className="mobile-review-rail"
+    >
+      <div className="mobile-review__inner">
+        <div className="mobile-review__slides" aria-live="polite" aria-atomic="true">
+          {reviews.map((review, index) => {
+            const text = review.testimonial.trim().replace(/^[“”\"'‘’]+/, '').replace(/[“”\"'‘’]+$/, '');
+            return (
+              <article
+                key={`${review.publication}-${index}`}
+                data-mobile-review-slide=""
+                data-review-index={index}
+                data-active={index === 0 ? '' : undefined}
+                aria-label={`Review ${index + 1} of ${reviews.length}`}
+                hidden={index !== 0}
+                className="mobile-review__slide"
+              >
+                <MobileReviewStars stars={review.stars} />
+                <p className="mobile-review__publication subheading-xs text-align-center">{review.publication}</p>
+                <p className="mobile-review__quotation heading-xs text-align-center">“{text}”</p>
+              </article>
+            );
+          })}
+        </div>
+        <div className="mobile-review__pagination" role="group" aria-label="Review pagination">
+          <span data-mobile-review-position="" aria-live="polite" className="mobile-review__position">
+            {formatReviewPosition(0, reviews.length)}
+          </span>
+          {reviews.length > 1 && (
+            <div className="mobile-review__dots" role="group" aria-label="Choose a review">
+              {reviews.map((review, index) => (
+                <button
+                  key={`${review.publication}-${index}`}
+                  type="button"
+                  data-mobile-review-index={index}
+                  aria-label={`Show review ${index + 1} of ${reviews.length}`}
+                  aria-current={index === 0 ? 'true' : undefined}
+                  className="mobile-review__dot"
+                />
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
   );
 }
 
@@ -278,6 +364,7 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
           </div>
         </div>
       </section>
+      <MobileReviewRail items={items} />
     </main>
   );
 }

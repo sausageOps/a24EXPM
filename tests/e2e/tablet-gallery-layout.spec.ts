@@ -124,6 +124,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
             infoVisibility: getComputedStyle(document.querySelector('.experience_info')!).visibility,
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
+            mobileReviews: rect('[data-mobile-review-rail]'),
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -136,7 +137,13 @@ test.describe('tablet gallery uses desktop web composition', () => {
           };
         });
 
-        expect(geometry.documentHeight, `${category.name} ${viewport.kind} should not add vertical page scrolling`).toBeLessThanOrEqual(viewport.height);
+        if (viewport.width < 768) {
+          expect(geometry.documentHeight, `${category.name} mobile review rail should scroll below the gallery`).toBeGreaterThan(viewport.height);
+          expect(geometry.mobileReviews).not.toBeNull();
+          expect(geometry.mobileReviews!.height).toBeGreaterThan(0);
+        } else {
+          expect(geometry.documentHeight, `${category.name} ${viewport.kind} should retain its approved no-scroll layout`).toBeLessThanOrEqual(viewport.height);
+        }
         expect(geometry.nav).not.toBeNull();
         expect(geometry.info).not.toBeNull();
         expect(geometry.infoVisibility).toBe('hidden');
@@ -186,9 +193,11 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
         } else {
-          // Mobile remains on its existing bottom-docked navigation and review-free composition.
+          // Mobile keeps its bottom dock; legacy two-column reviews stay hidden
+          // while the new single-column rail flows beneath the full-height gallery.
           expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
           await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
+          await expect(page.locator('[data-mobile-review-rail]')).toBeVisible();
         }
 
         if ([390, 820, 1024, 1440].includes(viewport.width)) {
