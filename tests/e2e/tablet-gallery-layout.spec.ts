@@ -125,6 +125,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
             title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
             mobileReviews: rect('[data-mobile-review-rail]'),
+            mobileReviewQuote: rect('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation'),
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
               const box = element.getBoundingClientRect();
               return { top: box.top, bottom: box.bottom, left: box.left, right: box.right };
@@ -138,9 +139,12 @@ test.describe('tablet gallery uses desktop web composition', () => {
         });
 
         if (viewport.width < 768) {
-          expect(geometry.documentHeight, `${category.name} mobile review rail should scroll below the gallery`).toBeGreaterThan(viewport.height);
+          expect(geometry.documentHeight, `${category.name} mobile document should remain scroll-safe`).toBeGreaterThanOrEqual(viewport.height);
           expect(geometry.mobileReviews).not.toBeNull();
           expect(geometry.mobileReviews!.height).toBeGreaterThan(0);
+          expect(geometry.mobileReviewQuote).not.toBeNull();
+          expect(geometry.mobileReviewQuote!.top).toBeGreaterThan(viewport.height * 0.55);
+          expect(geometry.mobileReviewQuote!.bottom).toBeLessThan(geometry.nav!.top);
         } else {
           expect(geometry.documentHeight, `${category.name} ${viewport.kind} should retain its approved no-scroll layout`).toBeLessThanOrEqual(viewport.height);
         }

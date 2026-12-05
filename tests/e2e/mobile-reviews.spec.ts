@@ -115,10 +115,30 @@ test.describe('mobile swipeable production reviews', () => {
       await waitForAppReady(page);
       const reviewRail = page.locator('[data-mobile-review-rail]');
       await expect(reviewRail).toBeVisible();
-      await reviewRail.scrollIntoViewIfNeeded();
+      const firstQuote = reviewRail.locator('[data-mobile-review-slide]:visible .mobile-review__quotation');
+      await expect(firstQuote).toBeVisible();
+      const geometry = await page.evaluate(() => {
+        const quote = document.querySelector('[data-mobile-review-slide]:not([hidden]) .mobile-review__quotation')!.getBoundingClientRect();
+        const nav = document.querySelector('.nav-bg')!.getBoundingClientRect();
+        return {
+          height: innerHeight,
+          quoteTop: quote.top,
+          quoteBottom: quote.bottom,
+          navTop: nav.top,
+          scrollWidth: document.documentElement.scrollWidth,
+          clientWidth: document.documentElement.clientWidth,
+          scrollHeight: document.documentElement.scrollHeight,
+        };
+      });
+      expect(geometry.quoteTop).toBeGreaterThan(geometry.height * 0.55);
+      expect(geometry.quoteBottom).toBeLessThan(geometry.navTop);
+      expect(geometry.navTop).toBeGreaterThan(geometry.height * 0.8);
+      expect(geometry.scrollWidth).toBe(geometry.clientWidth);
+      expect(geometry.scrollHeight).toBeGreaterThanOrEqual(geometry.height);
       await page.waitForTimeout(300);
+      await page.screenshot({ path: `test-results/mobile-reviews-${viewport.width}x${viewport.height}.png` });
       await page.screenshot({
-        path: `test-results/mobile-reviews-${viewport.width}x${viewport.height}.png`,
+        path: `test-results/mobile-reviews-full-${viewport.width}x${viewport.height}.png`,
         fullPage: true,
       });
       expect(catalog.films[0].reviews.length).toBeGreaterThan(0);
