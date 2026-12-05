@@ -1,6 +1,5 @@
-/* Mobile reuses the gallery's native two-review Web/Tablet structure and flow. */
+/* Mobile reviews flank the existing, viewport-centered disc without changing the rail. */
 @media screen and (max-width: 767px) {
-  /* The review is the bottom flex child; trim ~30% of the measured 122–139px rail-to-review gap in flow. */
   .hero {
     height: 100svh;
   }
@@ -11,19 +10,83 @@
   }
 
   .testimonial_wrap {
-    display: flex;
+    /* The active mobile disc is about 72vw across; keep both review gaps balanced. */
+    --mobile-review-gap: clamp(0px, min(10svh, calc(50svh - 36vw - 11rem)), 10svh);
+    position: absolute;
+    inset: 0 0 auto;
     width: 100%;
-    justify-content: center;
-    align-items: center;
-    gap: 0.5em;
-    padding-bottom: 6em;
+    height: 100svh;
+    display: block;
+    margin: 0;
+    padding: 0;
   }
 
   .testimonial {
-    flex: 1 1 0;
-    width: auto;
+    position: absolute;
+    left: 50%;
+    width: min(calc(100% - 2rem), 24rem);
+    max-width: 24rem;
     min-width: 0;
+    flex: 0 1 auto;
     align-items: center;
+    transform: translateX(-50%);
+  }
+
+  /* The review above the disc reads quote, source, then rating. */
+  .testimonial:nth-child(1) {
+    top: auto;
+    bottom: calc(50% + 36vw + var(--mobile-review-gap));
+  }
+
+  .testimonial:nth-child(1) > .testimonial__text {
+    order: 1;
+  }
+
+  /* The runtime wraps each data target in a mask, so order the mask flex item. */
+  .testimonial:nth-child(1) > :has(> .testimonial__stars) {
+    order: 2;
+  }
+
+  .testimonial:nth-child(1) .testimonial__text > :is(
+      [data-film-target='review-testimonial'],
+      :has(> [data-film-target='review-testimonial'])
+    ) {
+    order: 0;
+  }
+
+  .testimonial:nth-child(1) .testimonial__text > :is(
+      [data-film-target='review-publication'],
+      :has(> [data-film-target='review-publication'])
+    ) {
+    order: 1;
+  }
+
+  /* The review below the disc intentionally uses the opposite field order. */
+  .testimonial:nth-child(2) {
+    top: calc(50% + 36vw + var(--mobile-review-gap));
+    bottom: auto;
+  }
+
+  .testimonial:nth-child(2) > :has(> .testimonial__stars) {
+    order: 0;
+  }
+
+  .testimonial:nth-child(2) > .testimonial__text {
+    order: 1;
+  }
+
+  .testimonial:nth-child(2) .testimonial__text > :is(
+      [data-film-target='review-publication'],
+      :has(> [data-film-target='review-publication'])
+    ) {
+    order: 0;
+  }
+
+  .testimonial:nth-child(2) .testimonial__text > :is(
+      [data-film-target='review-testimonial'],
+      :has(> [data-film-target='review-testimonial'])
+    ) {
+    order: 1;
   }
 
   .testimonial__text {
@@ -37,7 +100,7 @@
     min-width: 0;
   }
 
-  /* Give long, fixed two-line quotes a little of the native inter-column gap. */
+  /* Preserve the existing quote-box allowance for balanced, fixed two-line text. */
   .testimonial__text > div:has(> [data-film-target='review-testimonial']) > [data-film-target='review-testimonial'] {
     width: calc(100% + 0.25em);
     max-width: none;

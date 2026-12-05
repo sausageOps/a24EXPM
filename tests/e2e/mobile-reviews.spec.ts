@@ -4,17 +4,13 @@ const VIEWPORTS = [
   { width: 390, height: 844 },
   { width: 375, height: 812 },
   { width: 430, height: 932 },
+  { width: 375, height: 667 },
+  { width: 375, height: 568 },
 ] as const;
 
 const reviews = '.testimonial_wrap > .testimonial';
 const publicationTarget = '[data-film-target="review-publication"]';
 const quoteTarget = '[data-film-target="review-testimonial"]';
-const ORIGINAL_REVIEW_TOP: Record<number, number> = {
-  375: 645.59375,
-  390: 670.96875,
-  430: 741.203125,
-};
-
 async function addReviewFlowProbe(page: import('@playwright/test').Page) {
   await page.addInitScript(() => {
     const state: { before?: { top: number; height: number }; after?: { top: number; height: number } } = {};
@@ -33,7 +29,7 @@ async function addReviewFlowProbe(page: import('@playwright/test').Page) {
   });
 }
 
-test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
+test.describe('mobile reviews frame the active disc without changing the rail', () => {
   test.use({ viewport: VIEWPORTS[0], isMobile: true, hasTouch: true });
 
   test('preserves both native review slots, shared production updates, and empty state', async ({ page, catalog, runtimeErrors }) => {
@@ -103,7 +99,7 @@ test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
     expect(runtimeErrors.consoleErrors).toEqual([]);
   });
 
-  test('captures native review flow, exact two-line quotes, and stable preloader placement at all phone sizes', async ({ page, catalog }) => {
+  test('matches the distinct reference order with balanced spacing and no overlap at phone sizes', async ({ page, catalog }) => {
     test.setTimeout(360_000);
     for (const viewport of VIEWPORTS) {
       await page.setViewportSize(viewport);
@@ -116,17 +112,42 @@ test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
       await expect(columns).toHaveCount(2);
       await expect(columns.locator(`${quoteTarget} [data-review-line]`)).toHaveCount(4);
 
+      // Let the existing review entrance transition finish before comparing the composition.
+      await page.waitForTimeout(1_400);
+
       const geometry = await page.evaluate(() => {
         const wrap = document.querySelector<HTMLElement>('.testimonial_wrap')!;
-        const columns = Array.from(wrap.querySelectorAll<HTMLElement>(':scope > .testimonial'));
-        const quotes = columns.map((column) => column.querySelector<HTMLElement>(`${'[data-film-target="review-testimonial"]'}`)!);
+        const cards = Array.from(wrap.querySelectorAll<HTMLElement>(':scope > .testimonial'));
         const nav = document.querySelector<HTMLElement>('.nav-bg')!;
         const box = (element: Element) => {
           const rect = element.getBoundingClientRect();
           return { top: rect.top, bottom: rect.bottom, left: rect.left, right: rect.right, width: rect.width, height: rect.height };
         };
-        const quoteLines = quotes.map((quote) => Array.from(quote.querySelectorAll<HTMLElement>('[data-review-line]')).map(box));
+        const reviews = cards.map((card) => {
+          const quote = card.querySelector<HTMLElement>('[data-film-target="review-testimonial"]')!;
+          const publication = card.querySelector<HTMLElement>('[data-film-target="review-publication"]')!;
+          const stars = card.querySelector<HTMLElement>('.testimonial__stars')!;
+          return {
+            card: box(card),
+            quote: box(quote),
+            publication: box(publication),
+            stars: box(stars),
+            quoteLines: Array.from(quote.querySelectorAll<HTMLElement>('[data-review-line]')).map(box),
+            quoteFontSize: getComputedStyle(quote).fontSize,
+            publicationFontSize: getComputedStyle(publication).fontSize,
+            quoteFamily: getComputedStyle(quote).fontFamily,
+            quoteWeight: getComputedStyle(quote).fontWeight,
+            quoteLineHeight: getComputedStyle(quote).lineHeight,
+            starFontSize: getComputedStyle(stars).fontSize,
+            starLabel: stars.getAttribute('aria-label'),
+          };
+        });
+        const discCenterY = innerHeight / 2;
+        // Conservative mobile disc envelope; the rail itself remains untouched.
+        const discHalfHeight = innerWidth * 0.36;
+        const discBounds = { top: discCenterY - discHalfHeight, bottom: discCenterY + discHalfHeight };
         const state = (window as unknown as { __reviewFlowProbe?: { before?: { top: number; height: number }; after?: { top: number; height: number } } }).__reviewFlowProbe;
+        const textStyle = getComputedStyle(cards[0].querySelector<HTMLElement>('.testimonial__text')!);
         return {
           viewport: { width: innerWidth, height: innerHeight },
           documentWidth: document.documentElement.scrollWidth,
@@ -137,57 +158,66 @@ test.describe('mobile reviews reuse the Web and Tablet gallery layout', () => {
           canvasFrame: box(document.querySelector<HTMLElement>('[data-disc-canvas]')!),
           wrapPosition: getComputedStyle(wrap).position,
           wrapTransform: getComputedStyle(wrap).transform,
-          columnBoxes: columns.map(box),
-          quoteBoxes: quotes.map(box),
-          quoteLines,
-          quoteFontSizes: quotes.map((quote) => getComputedStyle(quote).fontSize),
-          publicationFontSizes: columns.map((column) => getComputedStyle(column.querySelector<HTMLElement>(`[data-film-target="review-publication"]`)!).fontSize),
-          quoteFamilies: quotes.map((quote) => getComputedStyle(quote).fontFamily),
-          quoteWeights: quotes.map((quote) => getComputedStyle(quote).fontWeight),
-          quoteLineHeights: quotes.map((quote) => getComputedStyle(quote).lineHeight),
-          starFontSizes: columns.map((column) => getComputedStyle(column.querySelector<HTMLElement>('.testimonial__stars')!).fontSize),
-          starLabels: columns.map((column) => column.querySelector('.testimonial__stars')!.getAttribute('aria-label')),
-          nativeSpacing: {
-            wrapperGap: Number.parseFloat(getComputedStyle(wrap).gap),
-            wrapperFont: Number.parseFloat(getComputedStyle(wrap).fontSize),
-            cardGap: Number.parseFloat(getComputedStyle(columns[0]).gap),
-            cardFont: Number.parseFloat(getComputedStyle(columns[0]).fontSize),
-            textGap: Number.parseFloat(getComputedStyle(columns[0].querySelector<HTMLElement>('.testimonial__text')!).gap),
-            textFont: Number.parseFloat(getComputedStyle(columns[0].querySelector<HTMLElement>('.testimonial__text')!).fontSize),
+          reviews,
+          discBounds,
+          reviewGaps: {
+            upper: discBounds.top - reviews[0].card.bottom,
+            lower: reviews[1].card.top - discBounds.bottom,
           },
           nav: box(nav),
           flowProbe: state,
-          overflow: Array.from(wrap.querySelectorAll<HTMLElement>('[data-review-line]')).some((line) => line.getBoundingClientRect().width > line.parentElement!.getBoundingClientRect().width + 1),
+          nativeSpacing: {
+            cardGap: Number.parseFloat(getComputedStyle(cards[0]).gap),
+            cardFont: Number.parseFloat(getComputedStyle(cards[0]).fontSize),
+            textGap: Number.parseFloat(textStyle.gap),
+            textFont: Number.parseFloat(textStyle.fontSize),
+          },
+          overflow: Array.from(wrap.querySelectorAll<HTMLElement>('[data-review-line]')).some(
+            (line) => line.getBoundingClientRect().width > line.parentElement!.getBoundingClientRect().width + 1
+          ),
         };
       });
 
-      expect(geometry.wrapPosition).toBe('static');
+      expect(geometry.wrapPosition).toBe('absolute');
       expect(geometry.wrapTransform).toBe('none');
+      expect(geometry.wrap.top).toBe(0);
+      expect(geometry.wrap.height).toBe(viewport.height);
       expect(geometry.heroFrame.height).toBe(viewport.height);
       expect(geometry.canvasFrame.height).toBe(viewport.height);
       expect(geometry.experienceFrame.height).toBeCloseTo(viewport.height * 0.955, 0);
-      expect(geometry.wrap.top).toBeCloseTo(ORIGINAL_REVIEW_TOP[viewport.width] - viewport.height * 0.045, 0);
       expect(geometry.documentWidth).toBe(viewport.width);
       expect(geometry.documentHeight).toBeGreaterThanOrEqual(viewport.height);
-      expect(geometry.columnBoxes[0].right).toBeLessThan(geometry.columnBoxes[1].left);
-      expect(geometry.columnBoxes[0].width).toBeGreaterThan(0);
-      expect(geometry.columnBoxes[1].width).toBeGreaterThan(0);
-      expect(geometry.quoteBoxes.every((quote) => quote.bottom < geometry.nav.top)).toBe(true);
+      expect(geometry.reviews[0].card.width).toBeGreaterThan(0);
+      expect(geometry.reviews[1].card.width).toBeGreaterThan(0);
+      expect(Math.abs((geometry.reviews[0].card.left + geometry.reviews[0].card.right) / 2 - viewport.width / 2)).toBeLessThanOrEqual(1);
+      expect(Math.abs((geometry.reviews[1].card.left + geometry.reviews[1].card.right) / 2 - viewport.width / 2)).toBeLessThanOrEqual(1);
+      expect(geometry.reviews[0].quote.bottom).toBeLessThanOrEqual(geometry.reviews[0].publication.top + 1);
+      expect(geometry.reviews[0].publication.bottom).toBeLessThanOrEqual(geometry.reviews[0].stars.top + 1);
+      expect(geometry.reviews[1].stars.bottom).toBeLessThanOrEqual(geometry.reviews[1].publication.top + 1);
+      expect(geometry.reviews[1].publication.bottom).toBeLessThanOrEqual(geometry.reviews[1].quote.top + 1);
+      expect(geometry.reviews[0].card.bottom).toBeLessThanOrEqual(geometry.reviews[1].card.top);
+      expect(geometry.reviewGaps.upper).toBeGreaterThanOrEqual(-1);
+      expect(geometry.reviewGaps.lower).toBeGreaterThanOrEqual(-1);
+      expect(Math.abs(geometry.reviewGaps.upper - geometry.reviewGaps.lower)).toBeLessThanOrEqual(1);
+      expect(geometry.reviews[1].card.bottom).toBeLessThan(geometry.nav.top);
       expect(geometry.overflow).toBe(false);
-      expect(geometry.nativeSpacing.wrapperGap / geometry.nativeSpacing.wrapperFont).toBeCloseTo(0.5, 3);
       expect(geometry.nativeSpacing.cardGap / geometry.nativeSpacing.cardFont).toBeCloseTo(1.625, 3);
       expect(geometry.nativeSpacing.textGap / geometry.nativeSpacing.textFont).toBeCloseTo(0.325, 3);
-      for (let index = 0; index < 2; index += 1) {
-        expect(geometry.quoteLines[index]).toHaveLength(2);
-        expect(geometry.quoteFontSizes[index]).toBe(geometry.quoteFontSizes[0]);
-        expect(geometry.publicationFontSizes[index]).toBe(geometry.publicationFontSizes[0]);
-        expect(geometry.quoteFamilies[index]).toBe(geometry.quoteFamilies[0]);
-        expect(geometry.quoteWeights[index]).toBe(geometry.quoteWeights[0]);
-        expect(geometry.quoteLines[index].every((line) => line.width <= geometry.quoteBoxes[index].width + 1)).toBe(true);
-        expect(geometry.quoteBoxes[index].top).toBeGreaterThan(geometry.wrap.top);
-        expect(geometry.quoteBoxes[index].bottom).toBeLessThan(geometry.nav.top);
+      for (const review of geometry.reviews) {
+        expect(review.quoteLines).toHaveLength(2);
+        expect(review.quoteLines.every((line) => line.width <= review.quote.width + 1)).toBe(true);
+        expect(review.quote.top).toBeGreaterThanOrEqual(geometry.wrap.top);
+        expect(review.quote.bottom).toBeLessThan(geometry.nav.top);
       }
-      expect(geometry.starLabels).toEqual(catalog.films[0].reviews.slice(0, 2).map((review) => `${review.stars} out of 5 stars`));
+      expect(geometry.reviews[0].quoteFontSize).toBe(geometry.reviews[1].quoteFontSize);
+      expect(geometry.reviews[0].publicationFontSize).toBe(geometry.reviews[1].publicationFontSize);
+      expect(geometry.reviews[0].quoteFamily).toBe(geometry.reviews[1].quoteFamily);
+      expect(geometry.reviews[0].quoteWeight).toBe(geometry.reviews[1].quoteWeight);
+      expect(geometry.reviews[0].quoteLineHeight).toBe(geometry.reviews[1].quoteLineHeight);
+      expect(geometry.reviews[0].starFontSize).toBe(geometry.reviews[1].starFontSize);
+      expect(geometry.reviews.map((review) => review.starLabel)).toEqual(
+        catalog.films[0].reviews.slice(0, 2).map((review) => `${review.stars} out of 5 stars`)
+      );
       expect(geometry.flowProbe?.before).toBeDefined();
       expect(geometry.flowProbe?.after).toBeDefined();
       expect(Math.abs(geometry.flowProbe!.before!.top - geometry.flowProbe!.after!.top)).toBeLessThanOrEqual(1);
