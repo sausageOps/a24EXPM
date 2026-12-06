@@ -184,6 +184,9 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
                   </p>
                 </div>
               </div>
+              {/* Mobile-only layout stand-in for the CD rail: lets the three-part
+                  composition centre itself from real element bounding boxes. */}
+              <div className="disc-slot" aria-hidden="true"></div>
               <div data-review-target-item="" data-review-status={rev1 ? undefined : 'empty'} className="testimonial">
                 <div data-film-target="review-stars" className="testimonial__stars">
                   <StarIcons />
