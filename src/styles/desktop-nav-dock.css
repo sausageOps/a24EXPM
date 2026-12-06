@@ -1,0 +1,122 @@
+/* Desktop uses the same floating, expandable stamp dock as the tablet nav.
+   The existing navigation runtime owns its reveal, width and Index state. */
+@media screen and (min-width: 1025px) {
+  .nav {
+    --nav-dock-height: 3.5em;
+    --nav-dock-inset: 1em;
+    --nav-dock-radius: 0;
+    --nav-open-height: min(25em, calc(var(--vh, 1vh) * 62));
+    --nav-dock-list-gap: 2.25em;
+    --nav-dock-open-width: min(100%, max(var(--nav-dock-width, 100%), 23.75em));
+    padding: var(--nav-dock-inset) var(--nav-dock-inset) 0;
+    top: 0;
+    bottom: auto;
+  }
+
+  .nav-container {
+    padding-right: 1.25em;
+    padding-left: 1.25em;
+  }
+
+  .nav-inner {
+    z-index: 2;
+    height: var(--nav-dock-height);
+    align-items: center;
+    padding-top: 0;
+  }
+
+  .nav-bg {
+    width: var(--nav-dock-width, 100%);
+    max-width: 100%;
+    height: var(--nav-dock-height);
+    border-radius: var(--nav-dock-radius);
+    inset: 0 0 auto;
+    transform: none;
+    transition: height var(--nav-close-duration) var(--nav-ease), width var(--nav-close-duration) var(--nav-ease);
+  }
+
+  .nav[data-nav-dropdown="open"] .nav-bg {
+    width: var(--nav-dock-open-width);
+  }
+
+  .nav-center {
+    z-index: auto;
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+    height: auto;
+    position: static;
+    transform: none;
+  }
+
+  .nav-center__list {
+    width: calc(var(--nav-dock-width, 100%) - 1em);
+    max-width: 100%;
+    height: auto;
+    transition: width var(--nav-close-duration) var(--nav-ease);
+    flex-flow: row;
+    justify-content: center;
+    align-items: center;
+    gap: .25em;
+    margin-right: auto;
+    margin-left: auto;
+    padding-top: 0;
+    overflow: visible;
+  }
+
+  .nav[data-nav-dropdown="open"] .nav-center__list {
+    width: calc(var(--nav-dock-open-width) - 1em);
+    transition-duration: var(--nav-open-duration);
+  }
+
+  .nav-center__list > li:first-child,
+  .nav-center__list > li:last-of-type {
+    flex: 1 1 0;
+    align-items: center;
+    min-width: 0;
+    display: flex;
+  }
+
+  .nav-center__list > li:first-child > *,
+  .nav-center__list > li:last-of-type > * {
+    flex: none;
+    max-width: none;
+  }
+
+  .nav-center__list > li:first-child { justify-content: flex-start; margin-right: 0; }
+  .nav-center__list > li:last-of-type { justify-content: flex-end; margin-left: 0; }
+  .nav-link { justify-content: center; width: auto; padding: .25em .75em; }
+  .nav-link__label { font-size: 1em; }
+  .nav-link:has([data-nav-label]) { padding-top: 0; padding-bottom: 0; }
+  [data-nav-label] { --nav-label-pad: .35em; }
+
+  .nav-dropdown {
+    width: calc(100% + 1em);
+    padding: var(--nav-dock-list-gap) 0 0;
+    margin: 0;
+    position: absolute;
+    inset: 100% auto auto 50%;
+    transform: translate(-50%);
+  }
+
+  [data-dropdown-toggle="open"] + .nav-dropdown {
+    height: calc(var(--nav-open-height) - var(--nav-dock-height));
+  }
+
+  .nav-dropdown__overflow,
+  .nav-dropdown__overflow-inner { height: 100%; display: block; }
+  .nav-dropdown__content { grid-template-columns: none; padding-top: 2.25em; padding-bottom: .75em; display: block; }
+  .nav-dropdown__content-li { max-width: 16em; margin-right: auto; margin-left: auto; padding: 0 0 .75em; }
+  .nav-dropdown__link { aspect-ratio: auto; flex-flow: column; height: auto; padding: .625em .5em; }
+  .nav-dropdown__link-label { font-size: 1em; }
+  .nav-dropdown__scrollbar {
+    --nav-dock-scrollbar-height: 7.25em;
+    inset: calc(var(--nav-open-height) / 2 - var(--nav-dock-scrollbar-height) / 2) .375em auto auto;
+    width: .5em;
+    height: var(--nav-dock-scrollbar-height);
+  }
+  .nav-link__dropdown-icon { transform: rotate(180deg); }
+  [data-dropdown-toggle="open"] .nav-link__dropdown-icon { transform: rotate(0); }
+  .nav[data-nav-revealing="true"] .nav-bg,
+  .nav[data-nav-revealing="true"] .nav-center__list { transition-duration: var(--nav-open-duration); }
+}
