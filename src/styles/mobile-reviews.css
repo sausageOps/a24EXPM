@@ -1,4 +1,24 @@
-/* Mobile reviews flank the existing, viewport-centered disc without changing the rail. */
+/* Mobile reviews flank the existing, viewport-centered disc without changing the rail.
+ *
+ * The upper review, the CD rail slot and the lower review form ONE combined
+ * composition: `.testimonial_wrap` lays them out as a flex column that the
+ * browser centres with `justify-content: center`, using the real bounding box
+ * of every element (`.disc-slot` stands in for the rail). The gap between all
+ * three parts is the same `--mobile-review-gap`, so:
+ *   - the space above the upper review equals the space below the lower
+ *     review (the whole group — not just the disc — sits in the middle of the
+ *     viewport), and
+ *   - the upper review-to-slot gap equals the slot-to-lower-review gap.
+ * Everything is derived from the viewport and the measured boxes, so it
+ * re-flows automatically for any phone size, orientation or review length.
+ * The bottom navigation stays fixed and does not reserve space here.
+ */
+
+/* Outside mobile the rail slot must not take part in the Web/Tablet layout. */
+.disc-slot {
+  display: none;
+}
+
 @media screen and (max-width: 767px) {
   .hero {
     height: 100svh;
@@ -16,28 +36,41 @@
     inset: 0 0 auto;
     width: 100%;
     height: 100svh;
-    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: var(--mobile-review-gap);
     margin: 0;
     padding: 0;
   }
 
   .testimonial {
-    position: absolute;
-    left: 50%;
-    width: min(calc(100% - 2rem), 24rem);
+    width: min(calc(100% - 1rem), 24rem);
     max-width: 24rem;
     min-width: 0;
-    flex: 0 1 auto;
+    /* Never compress: an overflowing composition stays rigid and recentres. */
+    flex: none;
     align-items: center;
-    transform: translateX(-50%);
+  }
+
+  /* Invisible stand-in for the CD rail so the three parts are laid out from
+     actual element boxes. Sized to the rail's existing 72vw envelope. */
+  .disc-slot {
+    display: block;
+    flex: none;
+    width: 100%;
+    height: 72vw;
+    pointer-events: none;
+  }
+
+  /* The rail renders slightly above the optical centre; align its painted
+     position with the slot so both internal gaps match on screen. */
+  [data-disc-canvas] {
+    transform: translateY(var(--mc-disc-shift, 0px));
   }
 
   /* The review above the disc reads quote, source, then rating. */
-  .testimonial:nth-child(1) {
-    top: auto;
-    bottom: calc(50% + 36vw + var(--mobile-review-gap));
-  }
-
   .testimonial:nth-child(1) > .testimonial__text {
     order: 1;
   }
@@ -61,28 +94,24 @@
     order: 1;
   }
 
-  /* The review below the disc intentionally uses the opposite field order. */
-  .testimonial:nth-child(2) {
-    top: calc(50% + 36vw + var(--mobile-review-gap));
-    bottom: auto;
-  }
-
-  .testimonial:nth-child(2) > :has(> .testimonial__stars) {
+  /* The review below the disc intentionally uses the opposite field order.
+     The disc slot is the second child, so the lower review is the third. */
+  .testimonial:nth-child(3) > :has(> .testimonial__stars) {
     order: 0;
   }
 
-  .testimonial:nth-child(2) > .testimonial__text {
+  .testimonial:nth-child(3) > .testimonial__text {
     order: 1;
   }
 
-  .testimonial:nth-child(2) .testimonial__text > :is(
+  .testimonial:nth-child(3) .testimonial__text > :is(
       [data-film-target='review-publication'],
       :has(> [data-film-target='review-publication'])
     ) {
     order: 0;
   }
 
-  .testimonial:nth-child(2) .testimonial__text > :is(
+  .testimonial:nth-child(3) .testimonial__text > :is(
       [data-film-target='review-testimonial'],
       :has(> [data-film-target='review-testimonial'])
     ) {
