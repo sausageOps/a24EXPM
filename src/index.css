@@ -1,3 +1,11 @@
 @import './styles/site.css';
 @import './styles/tablet-gallery.css';
 @import './styles/mobile-reviews.css';
+@import './styles/mobile-nav-stamp.css';
+@import './styles/desktop-nav-dock.css';
+
+/* Center the complete Index scrollbar within the left gutter. */
+.nav-dropdown__scrollbar {
+  left: 1.6875em;
+  right: auto;
+}

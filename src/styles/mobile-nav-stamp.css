@@ -1,0 +1,55 @@
+/* Postage-stamp perforation for the navigation's expandable surface.
+ *
+ * The visible white surface of the mobile navigation is `.nav-bg` (an empty
+ * div; all labels, icons and interactions live in `.nav-inner` and are
+ * untouched). Masking only `.nav-bg` punches genuine semicircular cut-ins
+ * along all four edges so the page behind shows through, while preserving
+ * width, height, position, typography, colours and animations exactly.
+ *
+ * Fixed-pixel scallops (radius / pitch) tile with `repeat-x` / `repeat-y`
+ * and are centred, so the pattern stays evenly spaced and symmetrical at
+ * any mobile width without stretching: wider bars simply get more scallops.
+ * The same mask covers the expanded dropdown panel (`.nav-bg` grows in
+ * height when open), matching the perforated panel reference.
+ *
+ * On desktop, the same surface is used by the floating expandable dock.
+ */
+@media screen and (max-width: 1024px) {
+  .nav-bg {
+    /* Equivalent centered positioning avoids resampling the masked surface
+       through a fractional translate, which leaves a rectangular fringe. */
+    left: 0;
+    right: 0;
+    transform: none;
+  }
+}
+
+@media screen {
+  .nav-bg {
+    /* Composite the masked surface as one layer, including at fractional DPRs. */
+    will-change: transform;
+    --stamp-r: 4px;
+    --stamp-p: 14px;
+    /* Extend each mask tile past the surface by one pixel while keeping
+       circle centers on its edge. This avoids fractional-size raster seams
+       during the dock's width and height transitions. */
+    -webkit-mask-image:
+      radial-gradient(circle var(--stamp-r) at 50% 1px, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at 50% calc(100% - 1px), transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at 1px 50%, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at calc(100% - 1px) 50%, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r));
+    mask-image:
+      radial-gradient(circle var(--stamp-r) at 50% 1px, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at 50% calc(100% - 1px), transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at 1px 50%, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r)),
+      radial-gradient(circle var(--stamp-r) at calc(100% - 1px) 50%, transparent calc(var(--stamp-r) - 0.5px), black var(--stamp-r));
+    -webkit-mask-size: var(--stamp-p) calc(100% + 2px), var(--stamp-p) calc(100% + 2px), calc(100% + 2px) var(--stamp-p), calc(100% + 2px) var(--stamp-p);
+    mask-size: var(--stamp-p) calc(100% + 2px), var(--stamp-p) calc(100% + 2px), calc(100% + 2px) var(--stamp-p), calc(100% + 2px) var(--stamp-p);
+    -webkit-mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+    mask-repeat: repeat-x, repeat-x, repeat-y, repeat-y;
+    -webkit-mask-position: center top -1px, center bottom -1px, left -1px center, right -1px center;
+    mask-position: center top -1px, center bottom -1px, left -1px center, right -1px center;
+    -webkit-mask-composite: source-in, source-in, source-in;
+    mask-composite: intersect, intersect, intersect;
+  }
+}
