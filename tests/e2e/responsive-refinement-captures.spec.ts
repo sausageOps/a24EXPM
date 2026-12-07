@@ -16,10 +16,18 @@ test('capture restored review typography at Web and Tablet sizes', async ({ page
       return nav?.getAttribute('data-navigation-init') === 'true' && !nav.hasAttribute('data-nav-revealing');
     });
     await page.evaluate(() => document.fonts.ready);
-    const info = page.locator('.experience_info');
-    await expect(info).toHaveCSS('visibility', 'hidden');
-    const navTop = await page.locator('.nav').evaluate((nav) => nav.getBoundingClientRect().top);
-    expect(navTop).toBeLessThanOrEqual(1);
+    await expect(page.locator('.experience_info')).toHaveCount(0);
+    await expect(page.locator('[data-film-target="title"], [data-optional-gallery-field]')).toHaveCount(0);
+    if (viewport.width <= 1024) {
+      const navBox = await page.locator('.nav').boundingBox();
+      expect(navBox).not.toBeNull();
+      expect(navBox!.y).toBeGreaterThan(viewport.height * 0.8);
+      expect(navBox!.y + navBox!.height).toBeLessThanOrEqual(viewport.height + 1);
+    } else {
+      await expect.poll(() => page.locator('.nav').evaluate((nav) => nav.getBoundingClientRect().top), {
+        timeout: 45_000,
+      }).toBeLessThanOrEqual(1);
+    }
     await page.screenshot({ path: `test-results/review-text-restored-${viewport.width}x${viewport.height}.png`, fullPage: false });
   }
 });

@@ -53,7 +53,7 @@ source — see [CONTENT_ARCHITECTURE.md](CONTENT_ARCHITECTURE.md).
 | Detail route prefix (`/production`) | **hardcoded** in each `gallery.detailUrl` | every record | `SITE_CONFIG.routes.production` via `productionPath()` |
 | Gallery screen-reader headings | **config** | `DiscGalleryMain` | unchanged |
 | Gallery cast limit (5) | **implicit** — hidden in the shorter `gallery.starring` lists | gallery | `SITE_CONFIG.gallery.castLimit` |
-| Credit / metadata labels (`DIRECTED BY`, `WRITTEN BY`, `STARRING`, `YEAR`, `GENRE`, `LANGUAGES`, `RUNTIME`, `EPISODES`) | **hardcoded** — in every record (`creditGroups[].label`, `metadata[].label`) *and* in `DiscGalleryMain` JSX (`DIRECTED BY`, `YEAR`, `STARRING`) | detail page, gallery hero | `SITE_CONFIG.labels.credits.*` / `labels.metadata.*` |
+| Credit / metadata labels (`DIRECTED BY`, `WRITTEN BY`, `STARRING`, `YEAR`, `GENRE`, `LANGUAGES`, `RUNTIME`, `EPISODES`) | **hardcoded** — in every record (`creditGroups[].label`, `metadata[].label`) | detail page | `SITE_CONFIG.labels.credits.*` / `labels.metadata.*` |
 | CTA labels (`WATCH ONLINE`, `GET IN BLU-RAY`) | **hardcoded per record** (24×) | detail page | `SITE_CONFIG.labels.links.*` |
 | Production-page labels (`WATCH TRAILER`, `UP NEXT`, `Next production`, shelf link aria-label) | **hardcoded in JSX** | `ProductionMain` | `SITE_CONFIG.labels.production.*` |
 | Lightbox labels (`TAP FOR SOUND`, `CLOSE`, `PAUSE`, `SOUND`, `MAXIMIZE`, `00:00 / 00:00`) | **hardcoded in JSX**; `PAUSE`/`PLAY`/`OFFLINE` and `MAXIMIZE`/`MINIMIZE` additionally **hardcoded inside the runtime** | `TrailerLightbox`, `experienceCore.js` | initial labels from `SITE_CONFIG.labels.lightbox.*`; the runtime-owned five stay literals in the runtime — `validate:content` guards against drift (closure item 2, Phase 3 limitation) |
@@ -69,7 +69,7 @@ DOM contract the React components emit:
 | Runtime reads | Emitted by | Driven by |
 | --- | --- | --- |
 | `[data-film-item]` → `[data-film-field="title \| directors \| year \| starring \| disc-art-url \| disc-art-alt \| detail-url"]`, `[data-review-source-item]` → `review-publication \| review-testimonial \| review-stars` | `DiscGalleryMain` | `PRODUCTIONS` filtered by category |
-| `[data-film-target="title \| primary-credit \| year \| starring \| review-*"]` (hero panel, rewritten as the gallery rotates) | `DiscGalleryMain` | lead record |
+| `[data-film-target="review-*"]` (review slots, rewritten as the gallery rotates); the upper-left production-details panel is removed | `DiscGalleryMain` | lead record reviews |
 | `[data-film-scroll]` (Index dropdown → scroll gallery to that title) | `Navbar` | `title` |
 | `[data-trailer-src]`, `[data-trailer-still]`, `[data-trailer-quote-btn]` | `ProductionMain` | `getTrailerSource()`, `artwork.trailerPoster` |
 | `[data-scroll-next-list]` → `[data-scroll-next-item]` → `data-scroll-next-field="title \| type \| disc-art-url \| slug \| year \| genre \| runtime"` | `ProductionMain` | `getCategoryRoster()` |

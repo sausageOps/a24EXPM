@@ -259,7 +259,7 @@ async function evaluateContentRecord(page, route) {
     }
     return {
       route,
-      leadTitle: clean(document.querySelector('[data-film-target="title"]')?.textContent),
+      leadTitle: clean(document.querySelector('[data-film-item][data-film-status="active"] [data-film-field="title"]')?.textContent),
       heroHeading: clean(document.querySelector('h1')?.textContent),
       filmItems: Array.from(document.querySelectorAll('[data-film-item]')).map((el) => {
         const field = (name) =>
@@ -486,7 +486,7 @@ async function main() {
         await page.keyboard.press('ArrowRight');
         await advance(page, 8_000);
         const title = await page
-          .locator('[data-film-target="title"]')
+          .locator('[data-film-item][data-film-status="active"] [data-film-field="title"]')
           .first()
           .textContent();
         return { leadTitle: (title ?? '').trim() };
@@ -555,7 +555,7 @@ async function main() {
         });
         await advance(page, 3200);
         const title = await page
-          .locator('[data-film-target="title"]')
+          .locator('[data-film-item][data-film-status="active"] [data-film-field="title"]')
           .first()
           .textContent();
         return { leadTitle: (title ?? '').trim() };

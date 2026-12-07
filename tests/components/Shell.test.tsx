@@ -301,17 +301,19 @@ describe('PageShell', () => {
   it('renders the films gallery with the film roster at "/"', () => {
     const { container } = render(<PageShell route={resolveRoute('/')} />);
     expect(container.querySelectorAll('[data-film-item]')).toHaveLength(12);
-    expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent(
+    expect(container.querySelector('[data-film-item] [data-film-field="title"]')).toHaveTextContent(
       FILMS[0].title
     );
+    expect(container.querySelector('.experience_info')).toBeNull();
     expect(container.querySelector('[data-scroll-next]')).toBeNull();
   });
 
   it('renders the television gallery with the television roster', () => {
     const { container } = render(<PageShell route={resolveRoute('/television')} />);
-    expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent(
+    expect(container.querySelector('[data-film-item] [data-film-field="title"]')).toHaveTextContent(
       TELEVISION[0].title
     );
+    expect(container.querySelector('.experience_info')).toBeNull();
     const nav = container.querySelector('nav') as HTMLElement;
     expect(within(nav).getByRole('link', { name: 'Television' })).toHaveAttribute(
       'aria-current',

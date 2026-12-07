@@ -1,4 +1,3 @@
-import { Fragment } from 'react';
 import type { ProductionRecord } from '../types/production';
 import { SITE_CONFIG } from '../data/siteConfig';
 import { formatReviewStars, getGalleryCast, productionPath } from '../lib/productions';
@@ -34,8 +33,6 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
   const srTitle = heading;
   const rev0 = lead?.reviews?.[0];
   const rev1 = lead?.reviews?.[1];
-  const leadCast = lead ? getGalleryCast(lead) : [];
-  const { credits: creditLabels, metadata: metadataLabels } = SITE_CONFIG.labels;
 
   return (
     <main data-gallery-caption={caption} data-barba-namespace={namespace} data-barba="container" className="main-wrapper">
@@ -53,107 +50,6 @@ export function DiscGalleryMain({ namespace, items, heading, caption }: DiscGall
         <div className="container">
           <div className="experience_wrap">
             <h1 className="sr-only">{srTitle}</h1>
-            <div className="experience_info">
-              <p
-                space-top=""
-                space-bottom=""
-                data-film-target="title"
-                data-balance-lines=""
-                data-reserve-lines=""
-                data-reveal=""
-                className="custom-element heading-s"
-              >
-                {lead?.title}
-              </p>
-              <div className="info-content">
-                <div className="info-content_panel" data-optional-gallery-field="primary-credit" hidden={!lead?.credits?.directors?.length}>
-                  <div className="divider-horizontal top"></div>
-                  <div className="info-content_label-wrap">
-                    <p
-                      space-top=""
-                      space-bottom=""
-                      data-film-target=""
-                      data-balance-lines=""
-                      data-reserve-lines=""
-                      data-reveal=""
-                      className="custom-element subheading-xs"
-                    >
-                      {creditLabels.directedBy}
-                    </p>
-                  </div>
-                  <p
-                    space-top=""
-                    space-bottom=""
-                    data-film-target="primary-credit"
-                    data-balance-lines=""
-                    data-reserve-lines=""
-                    data-reveal=""
-                    className="custom-element paragraph-m text-align-right"
-                  >
-                    {lead?.credits?.directors?.join(', ')}
-                  </p>
-                </div>
-                <div className="info-content_panel">
-                  <div className="divider-horizontal top"></div>
-                  <div className="info-content_label-wrap">
-                    <p
-                      space-top=""
-                      space-bottom=""
-                      data-film-target=""
-                      data-balance-lines=""
-                      data-reserve-lines=""
-                      data-reveal=""
-                      className="custom-element subheading-xs"
-                    >
-                      {metadataLabels.year}
-                    </p>
-                  </div>
-                  <p
-                    space-top=""
-                    space-bottom=""
-                    data-film-target="year"
-                    data-balance-lines=""
-                    data-reserve-lines=""
-                    data-reveal=""
-                    className="custom-element paragraph-m text-align-right"
-                  >
-                    {lead?.releaseYear}
-                  </p>
-                </div>
-                <div className="info-content_panel" data-optional-gallery-field="starring" hidden={!leadCast.length}>
-                  <div className="divider-horizontal top"></div>
-                  <div className="info-content_label-wrap">
-                    <p
-                      space-top="x"
-                      space-bottom=""
-                      data-film-target=""
-                      data-balance-lines=""
-                      data-reserve-lines=""
-                      data-reveal=""
-                      className="custom-element subheading-xs"
-                    >
-                      {creditLabels.starring}
-                    </p>
-                  </div>
-                  <p
-                    space-top=""
-                    space-bottom=""
-                    data-film-target="starring"
-                    data-balance-lines=""
-                    data-reserve-lines=""
-                    data-reveal=""
-                    className="custom-element paragraph-m text-align-right"
-                  >
-                    {leadCast.map((actor, idx) => (
-                      <Fragment key={actor}>
-                        {idx > 0 && <br />}
-                        {actor}
-                      </Fragment>
-                    ))}
-                  </p>
-                </div>
-              </div>
-            </div>
             <div className="testimonial_wrap">
               <div data-review-target-item="" data-review-status={rev0 ? undefined : 'empty'} className="testimonial">
                 <div data-film-target="review-stars" className="testimonial__stars">

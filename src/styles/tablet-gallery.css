@@ -1,10 +1,3 @@
-/* Gallery presentation details are retained in page data, but omitted from all gallery views. */
-.page-wrapper:has(main[data-barba-namespace="films"]) .experience_info,
-.page-wrapper:has(main[data-barba-namespace="television"]) .experience_info {
-  visibility: hidden !important;
-  pointer-events: none !important;
-}
-
 /* The original compact tablet dock is also used at the requested 1024px landscape size. */
 @media screen and (min-width: 992px) and (max-width: 1024px) {
   .nav {
@@ -202,28 +195,28 @@
   }
 }
 
-/* Tablets keep the compact dock, repositioned to the top so it stays clear of the review rail. */
+/* Tablets keep the compact dock at the bottom with the same inset as its former top spacing. */
 @media screen and (min-width: 768px) and (max-width: 1024px) {
   .nav {
-    padding-top: var(--nav-dock-inset, 1em);
-    padding-bottom: 0;
-    top: 0;
-    bottom: auto;
+    padding-top: 0;
+    padding-bottom: var(--nav-dock-inset, 1em);
+    top: auto;
+    bottom: 0;
   }
 
   .nav-bg {
-    inset: 0% auto auto 50%;
+    inset: auto auto 0% 50%;
     transform: translate(-50%);
   }
 
   .nav-dropdown {
-    padding-top: var(--nav-dock-list-gap, 2.25em);
-    padding-bottom: 0;
-    inset: 100% auto auto 50%;
+    padding-top: 0;
+    padding-bottom: var(--nav-dock-list-gap, 2.25em);
+    inset: auto auto 100% 50%;
   }
 
   .page-bg {
-    inset: 0% 0% auto;
+    inset: auto 0% 0%;
   }
 
 }

@@ -254,25 +254,25 @@ export async function activeGalleryIndex(page: Page): Promise<number | null> {
   return value === null ? null : Number(value);
 }
 
-/** The visible lead title in the gallery panel. */
+/** The active film title from the runtime-owned hidden metadata record. */
 export async function visibleLeadTitle(page: Page): Promise<string> {
   return (
     (await page
-      .locator('[data-barba="container"] [data-film-target="title"]')
+      .locator('[data-barba="container"] [data-film-item][data-film-status="active"] [data-film-field="title"]')
       .first()
       .textContent()) ?? ''
   ).trim();
 }
 
 /**
- * Wait until the runtime has written the active title into the panel. After
- * keyboard/drag/wheel interaction the index changes immediately but the text
- * update happens through a GSAP-driven write, so assertions must await it.
+ * Wait until the runtime marks the selected metadata record active. Keyboard,
+ * drag and wheel selection all update this state; the separate polite live
+ * region announces the title to assistive technology.
  */
 export async function waitForLeadTitle(page: Page, expected: string): Promise<void> {
   await expect
     .poll(async () => visibleLeadTitle(page), {
-      message: `gallery panel should show "${expected}"`,
+      message: `gallery runtime should select "${expected}"`,
       timeout: 45_000,
     })
     .toBe(expected);

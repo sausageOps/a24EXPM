@@ -42,12 +42,9 @@ test.describe('homepage', () => {
     // Lead film content written by the runtime.
     await waitForLeadTitle(page, lead.title);
     expect(await visibleLeadTitle(page)).toBe(lead.title);
-    await expect(
-      page.locator('[data-barba="container"] [data-film-target="primary-credit"]')
-    ).toHaveText(lead.directors.join(', '));
-    await expect(page.locator('[data-barba="container"] [data-film-target="year"]')).toHaveText(
-      lead.releaseYear
-    );
+    await expect(page.locator('.experience_info')).toHaveCount(0);
+    await expect(page.locator('[data-film-target="title"], [data-film-target="primary-credit"], [data-film-target="year"], [data-film-target="starring"]')).toHaveCount(0);
+    await expect(page.locator('[data-optional-gallery-field]')).toHaveCount(0);
 
     // The runtime marks exactly one film-data item active.
     const activeItems = page.locator('[data-film-item][data-film-status="active"]');
@@ -104,7 +101,7 @@ test.describe('gallery keyboard navigation', () => {
     await waitForLeadTitle(page, 'Backrooms');
   });
 
-  test('ArrowRight advances to the next film and updates the visible panel', async ({ page }) => {
+  test('ArrowRight advances to the next film and updates the active runtime record', async ({ page }) => {
     await page.keyboard.press('ArrowRight');
     await expect.poll(() => activeGalleryIndex(page), { timeout: 30_000 }).toBe(1);
     await waitForLeadTitle(page, 'The Invite');
@@ -221,7 +218,7 @@ test.describe('gallery pointer interaction', () => {
     await expect(gallery).not.toHaveAttribute('data-disc-dragging', 'true');
 
     // 400px of a 1440px gallery is ~1.6 films of travel: the gallery must
-    // settle on a later film and write that film into the visible panel.
+    // settle on a later film and mark its runtime record active.
     await expect
       .poll(() => activeGalleryIndex(page), {
         message: 'a leftward background drag should advance the gallery',

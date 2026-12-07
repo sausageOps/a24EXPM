@@ -29,20 +29,20 @@ describe('DiscGalleryMain — films', () => {
     );
   });
 
-  it('renders the lead film title, director and year', () => {
+  it('does not render the removed upper-left production-details feature', () => {
     const { container } = render(<DiscGalleryMain heading={SITE_CONFIG.categories[0].heading} namespace="films" items={FILMS} />);
-    expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent(lead.title);
-    expect(container.querySelector('[data-film-target="primary-credit"]')).toHaveTextContent(
-      lead.credits!.directors!.join(', ')
-    );
-    expect(container.querySelector('[data-film-target="year"]')).toHaveTextContent(
-      lead.releaseYear
-    );
+    expect(container.querySelector('.experience_info')).toBeNull();
+    expect(container.querySelector('.info-content')).toBeNull();
+    expect(container.querySelector('[data-film-target="title"]')).toBeNull();
+    expect(container.querySelector('[data-film-target="primary-credit"]')).toBeNull();
+    expect(container.querySelector('[data-film-target="year"]')).toBeNull();
+    expect(container.querySelector('[data-film-target="starring"]')).toBeNull();
+    expect(container.querySelector('[data-optional-gallery-field]')).toBeNull();
   });
 
   it('lists the lead cast up to the configured limit', () => {
     const { container } = render(<DiscGalleryMain heading={SITE_CONFIG.categories[0].heading} namespace="films" items={FILMS} />);
-    const starring = container.querySelector('[data-film-target="starring"]');
+    const starring = container.querySelector('[data-film-item]');
     const expected = getGalleryCast(lead);
     for (const actor of expected) {
       expect(starring).toHaveTextContent(actor);
@@ -122,12 +122,13 @@ describe('DiscGalleryMain — television', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
       SITE_CONFIG.categories[1].heading
     );
-    expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent(tvLead.title);
+    expect(container.querySelector('.experience_info')).toBeNull();
+    expect(container.querySelector('[data-film-target="title"]')).toBeNull();
     const records = Array.from(container.querySelectorAll('[data-film-field="title"]')).map((el) => el.textContent);
     expect(records).toEqual(TELEVISION.map((show) => show.title));
     expect(new Set(records).size).toBe(TELEVISION.length);
     expect(container.querySelectorAll('[data-film-item]')).toHaveLength(12);
-    expect(container.querySelector('[data-film-target="year"]')).toHaveTextContent(
+    expect(container.querySelector('[data-film-item] [data-film-field="year"]')).toHaveTextContent(
       tvLead.releaseYear
     );
   });
@@ -138,6 +139,7 @@ describe('DiscGalleryMain — edge cases', () => {
     const { container } = render(<DiscGalleryMain heading={SITE_CONFIG.categories[0].heading} namespace="films" items={[]} />);
     expect(container.querySelector('[data-disc-gallery]')).not.toBeNull();
     expect(container.querySelectorAll('[data-film-item]')).toHaveLength(0);
-    expect(container.querySelector('[data-film-target="title"]')).toHaveTextContent('');
+    expect(container.querySelector('.experience_info')).toBeNull();
+    expect(container.querySelector('[data-film-target="title"]')).toBeNull();
   });
 });
