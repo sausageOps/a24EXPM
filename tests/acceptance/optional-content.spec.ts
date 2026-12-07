@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 for (const viewport of [{ width: 1440, height: 900 }, { width: 820, height: 1180 }, { width: 390, height: 844 }]) {
-  test(`optional content works at ${viewport.width}px`, async ({ page, request }) => {
+  test(`gallery records stay navigable without production-details fields at ${viewport.width}px`, async ({ page, request }) => {
     await page.setViewportSize(viewport);
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto('/shorts');
@@ -9,21 +9,24 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 820, height: 1180
     await expect(gallery).toHaveAttribute('data-disc-ready', 'true', { timeout: 60000 });
     await expect(gallery).toHaveAttribute('aria-roledescription', 'project carousel');
     await expect(page.locator('nav')).toHaveAttribute('aria-label', 'Site navigation');
-    await expect(page.locator('[data-film-target="title"]')).toHaveText('Bare Project');
-    await expect(page.locator('[data-optional-gallery-field]')).toHaveCount(2);
-    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeHidden();
-    await expect(page.locator('[data-optional-gallery-field="starring"]')).toBeHidden();
+    await expect(page.locator('.experience_info')).toHaveCount(0);
+    await expect(page.locator('[data-optional-gallery-field]')).toHaveCount(0);
+    await expect(page.locator('[data-film-target="title"], [data-film-target="primary-credit"], [data-film-target="year"], [data-film-target="starring"]')).toHaveCount(0);
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="title"]')).toHaveText('Bare Project');
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="directors"]')).toHaveCount(0);
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="starring"]')).toHaveCount(0);
     await expect(page.locator('[data-review-target-item][data-review-status="empty"]')).toHaveCount(2);
     await gallery.focus();
     await page.keyboard.press('ArrowRight');
     await expect(gallery).toHaveAttribute('data-active-film-index', '1');
-    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeVisible();
-    await expect(page.locator('[data-optional-gallery-field="starring"]')).toBeVisible();
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="title"]')).toHaveText('Posterless');
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="directors"]')).toHaveCount(1);
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="starring"]')).toHaveCount(2);
     await expect(page.locator('[data-review-target-item][data-review-status="active"]')).toHaveCount(2);
     await expect(page.locator('[data-review-target-item] [data-film-target="review-stars"]').first()).toHaveAttribute('aria-label', /rating: .* of 5/);
     await page.keyboard.press('ArrowLeft');
     await expect(gallery).toHaveAttribute('data-active-film-index', '0');
-    await expect(page.locator('[data-optional-gallery-field="primary-credit"]')).toBeHidden();
+    await expect(page.locator('[data-film-item][data-film-status="active"] [data-film-field="directors"]')).toHaveCount(0);
     await expect(page.locator('[data-review-target-item][data-review-status="empty"]')).toHaveCount(2);
     await page.goto('/production/bare-project');
     await expect(page.locator('main h1')).toHaveText('Bare Project');

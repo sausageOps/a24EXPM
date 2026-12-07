@@ -11,7 +11,7 @@ import { parseHTML } from 'linkedom';
 import { inventory, inventoryPath } from './runtime-contract-inventory.mjs';
 
 const core = readFileSync('src/runtime/experienceCore.js', 'utf8');
-assert.equal(createHash('sha256').update(core).digest('hex'), '2c3245b4e30c5667cddc7a531d3d0f034b5c4bc8297f33f7693276d17690fe06');
+assert.equal(createHash('sha256').update(core).digest('hex'), 'dd571e9236df4af1e5f8daf3943f9afb941af9c158384bf872c8daa805e9704e');
 assert.deepEqual(JSON.parse(readFileSync(inventoryPath, 'utf8')), inventory());
 // Static forensic invariants, not execution of compiled animation lifecycle.
 for (const fragment of ['siteOldPageCleanups', 'barba.hooks.beforeEnter', 'barba.hooks.afterLeave', 'barba.hooks.afterEnter', 'preventRunning:!0', '__experienceStarted']) {

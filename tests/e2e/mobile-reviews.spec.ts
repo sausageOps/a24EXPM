@@ -11,6 +11,70 @@ const VIEWPORTS = [
 const reviews = '.testimonial_wrap > .testimonial';
 const publicationTarget = '[data-film-target="review-publication"]';
 const quoteTarget = '[data-film-target="review-testimonial"]';
+
+interface RevealCall {
+  target: string;
+  duration: number;
+  ease: string;
+  stagger?: number;
+  yPercent?: number;
+  position: number;
+}
+
+/** Observe native reveal timelines before bootstrap installs GSAP on window. */
+async function addRevealProbe(page: import('@playwright/test').Page) {
+  await page.addInitScript(() => {
+    const calls: RevealCall[] = [];
+    (window as unknown as { __reviewRevealProbe: RevealCall[] }).__reviewRevealProbe = calls;
+    let gsapGlobal: unknown;
+    Object.defineProperty(window, 'gsap', {
+      configurable: true,
+      get: () => gsapGlobal,
+      set: (value: unknown) => {
+        gsapGlobal = value;
+        const gsap = value as {
+          timeline: (vars?: Record<string, unknown>) => {
+            to: (targets: unknown, properties: Record<string, any>, position?: unknown) => unknown;
+          };
+        };
+        const timeline = gsap.timeline;
+        gsap.timeline = function (vars) {
+          const instance = timeline.call(gsap, vars);
+          const to = instance.to;
+          instance.to = function (targets, properties, position) {
+            const entries = typeof targets === 'string'
+              ? [targets]
+              : Array.isArray(targets)
+                ? targets
+                : targets && typeof targets === 'object' && 'length' in targets
+                  ? Array.from(targets as ArrayLike<unknown>)
+                  : [targets];
+            const names = entries.map((target) => {
+              const element = typeof target === 'string' ? document.querySelector(target) : target;
+              return element instanceof Element
+                ? element.getAttribute('data-film-target') ?? element.closest('[data-film-target]')?.getAttribute('data-film-target')
+                : null;
+            });
+            const name = names.find((entry) => entry === 'title' || entry?.startsWith('review-'));
+            if (name && properties.yPercent === 0) {
+              calls.push({
+                target: name,
+                duration: properties.duration,
+                ease: properties.ease,
+                stagger: properties.stagger,
+                yPercent: properties.yPercent,
+                position: typeof position === 'number' ? position : 0,
+              });
+            }
+            return to.call(instance, targets, properties, position);
+          };
+          return instance;
+        };
+      },
+    });
+  });
+}
+
 async function addReviewFlowProbe(page: import('@playwright/test').Page) {
   await page.addInitScript(() => {
     const state: { before?: { top: number; height: number }; after?: { top: number; height: number } } = {};
@@ -31,6 +95,36 @@ async function addReviewFlowProbe(page: import('@playwright/test').Page) {
 
 test.describe('mobile reviews frame the active disc without changing the rail', () => {
   test.use({ viewport: VIEWPORTS[0], isMobile: true, hasTouch: true });
+
+  test('reveals both review blocks together on mobile', async ({ page, runtimeErrors }) => {
+    test.setTimeout(180_000);
+    await addRevealProbe(page);
+    await gotoRoute(page, '/');
+    await waitForAppReady(page);
+
+    await expect.poll(() => page.evaluate(() => {
+      const calls = (window as unknown as { __reviewRevealProbe?: RevealCall[] }).__reviewRevealProbe ?? [];
+      return calls.filter((call) => call.target.startsWith('review-')).length;
+    })).toBe(6);
+
+    const calls = await page.evaluate(() => (window as unknown as { __reviewRevealProbe: RevealCall[] }).__reviewRevealProbe);
+    const reviewCalls = calls.filter((call) => call.target.startsWith('review-'));
+
+    expect(calls.some((call) => call.target === 'title')).toBe(false);
+    expect(reviewCalls.map((call) => call.target)).toEqual([
+      'review-stars',
+      'review-publication',
+      'review-testimonial',
+      'review-stars',
+      'review-publication',
+      'review-testimonial',
+    ]);
+    for (const call of reviewCalls) {
+      expect(call).toMatchObject({ duration: 0.7, ease: 'energy', position: 0, stagger: 0 });
+    }
+    expect(runtimeErrors.pageErrors).toEqual([]);
+    expect(runtimeErrors.consoleErrors).toEqual([]);
+  });
 
   test('preserves both native review slots, shared production updates, and empty state', async ({ page, catalog, runtimeErrors }) => {
     test.setTimeout(360_000);

@@ -2,7 +2,7 @@
  * Page navigation E2E tests: Barba transitions, history, direct loads,
  * query strings, trailing slashes, 404 navigation and repeated transitions.
  */
-import { test, expect, gotoRoute, waitForSingleContainer } from './support/fixtures';
+import { test, expect, gotoRoute, waitForSingleContainer, waitForLeadTitle } from './support/fixtures';
 
 async function currentNamespace(page: import('@playwright/test').Page): Promise<string | null> {
   return page
@@ -35,9 +35,7 @@ test.describe('Barba navigation', () => {
     expect(await currentNamespace(page)).toBe('television');
     await expect(page.locator('[data-disc-gallery]')).toHaveAttribute('data-disc-ready', 'true');
     await expect(page.locator('[data-film-item]')).toHaveCount(12);
-    await expect(page.locator('[data-barba="container"] [data-film-target="title"]')).toHaveText(
-      'Hazbin Hotel'
-    );
+    await waitForLeadTitle(page, 'Hazbin Hotel');
     expect(runtimeErrors.pageErrors).toEqual([]);
   });
 
@@ -132,9 +130,7 @@ test.describe('Barba navigation', () => {
         timeout: 30_000,
       })
       .toBe('1');
-    await expect(page.locator('[data-barba="container"] [data-film-target="title"]')).toHaveText(
-      'The Invite'
-    );
+    await waitForLeadTitle(page, 'The Invite');
     expect(runtimeErrors.pageErrors).toEqual([]);
   });
 
@@ -149,9 +145,7 @@ test.describe('Barba navigation', () => {
         timeout: 30_000,
       })
       .toBe('1');
-    await expect(page.locator('[data-barba="container"] [data-film-target="title"]')).toHaveText(
-      'The Invite'
-    );
+    await waitForLeadTitle(page, 'The Invite');
 
     await page.keyboard.press('Enter');
     await expect(page).toHaveURL(/\/production\/the-invite$/, { timeout: 45_000 });
@@ -162,8 +156,6 @@ test.describe('Barba navigation', () => {
     await expect(page).toHaveURL(/\/$/);
     await waitForSingleContainer(page);
     await expect(page.locator('[data-disc-gallery]')).toHaveAttribute('data-disc-ready', 'true');
-    await expect(page.locator('[data-barba="container"] [data-film-target="title"]')).toHaveText(
-      'Backrooms'
-    );
+    await waitForLeadTitle(page, 'Backrooms');
   });
 });

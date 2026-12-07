@@ -22,9 +22,9 @@ test.describe('mobile uses the shared infinite disc ribbon composition', () => {
       await waitForAppReady(page);
       await page.evaluate(() => document.fonts.ready);
       await page.waitForTimeout(900);
-      const info = page.locator('.experience_info');
-      await expect(info).toHaveCSS('visibility', 'hidden');
-      await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'none');
+      await expect(page.locator('.experience_info')).toHaveCount(0);
+      await expect(page.locator('[data-film-target="title"], [data-optional-gallery-field]')).toHaveCount(0);
+      await expect(page.locator('.testimonial_wrap')).toHaveCSS('display', 'flex');
       const layout = await page.evaluate(() => {
         const gallery = document.querySelector('[data-disc-gallery]') as HTMLElement & {
           discGalleryDebug: { state: () => { logicalSlots: number[]; visibleDiscs: number; poolSize: number } };

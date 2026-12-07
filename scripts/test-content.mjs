@@ -280,7 +280,7 @@ async function main() {
   record('films gallery shows every film record field', FILMS.every((p) => galleryHas(filmsHtml, p)), FILMS.filter((p) => !galleryHas(filmsHtml, p)).map((p) => p.slug));
   record('television gallery shows every television record field', TELEVISION.every((p) => galleryHas(tvHtml, p)), TELEVISION.filter((p) => !galleryHas(tvHtml, p)).map((p) => p.slug));
   record('films gallery contains no television titles and vice versa', TELEVISION.every((p) => !filmsHtml.includes(`<p data-film-field="title" class="paragraph-xxs">${esc(p.title)}</p>`)) && FILMS.every((p) => !tvHtml.includes(`<p data-film-field="title" class="paragraph-xxs">${esc(p.title)}</p>`)));
-  record('gallery hero panel shows the lead record', filmsHtml.includes(`data-film-target="title"`) && filmsHtml.includes(`data-film-target="year"`) && filmsHtml.includes(`data-film-target="primary-credit"`));
+  record('gallery omits the removed upper-left production-details panel', !filmsHtml.includes('experience_info') && !filmsHtml.includes('data-film-target="title"') && !filmsHtml.includes('data-optional-gallery-field'));
   {
     const longCast = PRODUCTIONS.filter((p) => p.credits.cast.length > SITE_CONFIG.gallery.castLimit);
     const leaked = longCast.filter((p) => {

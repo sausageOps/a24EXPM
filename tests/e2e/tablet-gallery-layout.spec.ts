@@ -120,9 +120,6 @@ test.describe('tablet gallery uses desktop web composition', () => {
             filmNav: rect('.nav .nav-link[href="/"]'),
             televisionNav: rect('.nav a[href="/television"]'),
             indexToggle: rect('[data-dropdown-toggle]'),
-            info: rect('.experience_info'),
-            infoVisibility: getComputedStyle(document.querySelector('.experience_info')!).visibility,
-            title: rect('[data-film-target="title"]'),
             reviews: rect('.testimonial_wrap'),
             mobileReviewQuote: rect('.testimonial_wrap [data-film-target="review-testimonial"]'),
             reviewContent: Array.from(document.querySelectorAll('.testimonial_wrap .testimonial__text, .testimonial_wrap .testimonial__stars')).map((element) => {
@@ -142,15 +139,15 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews).not.toBeNull();
           expect(geometry.reviews!.height).toBeGreaterThan(0);
           expect(geometry.mobileReviewQuote).not.toBeNull();
-          expect(geometry.reviews!.top).toBeGreaterThan(viewport.height * 0.55);
+          expect(geometry.reviews!.top).toBe(0);
+          expect(geometry.reviews!.height).toBeGreaterThanOrEqual(viewport.height);
           expect(geometry.mobileReviewQuote!.bottom).toBeLessThan(geometry.nav!.top);
         } else {
           expect(geometry.documentHeight, `${category.name} ${viewport.kind} should retain its approved no-scroll layout`).toBeLessThanOrEqual(viewport.height);
         }
         expect(geometry.nav).not.toBeNull();
-        expect(geometry.info).not.toBeNull();
-        expect(geometry.infoVisibility).toBe('hidden');
-        expect(geometry.title).not.toBeNull();
+        await expect(page.locator('.experience_info')).toHaveCount(0);
+        await expect(page.locator('[data-film-target="title"], [data-optional-gallery-field]')).toHaveCount(0);
         expect(geometry.canvas).not.toBeNull();
         expect(geometry.canvas!.left).toBeGreaterThanOrEqual(-1);
         expect(geometry.canvas!.right).toBeLessThanOrEqual(viewport.width + 1);
@@ -163,14 +160,12 @@ test.describe('tablet gallery uses desktop web composition', () => {
         if (viewport.width >= 768 && viewport.width <= 1024) {
           expect(geometry.navStyles).toMatchObject({
             position: 'fixed',
-            top: '0px',
             dockHeight: '3.5em',
             dockInset: '1em',
             dockRadius: '0px',
           });
-          expect(geometry.nav!.top).toBeLessThanOrEqual(1);
-          expect(geometry.nav!.bottom).toBeLessThan(100);
-          expect(geometry.nav!.bottom).toBeLessThan(viewport.height * 0.2);
+          expect(geometry.nav!.top).toBeGreaterThan(viewport.height * 0.8);
+          expect(geometry.nav!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.navBg!.height).toBeGreaterThan(0);
           expect(geometry.navBg!.width).toBeLessThan(viewport.width * 0.65);
           expect(Math.abs((geometry.navBg!.left + geometry.navBg!.right) / 2 - viewport.width / 2)).toBeLessThanOrEqual(1);
@@ -188,7 +183,7 @@ test.describe('tablet gallery uses desktop web composition', () => {
           expect(geometry.reviews!.bottom).toBeLessThanOrEqual(viewport.height + 1);
           expect(geometry.reviews!.bottom).toBeGreaterThan(viewport.height - 100);
           expect(Number.parseFloat(geometry.reviewPaddingBottom)).toBeGreaterThanOrEqual(48);
-          expect(geometry.reviewContent.every((content) => content.top > geometry.nav!.bottom)).toBe(true);
+          expect(geometry.reviewContent.every((content) => content.bottom < geometry.nav!.top)).toBe(true);
         } else if (viewport.width >= 1025) {
           // Desktop retains its original top navigation and desktop gallery composition.
           expect(geometry.nav!.top).toBeLessThanOrEqual(1);

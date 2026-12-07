@@ -23,12 +23,9 @@ test.describe('television gallery', () => {
 
     const lead = catalog.television[0];
     await waitForLeadTitle(page, lead.title);
-    await expect(
-      page.locator('[data-barba="container"] [data-film-target="primary-credit"]')
-    ).toHaveText(lead.directors.join(', '));
-    await expect(page.locator('[data-barba="container"] [data-film-target="year"]')).toHaveText(
-      lead.releaseYear
-    );
+    await expect(page.locator('.experience_info')).toHaveCount(0);
+    await expect(page.locator('[data-film-target="title"], [data-film-target="primary-credit"], [data-film-target="year"], [data-film-target="starring"]')).toHaveCount(0);
+    await expect(page.locator('[data-optional-gallery-field]')).toHaveCount(0);
 
     await expect(page.locator('[data-film-item]')).toHaveCount(12);
     const titles = await page.locator('[data-film-field="title"]').allTextContents();
